@@ -1186,6 +1186,8 @@
       "decided": "Somebody has already decided on this.",
       "unknown_reference": "Something chosen here is no longer there. Reload the page.",
       "kept_elsewhere": "Name, phone and address of a customer are changed on the customer’s page."
-    }
+    },
+    "contact": "Contact",
+    "change": "Edit"
   }
 }
