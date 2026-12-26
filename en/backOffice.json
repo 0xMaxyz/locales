@@ -847,6 +847,7 @@
       "invite_resend": "Invite (resent)",
       "password_reset": "Password reset",
       "magic_link": "Sign-in link",
+      "visitor_code": "Code for a public page",
       "notification": "Notification",
       "platform_notification": "Platform notice",
       "invoice": "Invoice"
