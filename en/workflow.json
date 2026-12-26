@@ -369,7 +369,8 @@
         "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
         "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
         "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has, <v>count({{name}})</v>, or the total of a column.",
-        "conditionRowsColumn": "<v>{{name}}</v> has no column <v>{{column}}</v> with numbers, so there is nothing to add up."
+        "conditionRowsColumn": "<v>{{name}}</v> has no column <v>{{column}}</v> with numbers, so there is nothing to add up.",
+        "conditionReadsAi": "<v>{{name}}</v> comes from AI in step “<v>{{step}}</v>”. Let a person confirm it in a form, and decide on that."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -472,6 +473,30 @@
           "label": "Extra instructions",
           "hint": "Optional guidance appended to the checkpoint prompt."
         }
+      },
+      "aiAnswer": {
+        "instructions": "What should AI do?",
+        "instructionsExample": "Find the supplier and the total of this order.",
+        "reads": "What it reads",
+        "addRead": "Add a value",
+        "nothingToRead": "No step before this one collects anything yet.",
+        "gone": "No longer there",
+        "remove": "Remove {{name}}",
+        "answers": "What it answers",
+        "addAnswer": "Add an answer",
+        "answerLabel": "Name of the answer",
+        "type": "Type",
+        "types": {
+          "text": "Text",
+          "number": "Number",
+          "yesno": "Yes or no",
+          "date": "Date",
+          "choice": "One of a list"
+        },
+        "options": "One option per line",
+        "key": "Name in the workflow",
+        "keyWrong": "Use Latin letters and digits, starting with a small letter. Each name can be used once.",
+        "noAnswer": "After this step, add a decision on “answered” for when AI gives no answer."
       },
       "startForm": {
         "heading": "People",
@@ -819,7 +844,12 @@
         "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path.",
         "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up.",
         "voucherPublisherCannotPost": "Step '{{node}}' enters a voucher. Only someone who may post vouchers in that company can publish this workflow.",
-        "voucherReadsUnknown": "Step '{{node}}' enters a voucher from '{{name}}', but no step before it asks for that. Its line would be left out."
+        "voucherReadsUnknown": "Step '{{node}}' enters a voucher from '{{name}}', but no step before it asks for that. Its line would be left out.",
+        "conditionReadsAi": "The condition decides on '{{name}}', which AI gives in step '{{step}}'. Let a person confirm it in a form, and decide on that.",
+        "aiAnswerReadsUnknown": "Step '{{node}}' reads '{{name}}', but no step before it gives that.",
+        "aiAnswerIncomplete": "Step '{{node}}' needs instructions, at least one value to read and at least one answer.",
+        "aiAnswerNoPath": "Step '{{node}}' has no path for when AI gives no answer. Add a decision after it on “answered”.",
+        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
