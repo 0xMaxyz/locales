@@ -2128,6 +2128,22 @@
     "barred": {
       "second_person": "The other steps are for a second person.",
       "needs_approval": "An approval decided on its payment, so it can’t be cancelled here."
+    },
+    "scan": {
+      "title": "New cheque",
+      "hold": "Hold the square code in the frame",
+      "other": "This code holds no Sayad number. Try the one on the cheque, or type the number.",
+      "asking": "Starting the camera",
+      "blocked": "The browser may not use the camera. Allow it in the browser’s settings, or type the number.",
+      "none": "The camera can’t be used here. Type the number.",
+      "type": "Type the number",
+      "light": "Light",
+      "again": "Read the code with the camera",
+      "oldest": "It pays their oldest invoices first.",
+      "save": "Save the cheque",
+      "draft": "Saved as a draft",
+      "receipt": "Open the receipt",
+      "another": "Another cheque"
     }
   },
   "reconcile": {
