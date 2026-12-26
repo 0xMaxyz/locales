@@ -39,6 +39,19 @@
     "financeDetails": "Detail accounts",
     "financeReview": "Account review",
     "financeTrialBalance": "Trial balance",
+    "financeLedger": "Ledger",
+    "financePurchases": "Purchases",
+    "financeReports": "Reports",
+    "financeSuppliers": "Suppliers",
+    "financeTax": "Tax",
+    "financeTaxCodes": "Tax codes",
+    "financeBills": "Bills",
+    "financeSales": "Sales",
+    "financeInvoices": "Invoices",
+    "financeTreasury": "Treasury",
+    "financePayments": "Receipts and payments",
+    "financeReceivables": "Receivables",
+    "financePayables": "Payables",
     "apps": "Apps",
     "appsRequests": "Requests",
     "appsManage": "Manage"
@@ -51,7 +64,8 @@
     "display": "Display",
     "language": "Language & region",
     "profile": "Profile",
-    "account": "Account"
+    "account": "Account",
+    "supplier": "Supplier"
   },
   "topbar": {
     "home": "Home",
