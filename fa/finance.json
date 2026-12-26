@@ -914,7 +914,8 @@
     "tryAmount": "مبلغ ({{unit}})",
     "tryNone": "تأیید لازم ندارد.",
     "trySecond": "تأیید لازم ندارد، ولی باید نفر دوم آن را ثبت کند.",
-    "titleOf": "{{kind}}، {{band}}"
+    "titleOf": "{{kind}}، {{band}}",
+    "of": "نوع سند"
   },
   "approval": {
     "line": "روند تأیید",

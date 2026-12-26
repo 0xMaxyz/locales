@@ -856,7 +856,7 @@
     "title": "Approval routes",
     "new": "New route",
     "add": "Add",
-    "empty": "No voucher needs approval yet. Add a route to say who decides, up to which amount.",
+    "empty": "Nothing needs approval yet. Add a route to say who decides on which documents, up to which amount.",
     "amount": "Amount",
     "onlyFor": "Only for",
     "through": "Goes through",
@@ -877,8 +877,8 @@
     "posted": "Posted",
     "problems": {
       "not_published": "Its workflow is not in use any more, so nothing can be sent. Choose another one.",
-      "unsettled": "Its workflow can end without posting the voucher or giving it back.",
-      "undecided": "No step of its workflow approves the voucher, so nothing would be posted."
+      "unsettled": "Its workflow can end without posting the document or giving it back.",
+      "undecided": "No step of its workflow approves the document, so nothing would be posted."
     },
     "short": {
       "not_published": "not in use",
@@ -914,7 +914,8 @@
     "tryAmount": "Amount ({{unit}})",
     "tryNone": "It needs no approval.",
     "trySecond": "It needs no approval, but a second person must post it.",
-    "titleOf": "{{kind}}, {{band}}"
+    "titleOf": "{{kind}}, {{band}}",
+    "of": "Document"
   },
   "approval": {
     "line": "Approval",
