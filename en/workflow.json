@@ -264,8 +264,14 @@
         },
         "subflow": {
           "unlike": "A subflow runs several steps as one. A block is a single step."
+        },
+        "emptySubflow": {
+          "text": "A step that will run a subflow. You choose or create the subflow later.",
+          "unlike": "A listed subflow is linked as soon as you add it."
         }
-      }
+      },
+      "emptySubflow": "Empty subflow",
+      "emptySubflowName": "Subflow"
     },
     "properties": {
       "title": "Properties",
@@ -693,6 +699,12 @@
           "open": "Open",
           "closed": "Closed"
         }
+      },
+      "linkSubflow": {
+        "missing": "No subflow is linked to this step yet.",
+        "choose": "Choose a subflow",
+        "create": "Create a new one",
+        "failed": "The subflow could not be created. Try again."
       }
     },
     "validation": {
