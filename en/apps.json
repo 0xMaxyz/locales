@@ -11,7 +11,14 @@
     "from": "From outside",
     "with": "From outside: {{address}}",
     "only": "Only through its public link",
-    "filesOnly": "Files only"
+    "filesOnly": "Files only",
+    "open": "Open to outside",
+    "closed": "Closed to outside",
+    "nobody": "Nobody",
+    "people": "People outside",
+    "whenPublished": "Open it to people outside when this app is published",
+    "change": "Change on the Share page",
+    "notOpened": "The app is saved, but it is not open to people outside. {{why}}"
   },
   "mine": {
     "title": "My requests",
@@ -111,7 +118,8 @@
     "make": "Make your own",
     "noAccess": "Only people who may publish workflows can make apps.",
     "startReady": "Start with a ready-made app",
-    "makeOwn": "Make your own"
+    "makeOwn": "Make your own",
+    "outside": "Open to outside"
   },
   "make": {
     "title": "New app",
@@ -195,7 +203,9 @@
       "form": "Choose a form.",
       "workflow": "Choose a workflow.",
       "approver": "Choose who approves.",
-      "audience": "Choose at least one role or group."
+      "audience": "Choose at least one role or group.",
+      "offers": "Choose at least one.",
+      "slug": "3 to 40 small Latin letters, digits and hyphens."
     },
     "error": {
       "app_prefix_taken": "Another app's numbers already start with that. Choose another start.",
@@ -214,7 +224,12 @@
       "failed": "The app could not be added. Try again."
     },
     "members": "Members",
-    "nobodyIn": "Nobody is in {{names}} yet, so requests will wait there."
+    "nobodyIn": "Nobody is in {{names}} yet, so requests will wait there.",
+    "offers": "What it offers",
+    "offer": {
+      "hasForm": "A form people send",
+      "hasFiles": "Files people fetch"
+    }
   },
   "table": {
     "title": "Requests",
@@ -253,8 +268,6 @@
   },
   "files": {
     "title": "Files",
-    "answers": "Answers",
-    "tabs": "Pages of this app",
     "add": "Add files",
     "addTitle": "Add a file",
     "empty": "Nothing here yet for your visitors",
@@ -312,5 +325,120 @@
       "needsReaders": "Choose who gets the file.",
       "failed": "It did not work. Try again."
     }
+  },
+  "tabs": {
+    "label": "Pages of this app",
+    "answers": "Answers",
+    "files": "Files",
+    "visitors": "Visitors",
+    "share": "Share"
+  },
+  "share": {
+    "toOpen": "Open this app to people outside",
+    "isOpen": "Open to people outside",
+    "address": "Address of the page",
+    "copy": "Copy",
+    "copied": "Copied",
+    "openPage": "Open",
+    "slugHint": "3 to 40 small Latin letters, digits and hyphens.",
+    "slugChanged": "The old address stops working when you save. QR codes you have printed stop too.",
+    "who": "Who may open it",
+    "entry": {
+      "anyone": "Anyone with the link",
+      "code": "Anyone who signs in with a code",
+      "listed": "Only people on the list"
+    },
+    "short": {
+      "anyone": "Anyone",
+      "code": "With a code",
+      "listed": "On the list"
+    },
+    "off": "Closed",
+    "listed_one": "{{n}} on the list",
+    "listed_other": "{{n}} on the list",
+    "byEmail": "The code goes out by email.",
+    "fillList": "Nobody is on the list yet. Add people",
+    "when": "When and how many",
+    "opens": "Opens",
+    "closes": "Last day",
+    "most": "Most answers",
+    "noLimit": "No limit",
+    "once": "One answer from each person",
+    "onceHint": "Only when people sign in",
+    "texts": "Texts",
+    "language": "Language of the texts",
+    "en": "English",
+    "fa": "Persian",
+    "text": {
+      "intro": "Under the title",
+      "thanks": "After sending",
+      "closed": "While it is closed",
+      "privacy": "Privacy notice"
+    },
+    "more": "More",
+    "searchable": "Search engines may list it",
+    "qr": "QR code",
+    "qrOf": "QR code of {{url}}",
+    "used": "Used",
+    "usedOpen": "Public apps open",
+    "usedRequests": "Requests from outside this month",
+    "previewEmail": "Email",
+    "previewCode": "Send me a code",
+    "none": "Your plan has no public apps. Ask your administrator about a larger plan.",
+    "full_one": "Your plan has one public app at a time, and {{apps}} is open.",
+    "full_other": "Your plan has {{n}} public apps at a time, and these are open: {{apps}}.",
+    "goTo": "Go to {{app}}",
+    "changeApp": "Change the app",
+    "stopped": {
+      "operator": "Eduba closed this page: {{note}}",
+      "daily_cap": "This page was closed because it got too many answers in one day. Look at them, then open it again.",
+      "plan": "This page was closed because your plan has fewer public apps now."
+    },
+    "notFound": "There is no such app, or you may not change who can open it.",
+    "error": {
+      "public_form_lists": "This app cannot be opened: a field of its form lists your employees or your records. Take it out of the form.",
+      "public_form_prefill": "This app cannot be opened: a field of its form is filled in from an employee's profile. Take that out of the form.",
+      "public_step_for_sender": "This app cannot be opened: a step of its workflow goes back to the sender or to their manager, and a person outside has neither.",
+      "public_step_by_answer": "This app cannot be opened: a step of its workflow goes to whoever an answer names, so a person outside could choose who gets it.",
+      "public_linked_task": "This app cannot be opened: its workflow starts a task of another workflow.",
+      "public_app_not_active": "Publish the app first. Then you can open it to people outside.",
+      "public_limit": "Your plan has no more public apps. Close another one first.",
+      "public_stopped": "Eduba closed this page, and only Eduba can allow it again.",
+      "public_slug_taken": "Another app has this address already. Choose another one.",
+      "public_dates": "The last day is before the day it opens.",
+      "public_one_needs_sign_in": "One answer from each person needs people to sign in.",
+      "failed": "It did not work. Try again."
+    }
+  },
+  "visitors": {
+    "add": "Add",
+    "addN": "Add {{n}}",
+    "addTitle": "Who may sign in",
+    "list": "On the list",
+    "emptyList": "Nobody is on the list yet, so nobody can sign in.",
+    "may": "May sign in",
+    "kind": "Kind",
+    "kinds": {
+      "email": "One email address",
+      "mobile": "One mobile number",
+      "domain": "Every address at a domain",
+      "customer": "Contacts of a customer"
+    },
+    "remove": "Take off the list",
+    "removeOne": "Take {{name}} off the list",
+    "signedIn": "Have signed in to your public apps",
+    "nobody": "Nobody has signed in yet.",
+    "visitor": "Visitor",
+    "customer": "Customer",
+    "requests": "Requests",
+    "files": "Files fetched",
+    "lastHere": "Last here",
+    "blocked": "Blocked",
+    "block": "Block in every public app",
+    "unblock": "Let in again",
+    "csv": "Import CSV",
+    "emptyFile": "There is no email address or mobile number in this file.",
+    "tooMany": "Add at most {{n}} at once.",
+    "noCustomers": "There are no customers yet."
   }
 }

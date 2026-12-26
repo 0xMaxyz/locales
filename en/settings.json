@@ -1538,7 +1538,9 @@
       "seats": "Seats",
       "unlimited": "Unlimited",
       "gb": "{{count}} GB",
-      "usedOf": "{{used}} of {{cap}}"
+      "usedOf": "{{used}} of {{cap}}",
+      "publicApps": "Public apps open",
+      "publicRequestsPerMonth": "Requests from outside per month"
     },
     "interval": {
       "monthly": "Billed monthly",
@@ -1592,7 +1594,11 @@
         "monthly": "{{price}} a month",
         "annual": "{{price}} a year",
         "custom": "{{price}}, custom billing"
-      }
+      },
+      "publicAppCount_one": "{{n}} public app at a time",
+      "publicAppCount_other": "{{n}} public apps at a time",
+      "publicRequestCount_one": "{{n}} request from outside a month",
+      "publicRequestCount_other": "{{n}} requests from outside a month"
     }
   },
   "referralCredits": {
