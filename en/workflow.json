@@ -1168,5 +1168,99 @@
       }
     },
     "version": "v{{number}}"
+  },
+  "file": {
+    "export": "Export",
+    "exportFor": "Export {{name}}",
+    "exportTitle": "Export to a file",
+    "name": "File name",
+    "inside": "Inside",
+    "find": "Find by name",
+    "alsoIn": "Comes along",
+    "permissions": "With their permissions",
+    "leftOut": "Left out",
+    "notes": "Look at these before you share it",
+    "stops": "These stop the export",
+    "checkFailed": "Couldn't check this. Try again.",
+    "exportFailed": "Couldn't export this. Try again.",
+    "exportChanged": "Something changed in the meantime. Look at the lists again.",
+    "download": "Download",
+    "cancel": "Cancel",
+    "close": "Close",
+    "import": "Import",
+    "importFile": "Import a file",
+    "importing": "Import {{name}}",
+    "notCertified": "Not certified",
+    "notJson": "That file isn't valid JSON.",
+    "notWorkflows": "This file holds no workflows from Eduba.",
+    "kind": {
+      "workflow": "Workflow",
+      "subflow": "Subflow",
+      "form": "Form",
+      "role": "Role"
+    },
+    "state": {
+      "new": "New",
+      "same": "Already here",
+      "different": "Differs from the one here"
+    },
+    "action": {
+      "create": "Create",
+      "copy": "Keep both, as “{{name}}”",
+      "use": "Use the one here",
+      "skip": "Leave out"
+    },
+    "actionFor": "What to do with {{name}}",
+    "chooseRole": "Choose a role",
+    "newRole": "Create this role",
+    "needed": "Something else needs it",
+    "rights": "Permissions of the new role",
+    "unknownRight": "Not available here",
+    "allow": "Allow",
+    "deny": "Deny",
+    "emptied": {
+      "person": "Named a person",
+      "group": "Named a group",
+      "role": "Named a role that is gone",
+      "item": "Named something of the other workspace",
+      "workflow": "Named a workflow that isn't in the file"
+    },
+    "emptiedHere": {
+      "person": "Names a person",
+      "group": "Names a group",
+      "role": "Names a role that is gone",
+      "item": "Names something of this workspace",
+      "workflow": "Names a workflow that isn't in the file"
+    },
+    "note": {
+      "named": "Holds a person's name",
+      "address": "Holds an address"
+    },
+    "stop": {
+      "secret": "Looks like a password or key",
+      "item": "Holds the ID of something in this workspace",
+      "expression": "Holds a formula for the engine",
+      "unsupported": "Holds something the designer can't draw",
+      "call": "Uses a subflow that is gone",
+      "empty": "Nothing is drawn yet"
+    },
+    "refused": {
+      "file_invalid": "This file can't be imported.",
+      "file_newer": "A newer version of Eduba made this file.",
+      "file_too_large": "This file is too large. The limit is 5 MB.",
+      "block_incompat": "This file uses steps that this workspace doesn't have.",
+      "workflow_file_changed": "Something here changed in the meantime. Look at the list again.",
+      "workflow_file_choice": "One of the choices isn't possible any more. Look at the list again.",
+      "other": "Couldn't import this file. Try again."
+    },
+    "done": "Imported",
+    "order": "Publish in this order",
+    "open": "Open {{name}}",
+    "kinds": {
+      "workflow": "Workflows",
+      "subflow": "Subflows",
+      "form": "Forms",
+      "role": "Roles"
+    }
   }
 }

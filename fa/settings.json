@@ -1546,7 +1546,8 @@
       "subflows_other": "{{count}} زیرگردش",
       "forms_one": "{{count}} فرم",
       "forms_other": "{{count}} فرم",
-      "counts": "{{flows}}، {{forms}}"
+      "counts": "{{flows}}، {{forms}}",
+      "exportFile": "خروجی فایل"
     }
   },
   "members": {
