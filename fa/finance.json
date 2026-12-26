@@ -1546,6 +1546,9 @@
     },
     "posted": "سند حسابداری",
     "postsOnApproval": "سند پس از تأیید",
-    "mayBeTwice": "شاید دو بار وارد شده باشد"
+    "mayBeTwice": "شاید دو بار وارد شده باشد",
+    "openBills": "فاکتورهای باز",
+    "openMore_one": "{{count}} فاکتور دیگر",
+    "openMore_other": "{{count}} فاکتور دیگر"
   }
 }

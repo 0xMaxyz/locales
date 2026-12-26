@@ -1546,6 +1546,9 @@
     },
     "posted": "Voucher",
     "postsOnApproval": "Posts on approval",
-    "mayBeTwice": "Perhaps it is entered twice"
+    "mayBeTwice": "Perhaps it is entered twice",
+    "openBills": "Open bills",
+    "openMore_one": "{{count}} more",
+    "openMore_other": "{{count}} more"
   }
 }
