@@ -5,8 +5,10 @@
   "loading": "در حال بارگذاری…",
   "greeting": {
     "morning": "صبح بخیر، {{name}}",
+    "noon": "ظهر بخیر، {{name}}",
     "afternoon": "عصر بخیر، {{name}}",
     "evening": "شب بخیر، {{name}}",
+    "night": "شب بخیر، {{name}}",
     "plain": "خوش آمدید"
   },
   "customize": "شخصی‌سازی",
