@@ -86,7 +86,8 @@
     "matched": "This is matched with other entries. Undo the match first.",
     "not_together": "These two amounts can’t be matched with each other.",
     "less_open": "Less than this is still open. Load the page again.",
-    "before_items": "The date can’t be before the entries that are matched."
+    "before_items": "The date can’t be before the entries that are matched.",
+    "agreed": "Bank and books are agreed on that day. Choose a later day, or have the reconciliation opened again."
   },
   "calendar": {
     "persian": "Persian",
@@ -1761,7 +1762,9 @@
       "cheque_not_in_hand": "Choose a cheque that is in hand.",
       "cheque_reason_missing": "Nobody has seen this cheque confirmed in Sayad. Say why it is passed on.",
       "chequebook_missing": "Choose a chequebook.",
-      "leaf_unfit": "This leaf is used already, or is not in the chequebook."
+      "leaf_unfit": "This leaf is used already, or is not in the chequebook.",
+      "cheque_not_there_yet": "This cheque came in after that day. Choose a later day.",
+      "cheque_after_opening": "This cheque is later than the opening balance. Enter it with a receipt or a payment."
     }
   },
   "balances": {
@@ -2069,12 +2072,14 @@
       "cheque_state": "This can’t be done with the cheque as it is now. Look at it again.",
       "less_open": "Something it paid has been matched in another way since. Undo that match first.",
       "settled_over": "It would settle more than its amount. Look at what it pays.",
-      "cheque_moved": "Somebody has recorded another step meanwhile. Look at the cheque again.",
+      "cheque_moved": "Another cheque takes its place. Take the receipt of that one back first, or delete its draft.",
       "unknown_reference": "Something chosen here is no longer there. Reload the page.",
       "document_invalid": "Something is missing. See what is marked.",
       "money_account_closed": "This account is only for some people, and you are not one of them.",
       "leaves_taken": "Some of these numbers are in another chequebook of this account.",
-      "leaf_used": "A cheque was written on this leaf meanwhile. Open the page again."
+      "leaf_used": "A cheque was written on this leaf meanwhile. Open the page again.",
+      "second_person": "In this company a second person must do this.",
+      "needs_approval": "Its payment went through approval, so the cheque can't be cancelled here."
     },
     "edit": "Edit",
     "weeksOwn": "To be paid, by due week",
@@ -2120,5 +2125,16 @@
       "guaranteeHint": "To whom, and for what"
     },
     "details": "Details"
+  },
+  "reconcile": {
+    "errors": {
+      "agreed": "These days are agreed already, so nothing on this account changes in them. Open the reconciliation again first."
+    }
+  },
+  "runs": {
+    "errors": {
+      "needs_approval": "Payments of this size need approval. Send the run for approval.",
+      "no_route": "Payments of this size need approval, and there is no approval route for payment runs yet. Ask whoever sets up approval routes."
+    }
   }
 }
