@@ -40,7 +40,7 @@
     "finance_ledgerCheckFailed": "The books need attention",
     "run_paused": "Work was paused",
     "run_resumed": "Work goes on",
-    "finance_voucherReturned": "A voucher came back to you",
+    "finance_voucherReturned": "A finance document came back to you",
     "app_publicLinkNotice": "The public page of an app needs you"
   },
   "reset": {
@@ -56,7 +56,8 @@
     "balances": "Accounts whose balance is not the sum of their entries: {{names}}.",
     "numbers": "Voucher numbers that are missing: {{names}}.",
     "chain": "Final vouchers that were changed, starting at voucher {{names}}.",
-    "listSeparator": ", "
+    "listSeparator": ", ",
+    "openItems": "Accounts whose unpaid amounts don’t add up to their balance: {{names}}."
   },
   "prefs": {
     "title": "Notification preferences",

@@ -40,7 +40,7 @@
     "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
     "run_paused": "کار متوقف شد",
     "run_resumed": "کار ادامه پیدا کرد",
-    "finance_voucherReturned": "یک سند به شما برگشت",
+    "finance_voucherReturned": "یک سند مالی به شما برگشت",
     "app_publicLinkNotice": "صفحهٔ عمومی یک برنامک به شما نیاز دارد"
   },
   "reset": {
@@ -56,7 +56,8 @@
     "balances": "ماندهٔ این حساب‌ها با جمع گردششان برابر نیست: {{names}}.",
     "numbers": "این شماره‌های سند جا افتاده است: {{names}}.",
     "chain": "سندهای قطعی از سند {{names}} به بعد دست خورده است.",
-    "listSeparator": "، "
+    "listSeparator": "، ",
+    "openItems": "جمع مبالغ تسویه‌نشدهٔ این حساب‌ها با مانده‌شان برابر نیست: {{names}}."
   },
   "prefs": {
     "title": "ترجیحات اعلان‌ها",
