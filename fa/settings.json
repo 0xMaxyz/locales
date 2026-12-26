@@ -56,7 +56,11 @@
     "calendar": "تقویم کاری",
     "financeLimits": "اختیارات و تفکیک وظایف",
     "financeRoutes": "مسیرهای تأیید",
-    "financeStarts": "شروع خودکار"
+    "financeStarts": "شروع خودکار",
+    "financePosting": "قواعد ثبت سند",
+    "financeCategories": "دسته‌های خرید و فروش",
+    "financeTerms": "شرایط پرداخت",
+    "financeMoneyAccounts": "حساب‌های بانکی و صندوق"
   },
   "files": {
     "title": "فایل‌های وظیفه",
