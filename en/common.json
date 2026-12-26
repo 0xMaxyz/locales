@@ -51,7 +51,8 @@
     "display": "Display",
     "language": "Language & region",
     "profile": "Profile",
-    "account": "Account"
+    "account": "Account",
+    "supplier": "Supplier"
   },
   "topbar": {
     "home": "Home",
