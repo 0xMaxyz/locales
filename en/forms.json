@@ -533,5 +533,75 @@
       "within": "At most {{max}}",
       "outside": "Above {{max}}"
     }
+  },
+  "groups": {
+    "title": "Reusable groups",
+    "one": "Reusable group",
+    "version": "v{{version}}",
+    "list": {
+      "kind": "What to list",
+      "new": "New group",
+      "loading": "Loading groups…",
+      "error": "The reusable groups could not be loaded.",
+      "actionError": "The group could not be changed.",
+      "empty": "No reusable groups yet",
+      "emptyArchived": "No archived groups.",
+      "column": "Group",
+      "find": "Find a group",
+      "noMatch": "No matching groups.",
+      "used_one": "{{count}} form",
+      "used_other": "{{count}} forms",
+      "older_one": "{{count}} on an older version",
+      "older_other": "{{count}} on an older version",
+      "create": {
+        "title": "New group",
+        "namePlaceholder": "Supplier details",
+        "error": "The group could not be created."
+      }
+    },
+    "editor": {
+      "back": "Reusable groups",
+      "nameLabel": "Group name",
+      "untitled": "Untitled group",
+      "archivedNotice": "This group is archived. Restore it from the list to edit it.",
+      "issuesTitle": "This group cannot be published yet",
+      "usedIn": "Used in",
+      "notUsed": "No form uses this group yet."
+    },
+    "palette": {
+      "fields": "Fields",
+      "all": "All reusable groups",
+      "empty": "No published groups yet.",
+      "loadError": "The reusable groups could not be loaded."
+    },
+    "addFailed": "The group could not be added. Try again.",
+    "panel": {
+      "open": "Open",
+      "keys": "Keys",
+      "unlink": "Unlink from the reusable group",
+      "setThere": "Set in the reusable group",
+      "yes": "Yes",
+      "no": "No",
+      "options": "Options"
+    },
+    "save": {
+      "action": "Save as reusable group",
+      "empty": "Add a field to the group first.",
+      "name": "Name",
+      "submit": "Save",
+      "cancel": "Cancel",
+      "failed": "The group could not be saved. Try again."
+    },
+    "outside": {
+      "shown": "“{{field}}” shows only for some values of “{{other}}”, which is outside this group.",
+      "required": "“{{field}}” is required only for some values of “{{other}}”, which is outside this group.",
+      "calc": "“{{field}}” is calculated from “{{other}}”, which is outside this group.",
+      "compare": "“{{field}}” is compared with “{{other}}”, which is outside this group."
+    },
+    "publish": {
+      "holders": "Forms that can be updated to v{{version}}",
+      "invalid": "Fix the problems in the group first.",
+      "failed": "The group could not be published."
+    }
   }
 }
