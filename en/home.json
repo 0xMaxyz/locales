@@ -138,6 +138,16 @@
     "prepared": {
       "name": "Prepared for you",
       "desc": "Forms the assistant filled from files, waiting for your check."
+    },
+    "apps": {
+      "name": "Apps",
+      "desc": "The apps you use most.",
+      "all": "All apps"
+    },
+    "requests": {
+      "name": "My requests",
+      "desc": "Your open requests and who has each.",
+      "empty": "You have no open requests."
     }
   },
   "library": {
@@ -209,7 +219,8 @@
     "sort": "Sort",
     "sortLate": "Most late first",
     "sortLeast": "Least work first",
-    "clear": "Clear"
+    "clear": "Clear",
+    "paused": "Paused"
   },
   "goToMyWork": "Go to my work",
   "kpiHint": {
