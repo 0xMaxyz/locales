@@ -48,7 +48,9 @@
     "financeSales": "Sales",
     "financeInvoices": "Invoices",
     "financeTreasury": "Treasury",
-    "financePayments": "Receipts and payments"
+    "financePayments": "Receipts and payments",
+    "financeReceivables": "Receivables",
+    "financePayables": "Payables"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

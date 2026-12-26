@@ -669,7 +669,8 @@
       "address": "Address",
       "contactName": "Contact",
       "iban": "IBAN",
-      "bankName": "Bank"
+      "bankName": "Bank",
+      "dueDate": "Due date"
     },
     "field": "What is needed",
     "inFile": "Column in the file",
@@ -758,7 +759,8 @@
       "postalCode_invalid": "This postal code can't be right.",
       "iban_invalid": "This IBAN can't be right.",
       "text_long": "One of the texts in this row is too long.",
-      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts."
+      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts.",
+      "date_invalid": "This is no date. Write it like 1405/10/04 or 2026-12-25."
     },
     "columnsOf": {
       "suppliers": {
@@ -1724,5 +1726,80 @@
       "item_unfit": "This can’t be matched here.",
       "item_disputed": "This bill is disputed. Settle the dispute first or leave it out."
     }
+  },
+  "balances": {
+    "title": {
+      "customer": "Receivables",
+      "supplier": "Payables"
+    },
+    "owes": {
+      "customer": "Owes",
+      "supplier": "We owe"
+    },
+    "empty": {
+      "customer": "Nobody owes anything on this day.",
+      "supplier": "We owe nothing on this day."
+    },
+    "count": {
+      "customer_one": "{{count}} customer",
+      "customer_other": "{{count}} customers",
+      "supplier_one": "{{count}} supplier",
+      "supplier_other": "{{count}} suppliers"
+    },
+    "openItems": {
+      "customer": "Open invoices",
+      "supplier": "Open bills"
+    },
+    "at": "At",
+    "nextDue": "Next due",
+    "limit": "Limit",
+    "unused": "On account",
+    "overLimit": "Over the credit limit of",
+    "byAge": "By age",
+    "bands": {
+      "notDue": "Not due yet",
+      "to30": "1 to 30 days late",
+      "to90": "31 to 90 days late",
+      "over90": "Over 90 days late"
+    },
+    "short": {
+      "notDue": "Not due",
+      "to30": "1–30",
+      "to90": "31–90",
+      "over90": "Over 90"
+    },
+    "views": {
+      "all": "By age",
+      "soon": "Due in 14 days",
+      "late": "Late",
+      "overLimit": "Over the limit"
+    },
+    "thisYear": "Invoiced this year",
+    "items_one": "{{count}} invoice",
+    "items_other": "{{count}} invoices",
+    "paysAfter": "Pays on average after",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "allPaid": "Nothing is open.",
+    "nothingYet": "Nothing has been invoiced to this customer yet."
+  },
+  "statement": {
+    "title": "Statement of account",
+    "openItems": "Open items",
+    "from": "From",
+    "to": "To",
+    "on": "On",
+    "document": "Document",
+    "balance": "Balance, {{unit}}",
+    "open": "Open, {{unit}}",
+    "broughtForward": "Brought forward",
+    "closing": {
+      "customer": "To pay, {{unit}}",
+      "supplier": "We owe, {{unit}}"
+    },
+    "shown": "Shown",
+    "language": "Language",
+    "onlyOpen": "Only open items",
+    "ages": "Age of the debt"
   }
 }

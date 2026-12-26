@@ -48,7 +48,9 @@
     "financeSales": "فروش",
     "financeInvoices": "فاکتورهای فروش",
     "financeTreasury": "خزانه‌داری",
-    "financePayments": "دریافت و پرداخت"
+    "financePayments": "دریافت و پرداخت",
+    "financeReceivables": "دریافتنی‌ها",
+    "financePayables": "پرداختنی‌ها"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
