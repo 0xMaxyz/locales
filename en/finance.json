@@ -1618,7 +1618,8 @@
     "pay": {
       "purchase": "Pay",
       "sale": "Record a receipt"
-    }
+    },
+    "unreadable": "A field that is marked red is no number. Correct it first."
   },
   "payments": {
     "title": "Receipts and payments",
