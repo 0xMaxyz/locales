@@ -1174,6 +1174,12 @@
     },
     "done": "Imported",
     "order": "Publish in this order",
-    "open": "Open {{name}}"
+    "open": "Open {{name}}",
+    "kinds": {
+      "workflow": "Workflows",
+      "subflow": "Subflows",
+      "form": "Forms",
+      "role": "Roles"
+    }
   }
 }
