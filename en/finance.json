@@ -2124,7 +2124,11 @@
       "note": "Note",
       "guaranteeHint": "To whom, and for what"
     },
-    "details": "Details"
+    "details": "Details",
+    "barred": {
+      "second_person": "The other steps are for a second person.",
+      "needs_approval": "An approval decided on its payment, so it can’t be cancelled here."
+    }
   },
   "reconcile": {
     "errors": {
