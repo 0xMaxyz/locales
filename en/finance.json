@@ -1023,6 +1023,17 @@
       },
       "bankDetails": {
         "changed": "Bank details entered or changed"
+      },
+      "chequeIn": {
+        "bounced": "Received cheque bounced",
+        "due": "Received cheque due tomorrow"
+      },
+      "chequeOut": {
+        "bounced": "Our own cheque bounced",
+        "due": "Our own cheque due tomorrow"
+      },
+      "paymentRun": {
+        "released": "Payment run released"
       }
     },
     "fields": {
