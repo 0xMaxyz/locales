@@ -810,7 +810,8 @@
       "invoice": "Invoices",
       "creditNote": "Credit notes",
       "receipt": "Receipts",
-      "payment": "Payments"
+      "payment": "Payments",
+      "paymentRun": "Payment runs"
     },
     "people_one": "{{count}} person",
     "people_other": "{{count}} people",
@@ -872,7 +873,8 @@
       "invoice": "Invoices",
       "creditNote": "Credit notes",
       "receipt": "Receipts",
-      "payment": "Payments"
+      "payment": "Payments",
+      "paymentRun": "Payment runs"
     },
     "any": "Any amount",
     "over": "Over {{over}}",
@@ -899,7 +901,8 @@
       "invoice": "Invoices: {{band}}",
       "creditNote": "Credit notes: {{band}}",
       "receipt": "Receipts: {{band}}",
-      "payment": "Payments: {{band}}"
+      "payment": "Payments: {{band}}",
+      "paymentRun": "Payment runs: {{band}}"
     },
     "secondPerson": "A second person must post these",
     "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
