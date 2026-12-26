@@ -1089,7 +1089,8 @@
       "subflows_other": "{{count}} subflows",
       "forms_one": "{{count}} form",
       "forms_other": "{{count}} forms",
-      "counts": "{{flows}}, {{forms}}"
+      "counts": "{{flows}}, {{forms}}",
+      "exportFile": "Export file"
     }
   },
   "fieldHints": {
