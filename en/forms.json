@@ -116,7 +116,8 @@
         "readonly": "read-only",
         "requiredWhen": "required only when",
         "compare": "comparison",
-        "errorText": "error message"
+        "errorText": "error message",
+        "page": "page"
       }
     },
     "issues": {
@@ -159,7 +160,12 @@
       "compareInvalid": "“{{key}}” must be compared with a field of the same type.",
       "errorTextInvalid": "The error message of “{{key}}” must be plain text of at most 200 characters.",
       "formatInvalid": "“{{key}}” must have one format from the list.",
-      "moneyInvalid": "“{{key}}” can’t hold money. Only a number can, with a currency."
+      "moneyInvalid": "“{{key}}” can’t hold money. Only a number can, with a currency.",
+      "pagesCount": "A form with pages needs 2 to 20 of them.",
+      "pageLoose": "This is not on a page. In a form with pages, everything is on one.",
+      "pageTitle": "The page has no title.",
+      "pageEmpty": "The page is empty.",
+      "pagePlace": "Only a group at the top of the form can be a page."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -500,6 +506,13 @@
       },
       "unreadable": "This is not an amount in this currency.",
       "tooLarge": "This amount is too large for a form."
+    },
+    "pages": {
+      "label": "Pages",
+      "place": "Page {{page}} of {{count}}",
+      "next": "Next",
+      "back": "Back",
+      "problem": "Something is missing or wrong"
     }
   },
   "attachment": {
