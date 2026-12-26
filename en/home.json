@@ -5,8 +5,10 @@
   "loading": "Loading…",
   "greeting": {
     "morning": "Good morning, {{name}}",
+    "noon": "Good afternoon, {{name}}",
     "afternoon": "Good afternoon, {{name}}",
     "evening": "Good evening, {{name}}",
+    "night": "Good night, {{name}}",
     "plain": "Welcome back"
   },
   "customize": "Customize",
@@ -136,6 +138,16 @@
     "prepared": {
       "name": "Prepared for you",
       "desc": "Forms the assistant filled from files, waiting for your check."
+    },
+    "apps": {
+      "name": "Apps",
+      "desc": "The apps you use most.",
+      "all": "All apps"
+    },
+    "requests": {
+      "name": "My requests",
+      "desc": "Your open requests and who has each.",
+      "empty": "You have no open requests."
     }
   },
   "library": {

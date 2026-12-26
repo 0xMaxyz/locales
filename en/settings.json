@@ -1517,6 +1517,7 @@
       "sub": "The caps included with your current plan.",
       "publishedWorkflows": "Published workflows",
       "runsPerMonth": "Runs per month",
+      "requestsPerMonth": "Requests per month",
       "storage": "Storage",
       "seats": "Seats",
       "unlimited": "Unlimited",
@@ -1569,6 +1570,8 @@
       "workflowCount_other": "{{n}} workflows",
       "runCount_one": "{{n}} run a month",
       "runCount_other": "{{n}} runs a month",
+      "requestCount_one": "{{n}} request a month",
+      "requestCount_other": "{{n}} requests a month",
       "price": {
         "monthly": "{{price}} a month",
         "annual": "{{price}} a year",
