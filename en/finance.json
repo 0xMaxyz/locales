@@ -1855,7 +1855,8 @@
     "sums": {
       "inHand": "In hand",
       "inBank": "In collection",
-      "toPay": "To be paid"
+      "toPay": "To be paid",
+      "week": "In the next 7 days"
     },
     "views": {
       "inHand": "In hand",
@@ -1865,20 +1866,23 @@
       "bounced": "Bounced",
       "passedOn": "Passed on",
       "gone": "Returned or cancelled",
-      "all": "All"
+      "all": "All",
+      "clearedOwn": "Paid",
+      "goneOwn": "Cancelled or stopped"
     },
     "states": {
       "inHand": "In hand",
       "inBank": "In collection",
       "passedOn": "Passed on",
-      "written": "Written",
-      "handedOver": "Handed over",
+      "written": "Not handed over yet",
+      "handedOver": "With the supplier",
       "cleared": "Cleared",
       "bounced": "Bounced",
       "returned": "Returned",
       "replaced": "Replaced",
       "stopped": "Stopped",
-      "cancelled": "Cancelled"
+      "cancelled": "Cancelled",
+      "paid": "Paid"
     },
     "events": {
       "entered": "Entered as an earlier cheque",
@@ -1892,7 +1896,8 @@
       "returned": "Returned",
       "replaced": "Replaced by another cheque",
       "stopped": "Payment stopped",
-      "cancelled": "Cancelled"
+      "cancelled": "Cancelled",
+      "paid": "Paid by the bank"
     },
     "undid": "Taken back: {{step}}",
     "sayad": {
@@ -1991,7 +1996,7 @@
       "returned": "Return",
       "replaced": "Exchange the cheques",
       "undone": "Undo last step",
-      "handedOver": "Hand over",
+      "handedOver": "Handed over",
       "stopped": "Stop payment",
       "cancelled": "Cancel cheque"
     },
@@ -2001,7 +2006,10 @@
       "bounced": "Cheque {{number}} bounced",
       "returned": "Return cheque {{number}}?",
       "replaced": "A new cheque for {{number}}",
-      "undone": "Undo the last step of {{number}}?"
+      "undone": "Undo the last step of {{number}}?",
+      "handedOver": "Hand over cheque {{number}}?",
+      "stopped": "Stop payment of cheque {{number}}?",
+      "cancelled": "Cancel cheque {{number}}?"
     },
     "about": {
       "sentToBank": "It moves to cheques in collection until the bank answers.",
@@ -2009,7 +2017,10 @@
       "bounced": "What it had paid is open again. If the bank paid a part, only the rest opens.",
       "returned": "The cheque leaves your hands, and what it had paid is open again.",
       "replaced": "The old cheque goes back, and the new one pays the same.",
-      "undone": "For a step that was recorded by mistake. A reversing voucher is posted."
+      "undone": "For a step that was recorded by mistake. A reversing voucher is posted.",
+      "handedOver": "The cheque is no longer with you. Nothing is posted.",
+      "stopped": "Tell the bank yourself: this only records it. The debt is open again.",
+      "cancelled": "The leaf is spoilt and what the cheque had paid is open again."
     },
     "depositMany_one": "Send {{count}} cheque to the bank",
     "depositMany_other": "Send {{count}} cheques to the bank",
@@ -2061,8 +2072,52 @@
       "cheque_moved": "Somebody has recorded another step meanwhile. Look at the cheque again.",
       "unknown_reference": "Something chosen here is no longer there. Reload the page.",
       "document_invalid": "Something is missing. See what is marked.",
-      "money_account_closed": "This account is only for some people, and you are not one of them."
+      "money_account_closed": "This account is only for some people, and you are not one of them.",
+      "leaves_taken": "Some of these numbers are in another chequebook of this account.",
+      "leaf_used": "A cheque was written on this leaf meanwhile. Open the page again."
     },
-    "edit": "Edit"
+    "edit": "Edit",
+    "weeksOwn": "To be paid, by due week",
+    "notHandedOver": "Not handed over yet",
+    "paysTotal": "Total",
+    "stopWhy": "Why",
+    "stopHint": "The law allows a stop only for these reasons.",
+    "books": {
+      "title": "Chequebooks",
+      "book": "Chequebook",
+      "series": "Series",
+      "seriesHint": "As printed on the leaves, if there is one",
+      "leaves": "Leaves",
+      "kinds": {
+        "paid": "Paid",
+        "toPay": "To be paid",
+        "void": "Cancelled or stopped",
+        "guarantee": "Given as a guarantee",
+        "unused": "Unused"
+      },
+      "none": "No chequebooks yet. Add one to write cheques from it.",
+      "left_one": "{{count}} left",
+      "left_other": "{{count}} left",
+      "finished": "Finished",
+      "addTitle": "Add a chequebook",
+      "addLeaves_one": "Add {{count}} leaf",
+      "addLeaves_other": "Add {{count}} leaves",
+      "firstNumber": "First number",
+      "lastNumber": "Last number",
+      "rangeWrong": "A chequebook has 1 to 1,000 leaves.",
+      "receivedOn": "Received from the bank on",
+      "remove": "Remove chequebook",
+      "removeTitle": "Remove this chequebook?",
+      "removeBody": "None of its leaves was used:",
+      "leafTitle": "Leaf {{number}}",
+      "leafStates": {
+        "unused": "Unused",
+        "cancelled": "Cancelled",
+        "stopped": "Lost or stopped",
+        "guarantee": "Given as a guarantee"
+      },
+      "note": "Note",
+      "guaranteeHint": "To whom, and for what"
+    }
   }
 }
