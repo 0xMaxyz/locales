@@ -464,7 +464,8 @@
       "next": "Next",
       "rows_one": "{{count}} row",
       "rows_other": "{{count}} rows",
-      "answeredOffline": "Answered offline {{answered}}, arrived {{arrived}}"
+      "answeredOffline": "Answered offline {{answered}}, by the phone's clock. Arrived {{arrived}}.",
+      "answeredOfflineClock": "Answered offline. The phone's clock was wrong, so the time is not known. Arrived {{arrived}}."
     },
     "dueChip": {
       "overdue": "Overdue {{when}}",
@@ -794,7 +795,9 @@
       "notYours": "Not sent: this step is with somebody else now",
       "paused": "Not sent: this work is paused",
       "off": "Not sent: your workspace turned off offline answers",
-      "refused": "Not sent: this step no longer takes this answer"
+      "refused": "Not sent: this step no longer takes this answer",
+      "form": "Not sent: this step asks something else now",
+      "signature": "Not sent: this signature is not accepted"
     },
     "answeredAt": "Answered {{when}}",
     "submitted": "Submitted {{when}}",
@@ -823,6 +826,20 @@
     "signOutAnyway": "Sign out",
     "notHere": "This task is not on this phone. Open it when you are connected.",
     "toMyWork": "My Work",
-    "needsConnection": "A signed answer can only be sent with a connection."
+    "needsConnection": "This phone could not keep your answer. Submit it again when you are connected.",
+    "files": "Files need a connection.",
+    "form": {
+      "now": "Asked now",
+      "gone": "No longer asked",
+      "new": "New",
+      "required": "Required now",
+      "drawn": "Must be drawn",
+      "same": "Unchanged",
+      "file": "File"
+    },
+    "newComments_one": "{{count}} new comment",
+    "newComments_other": "{{count}} new comments",
+    "newFiles_one": "{{count}} new file",
+    "newFiles_other": "{{count}} new files"
   }
 }
