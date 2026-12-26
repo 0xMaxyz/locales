@@ -2077,7 +2077,8 @@
       "add_one": "Add {{count}} cheque",
       "add_other": "Add {{count}} cheques",
       "noHeadings": "No column with cheque numbers and amounts was found. Give the columns headings in the first rows of the file.",
-      "tooMany": "A file can have up to {{count}} cheques. Split it."
+      "tooMany": "A file can have up to {{count}} cheques. Split it.",
+      "withoutSayad": "Leave the Sayad ID empty"
     },
     "errors": {
       "cheque_state": "This can’t be done with the cheque as it is now. Look at it again.",
