@@ -2118,6 +2118,7 @@
       },
       "note": "Note",
       "guaranteeHint": "To whom, and for what"
-    }
+    },
+    "details": "Details"
   }
 }
