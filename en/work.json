@@ -765,7 +765,8 @@
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
     "handOverFailed": "Not handed over",
-    "pausedStep": "Paused:"
+    "pausedStep": "Paused:",
+    "waitingStep": "Waiting to be sent:"
   },
   "confirm": {
     "armed": "Confirm?"

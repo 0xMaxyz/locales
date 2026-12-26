@@ -765,7 +765,8 @@
     "handOverCount_other": "واگذاری {{count, number}} مورد به {{name}}",
     "handedOver": "واگذار شد",
     "handOverFailed": "واگذار نشد",
-    "pausedStep": "متوقف:"
+    "pausedStep": "متوقف:",
+    "waitingStep": "در انتظار ارسال:"
   },
   "confirm": {
     "armed": "مطمئنید؟"
