@@ -37,7 +37,11 @@
     "financeAccounts": "سرفصل حساب‌ها",
     "financeDetails": "حساب‌های تفصیلی",
     "financeReview": "مرور حساب‌ها",
-    "financeTrialBalance": "تراز آزمایشی"
+    "financeTrialBalance": "تراز آزمایشی",
+    "financeLedger": "دفتر کل",
+    "financePurchases": "خرید",
+    "financeReports": "گزارش‌ها",
+    "financeSuppliers": "تأمین‌کنندگان"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

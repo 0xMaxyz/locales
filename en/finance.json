@@ -610,7 +610,8 @@
     "name": "Import",
     "title": {
       "accounts": "Import accounts",
-      "opening": "Import opening balances"
+      "opening": "Import opening balances",
+      "suppliers": "Import suppliers"
     },
     "openingOf": "Opening balances of {{year}}",
     "steps": {
@@ -620,7 +621,8 @@
     },
     "done": {
       "accounts": "Accounts",
-      "opening": "Voucher"
+      "opening": "Voucher",
+      "suppliers": "Suppliers"
     },
     "limited": "You work in some branches of this company. Accounts and opening balances belong to the whole company, so you can't import them.",
     "choose": "Choose a file",
@@ -630,7 +632,8 @@
     "template": "Download the template",
     "hint": {
       "accounts": "One account per row. An account goes under the one whose code its own starts with: 1101 under 11, and 11 under 1.",
-      "opening": "One balance per row, with the code of its account and, where the account asks for one, of its detail."
+      "opening": "One balance per row, with the code of its account and, where the account asks for one, of its detail.",
+      "suppliers": "One supplier per row. Only the name is needed. Bank details wait for a second person to check them."
     },
     "rows_one": "{{count}} row",
     "rows_other": "{{count}} rows",
@@ -648,7 +651,18 @@
       "detail": "Detail code",
       "description": "Description",
       "debit": "Debit",
-      "credit": "Credit"
+      "credit": "Credit",
+      "nationalId": "National ID",
+      "economicCode": "Economic code",
+      "registrationNumber": "Registration number",
+      "postalCode": "Postal code",
+      "phone": "Phone",
+      "email": "Email",
+      "city": "City",
+      "address": "Address",
+      "contactName": "Contact",
+      "iban": "IBAN",
+      "bankName": "Bank"
     },
     "field": "What is needed",
     "inFile": "Column in the file",
@@ -701,7 +715,8 @@
     "checkAgain": "Check again",
     "create": {
       "accounts": "Add the accounts",
-      "opening": "Create opening voucher"
+      "opening": "Create opening voucher",
+      "suppliers": "Add the suppliers"
     },
     "newAccounts": "New accounts",
     "existing": "Already in your chart",
@@ -727,8 +742,25 @@
       "nature_unknown": "The side is debit, credit or either.",
       "unknown_parent": "The account above it is neither in the file nor in your chart.",
       "parent_level": "It would go under a subsidiary account, and nothing goes there.",
-      "parent_inactive": "The account above it is switched off."
-    }
+      "parent_inactive": "The account above it is switched off.",
+      "supplier_name_missing": "The name is missing.",
+      "supplier_twice": "This name is in the file more than once.",
+      "supplier_code_taken": "Another party has this code. Leave it empty to get the next free one.",
+      "nationalId_invalid": "This national ID can't be right.",
+      "economicCode_invalid": "This economic code can't be right.",
+      "postalCode_invalid": "This postal code can't be right.",
+      "iban_invalid": "This IBAN can't be right.",
+      "text_long": "One of the texts in this row is too long.",
+      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts."
+    },
+    "columnsOf": {
+      "suppliers": {
+        "code": "Supplier code",
+        "name": "Supplier name"
+      }
+    },
+    "newSuppliers": "New suppliers",
+    "existingSuppliers": "Already there"
   },
   "excel": {
     "button": "Excel",
@@ -1031,5 +1063,129 @@
     "noAmounts": "No earlier step asks for a number. Add a money field to a form first.",
     "oneSide": "Add at least one debit and one credit line.",
     "posting": "Posted when the person who did the last step may post vouchers. Otherwise it waits as a draft."
+  },
+  "suppliers": {
+    "title": "Suppliers",
+    "supplier": "Supplier",
+    "new": "New supplier",
+    "code": "Code",
+    "bank": "Bank details",
+    "late": "Late",
+    "owe": "We owe",
+    "count_one": "{{count}} supplier",
+    "count_other": "{{count}} suppliers",
+    "empty": "You have no suppliers yet. Add one, or bring them in from a file.",
+    "none": "No supplier matches.",
+    "search": "Code, name or national ID",
+    "view": "Which suppliers",
+    "views": {
+      "all": "All",
+      "balance": "With a balance",
+      "hold": "On hold",
+      "bank": "Bank details to check"
+    },
+    "bankWaits_one": "The bank details of {{count}} supplier wait for a second person to check them. Until then, no transfer goes to them.",
+    "bankWaits_other": "The bank details of {{count}} suppliers wait for a second person to check them. Until then, no transfer goes to them.",
+    "bankShow": "Show them",
+    "onHold": "On hold",
+    "paymentsWait": "Transfers wait",
+    "searchRest_one": "{{count}} more. Search to find it.",
+    "searchRest_other": "{{count}} more. Search to find them.",
+    "banks": {
+      "none": "None",
+      "checked": "Checked",
+      "pending": "Not checked",
+      "changed": "Changed, not checked"
+    }
+  },
+  "party": {
+    "edit": "Edit supplier",
+    "newCustomer": "New customer",
+    "numberWrong": "This number can't be right. Check its digits.",
+    "useKnown": "Use this one",
+    "openKnown": "Open",
+    "knownCustomer": "A customer has this name. If it is the same business, add it as a supplier too: it stays one record.",
+    "keptOnCustomer": "This is also a customer, so name, phone and address are kept there.",
+    "openCustomer": "Open customer",
+    "codeHint": "Leave empty for the next free code",
+    "person": "A person, not a company",
+    "payWithin": "We pay within",
+    "paysWithin": "Pays within",
+    "companyTerms": "As the company usually does",
+    "category": "Usual category",
+    "categoryHint": "Bills start with it. It can be changed on each line.",
+    "creditLimit": "Credit limit",
+    "creditLimitHint": "Leave empty for no limit",
+    "hold": "On hold",
+    "holdHint": "Nothing is paid to them until this is switched off.",
+    "holdHintCustomer": "Nothing is invoiced to them until this is switched off.",
+    "holdReason": "Reason",
+    "isOnHold": "On hold: nothing is paid to them.",
+    "terms": "Details",
+    "owesUs": "Owes us",
+    "fields": {
+      "name": "Name",
+      "nationalId": "National ID",
+      "economicCode": "Economic code",
+      "registrationNumber": "Registration number",
+      "postalCode": "Postal code",
+      "contactName": "Contact",
+      "phone": "Phone",
+      "email": "Email",
+      "city": "City",
+      "address": "Address",
+      "notes": "Notes"
+    },
+    "bank": {
+      "add": "Add bank account",
+      "addBody": "A second person checks it before the first transfer.",
+      "changeTitle": "Change bank details",
+      "changeBody": "Until a second person has checked the new number, no transfer goes to either of the two.",
+      "iban": "IBAN (Sheba)",
+      "name": "Bank",
+      "holder": "Account holder",
+      "none": "No bank account yet. You need one to pay by transfer.",
+      "states": {
+        "pending": "Not checked",
+        "checked": "Checked",
+        "rejected": "Rejected",
+        "retired": "No longer used"
+      },
+      "change": "Change",
+      "retire": "Stop using",
+      "did": {
+        "checked": "Checked on {{date}} by",
+        "rejected": "Rejected on {{date}} by"
+      },
+      "enteredBy": "Entered on {{date}} by",
+      "showOld_one": "Show {{count}} old one",
+      "showOld_other": "Show {{count}} old ones",
+      "hideOld": "Hide old ones",
+      "checkTitle": "Bank details to check",
+      "yourTurn": "Your turn: check the bank details",
+      "before": "Before",
+      "new": "New",
+      "called": "I called this number and they confirmed it",
+      "calledHint": "Call a number you already had, not one from the letter or email about the change.",
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "rejectTitle": "Reject these bank details",
+      "rejectBody": "They are not used. What was checked before stays in use.",
+      "why": "Why",
+      "waits": "Someone who may post vouchers has to check them.",
+      "notYou": "You entered them, so somebody else has to check them."
+    },
+    "errors": {
+      "name_taken": "Someone else has this name already.",
+      "code_taken": "This code is in use already.",
+      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts.",
+      "numbers_invalid": "The numbers marked can't be right.",
+      "iban_invalid": "This IBAN can't be right. Check its digits.",
+      "iban_taken": "This account is there already.",
+      "second_person": "You entered these bank details, so somebody else has to confirm them.",
+      "decided": "Somebody has already decided on this.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "kept_elsewhere": "Name, phone and address of a customer are changed on the customer’s page."
+    }
   }
 }
