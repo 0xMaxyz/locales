@@ -451,7 +451,7 @@
           "placeholder": "Rule id (UUID)"
         },
         "advanced": {
-          "hint": "Raw AssigneeSpec JSON — for combined (any/all) specs or fixing a malformed value."
+          "hint": "The assignee as JSON text: to combine several (any/all), or to repair a broken value."
         },
         "taskSlot": {
           "hint": "Send this step to whoever the task is assigned to. Reassigning the task moves the step; the assignee needs no role.",
