@@ -1105,6 +1105,28 @@
       "formError": "The form did not load. You can go on without it.",
       "due": "Due {{when}}"
     },
+    "tests": {
+      "title": "Tests",
+      "run": "Run tests",
+      "save": "Save as a test",
+      "name": "Name of the test",
+      "taken": "There is a test with this name already.",
+      "full": "A workflow can have {{n}} tests.",
+      "passed": "Passed",
+      "failed": "Failed",
+      "remove": "Delete the test {{name}}",
+      "allPassed": "All tests passed.",
+      "publish": "These tests fail now",
+      "why": {
+        "stepGone": "The step {{where}} is no longer there.",
+        "fieldGone": "The form of {{where}} no longer has the field {{detail}}.",
+        "answerGone": "{{where}} no longer has the answer {{detail}}.",
+        "elsewhere": "It does not reach {{where}}. The work is at {{detail}}.",
+        "elsewhereNowhere": "It does not reach {{where}}. The work has ended.",
+        "ending": "After {{where}} the work goes to {{detail}}.",
+        "endingNowhere": "After {{where}} the work ends."
+      }
+    },
     "steps": {
       "add": "Add a step",
       "settings": "Settings of {{name}}",
