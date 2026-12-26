@@ -1756,7 +1756,9 @@
       "sayad_invalid": "A Sayad ID has 16 digits.",
       "sayad_used": "Another cheque has this Sayad ID.",
       "cheque_not_in_hand": "Choose a cheque that is in hand.",
-      "cheque_reason_missing": "Nobody has seen this cheque confirmed in Sayad. Say why it is passed on."
+      "cheque_reason_missing": "Nobody has seen this cheque confirmed in Sayad. Say why it is passed on.",
+      "chequebook_missing": "Choose a chequebook.",
+      "leaf_unfit": "This leaf is used already, or is not in the chequebook."
     }
   },
   "balances": {
