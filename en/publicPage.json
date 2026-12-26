@@ -90,5 +90,16 @@
     "submit": "Send the report",
     "done": "Thank you. We will look at this page.",
     "failed": "The report was not sent. Try again in a few minutes."
+  },
+  "files": {
+    "title": "Files",
+    "form": "Send a request",
+    "none": "There are no files for you yet",
+    "download": "Download",
+    "new": "New",
+    "until": "until {{date}}",
+    "failed": "The file could not be fetched. Load the page again, then try once more.",
+    "often": "Too many downloads. Wait a few minutes, then try again.",
+    "pages": "Pages"
   }
 }
