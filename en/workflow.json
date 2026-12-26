@@ -174,7 +174,8 @@
       "group": "A group",
       "fromData": "From the run's data",
       "byRule": "By a rule",
-      "several": "Several people"
+      "several": "Several people",
+      "choose": "Choose who acts"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
@@ -230,7 +231,47 @@
         "certified": "Certified",
         "tenant": "Tenant",
         "community": "Community"
-      }
+      },
+      "info": "About {{name}}",
+      "about": {
+        "start": {
+          "text": "The workflow begins here.",
+          "unlike": "Every workflow has one. It can hold the form that people fill in to start."
+        },
+        "end": {
+          "text": "This path finishes here.",
+          "unlike": "Other paths that are still open go on. Terminate stops them too."
+        },
+        "branch": {
+          "text": "The work takes one path, chosen by the conditions that you set.",
+          "unlike": "It asks no one. For a person's choice, put a Decision before it. Parallel takes every path."
+        },
+        "parallel": {
+          "text": "The work takes every path at the same time.",
+          "unlike": "Branch takes only one. Bring the paths together again with Join."
+        },
+        "join": {
+          "text": "Waits until every parallel path has arrived, then goes on once.",
+          "unlike": "It belongs to Parallel. Paths that split at a Branch need no Join."
+        },
+        "wait": {
+          "text": "Pauses for the time that you set, then goes on by itself.",
+          "unlike": "It waits for time only. To wait for people, use a step such as Task."
+        },
+        "terminate": {
+          "text": "Stops the whole run at once, with every path that is still open.",
+          "unlike": "End finishes only its own path."
+        },
+        "subflow": {
+          "unlike": "A subflow runs several steps as one. A block is a single step."
+        },
+        "emptySubflow": {
+          "text": "A step that will run a subflow. You choose or create the subflow later.",
+          "unlike": "A listed subflow is linked as soon as you add it."
+        }
+      },
+      "emptySubflow": "Empty subflow",
+      "emptySubflowName": "Subflow"
     },
     "properties": {
       "title": "Properties",
@@ -416,7 +457,7 @@
           "placeholder": "Rule id (UUID)"
         },
         "advanced": {
-          "hint": "Raw AssigneeSpec JSON — for combined (any/all) specs or fixing a malformed value."
+          "hint": "The assignee as JSON text: to combine several (any/all), or to repair a broken value."
         },
         "taskSlot": {
           "hint": "Send this step to whoever the task is assigned to. Reassigning the task moves the step; the assignee needs no role.",
@@ -492,6 +533,11 @@
         "hoursLabel": "Duration (hours)",
         "unconfigured": "Set a duration — an unconfigured Wait fails to deploy.",
         "invalid": "Enter a positive number of hours."
+      },
+      "progressWeight": {
+        "label": "Progress weight (hours)",
+        "hint": "How much this step counts in progress. Empty: its time allowed.",
+        "invalid": "Enter a number above zero."
       },
       "fieldTypes": {
         "string": "Short text",
@@ -663,6 +709,12 @@
           "open": "Open",
           "closed": "Closed"
         }
+      },
+      "linkSubflow": {
+        "missing": "No subflow is linked to this step yet.",
+        "choose": "Choose a subflow",
+        "create": "Create a new one",
+        "failed": "The subflow could not be created. Try again."
       }
     },
     "validation": {
@@ -856,6 +908,24 @@
     "minimap": {
       "open": "Open minimap",
       "close": "Close minimap"
+    },
+    "pad": {
+      "next": "Add next step",
+      "connect": "Connect to another step",
+      "more": "More tools",
+      "delete": "Delete",
+      "tools": {
+        "after_branch": "Add a branch",
+        "after_parallel": "Add parallel paths",
+        "after_wait": "Add a wait",
+        "after_end": "Add an end",
+        "after_terminate": "Add a terminate",
+        "to_branch": "Change to Branch",
+        "to_parallel": "Change to Parallel",
+        "to_end": "Change to End",
+        "to_terminate": "Change to Terminate",
+        "note": "Add a note"
+      }
     },
     "callable": {
       "action": "Use as a step",
