@@ -467,7 +467,7 @@
         },
         "content": {
           "label": "Content to evaluate",
-          "hint": "Optional — usually mapped from an upstream step."
+          "hint": "Optional text of your own. To let AI see earlier answers, add them under “What it reads”."
         },
         "instructions": {
           "label": "Extra instructions",
