@@ -231,6 +231,40 @@
         "certified": "Certified",
         "tenant": "Tenant",
         "community": "Community"
+      },
+      "info": "About {{name}}",
+      "about": {
+        "start": {
+          "text": "The workflow begins here.",
+          "unlike": "Every workflow has one. It can hold the form that people fill in to start."
+        },
+        "end": {
+          "text": "This path finishes here.",
+          "unlike": "Other paths that are still open go on. Terminate stops them too."
+        },
+        "branch": {
+          "text": "The work takes one path, chosen by the conditions that you set.",
+          "unlike": "It asks no one. For a person's choice, put a Decision before it. Parallel takes every path."
+        },
+        "parallel": {
+          "text": "The work takes every path at the same time.",
+          "unlike": "Branch takes only one. Bring the paths together again with Join."
+        },
+        "join": {
+          "text": "Waits until every parallel path has arrived, then goes on once.",
+          "unlike": "It belongs to Parallel. Paths that split at a Branch need no Join."
+        },
+        "wait": {
+          "text": "Pauses for the time that you set, then goes on by itself.",
+          "unlike": "It waits for time only. To wait for people, use a step such as Task."
+        },
+        "terminate": {
+          "text": "Stops the whole run at once, with every path that is still open.",
+          "unlike": "End finishes only its own path."
+        },
+        "subflow": {
+          "unlike": "A subflow runs several steps as one. A block is a single step."
+        }
       }
     },
     "properties": {
