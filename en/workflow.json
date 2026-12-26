@@ -527,6 +527,11 @@
         "unconfigured": "Set a duration — an unconfigured Wait fails to deploy.",
         "invalid": "Enter a positive number of hours."
       },
+      "progressWeight": {
+        "label": "Progress weight (hours)",
+        "hint": "How much this step counts in progress. Empty: its time allowed.",
+        "invalid": "Enter a number above zero."
+      },
       "fieldTypes": {
         "string": "Short text",
         "text": "Long text",
