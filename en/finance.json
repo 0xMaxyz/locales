@@ -1368,5 +1368,176 @@
     "onlySomeHint": "Only they enter receipts and payments with it. Whoever approves or posts them need not be one of them.",
     "addPerson": "Add a person",
     "leaveOut": "Leave out {{name}}"
+  },
+  "documents": {
+    "lists": {
+      "purchase": "Bills",
+      "sale": "Invoices"
+    },
+    "new": {
+      "purchase": "New bill",
+      "sale": "New invoice"
+    },
+    "empty": {
+      "purchase": "No bills yet. Enter the first one from the supplier's paper.",
+      "sale": "No invoices yet."
+    },
+    "search": {
+      "purchase": "Number or supplier",
+      "sale": "Number or customer"
+    },
+    "document": {
+      "purchase": "Bill",
+      "sale": "Invoice"
+    },
+    "party": {
+      "purchase": "Supplier",
+      "sale": "Customer"
+    },
+    "partyNumber": {
+      "purchase": "Supplier's number",
+      "sale": "Customer's reference"
+    },
+    "date": {
+      "purchase": "Bill date",
+      "sale": "Invoice date"
+    },
+    "kinds": {
+      "bill": "Bill",
+      "supplierCredit": "Supplier credit",
+      "invoice": "Invoice",
+      "creditNote": "Credit note"
+    },
+    "titleOf": "{{kind}} {{number}}",
+    "draftOf": "{{kind}}, draft",
+    "due": "Due",
+    "today": "Today",
+    "daysLate_one": "{{count}} day late",
+    "daysLate_other": "{{count}} days late",
+    "stillOpen": "Open",
+    "none": "Nothing matches.",
+    "searchRest_one": "{{count}} more. Search to find it.",
+    "searchRest_other": "{{count}} more. Search to find them.",
+    "views": {
+      "all": "All",
+      "open": "Open",
+      "draft": "Drafts",
+      "waiting": "Waiting for approval",
+      "late": "Late",
+      "disputed": "Disputed",
+      "settled": "Settled"
+    },
+    "states": {
+      "draft": "Draft",
+      "waiting": "Waiting for approval",
+      "disputed": "Disputed",
+      "takenBack": "Taken back",
+      "purchase": {
+        "open": "Ready to pay",
+        "part": "Partly paid",
+        "settled": "Paid"
+      },
+      "sale": {
+        "open": "Issued",
+        "part": "Partly paid",
+        "settled": "Paid"
+      },
+      "credit": {
+        "open": "Not used yet",
+        "part": "Partly used",
+        "settled": "Used"
+      }
+    },
+    "figures": {
+      "purchase": "We owe suppliers",
+      "sale": "Customers owe us",
+      "soon": "Due in 14 days",
+      "late": "Late"
+    },
+    "copyOf": "{{party}}: number {{number}} is entered twice, here and as {{other}}.",
+    "compare": "Compare",
+    "removeCopy": "Remove the copy",
+    "sameNumber": "Same number as {{number}}",
+    "sameAmount": "Same amount and day as {{number}}",
+    "deleteBody": "It has no number yet, so nothing is left of it in the books. Its files are deleted too.",
+    "lines": "Lines",
+    "category": "Category",
+    "chooseCategory": "Choose a category",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "unitPrice": "Unit price",
+    "vat": "VAT",
+    "vatAt": "VAT, {{percent}}",
+    "noVat": "No VAT",
+    "net": "Net",
+    "discount": "Discount",
+    "discountPercent": "Discount, %",
+    "toPay": {
+      "purchase": "To pay, {{unit}}",
+      "sale": "To pay, {{unit}}"
+    },
+    "toCredit": "Credit, {{unit}}",
+    "otherAccount": "Another account",
+    "moreFields": "Cost centre, project, discount, account",
+    "project": "Project",
+    "agreed": "As agreed: {{terms}}",
+    "onItsDay": "On its date",
+    "ownDate": "Another day",
+    "parts_one": "In {{count}} part",
+    "parts_other": "In {{count}} parts",
+    "part": "Part {{part}}",
+    "paper": "Supplier's paper",
+    "manageFiles": "All files",
+    "willPost": "Voucher it posts",
+    "hiddenAccount": "An account you may not see",
+    "noAccount": "No account yet",
+    "setUp": "Set up",
+    "settlements": {
+      "purchase": "Payments",
+      "sale": "Receipts"
+    },
+    "usedFor": "Used for",
+    "creditOf": "Credit of",
+    "dispute": "Dispute",
+    "settleDispute": "Dispute settled",
+    "disputeTitle": "Dispute this document?",
+    "disputeBody": "It stays in the books and is marked, so that nobody pays it by mistake.",
+    "isDisputed": "Disputed.",
+    "isTakenBack": "Taken back on {{date}}.",
+    "takeBackTitle": "Take back {{number}}?",
+    "takeBackBody": "A reversing voucher is posted. Both vouchers stay in the books, and the supplier's number is free to be entered again.",
+    "did": {
+      "takenBack": "took it back out of the books"
+    },
+    "errors": {
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "party_number_taken": "This supplier's bill with this number is posted already.",
+      "document_invalid": "Something is missing. See what is marked.",
+      "issued": "An issued invoice stays as it is. Correct it with a credit note.",
+      "credited": "A credit takes part of it back. Take that one back first.",
+      "matched": "Payments are matched to it. Undo those first.",
+      "invalid": "An amount is too large. Check quantities and prices.",
+      "from_document": "This voucher came from a document. Correct the document."
+    },
+    "problems": {
+      "party_missing": "Choose who it is from or for.",
+      "party_inactive": "This business partner is switched off.",
+      "party_on_hold": "This customer is on hold, so nothing is invoiced to them.",
+      "party_number_missing": "Enter the supplier's number.",
+      "lines_missing": "Enter at least one line.",
+      "amount_missing": "Enter an amount.",
+      "category_missing": "Choose a category.",
+      "rate_missing": "No rate of this tax code is known for this day.",
+      "tax_code_unfit": "This tax code can't be used here.",
+      "category_unfit": "This category can't be used here.",
+      "rule_missing": "No posting rule says which account this goes to: {{purpose}}.",
+      "detail_missing": "Choose for this account: {{kind}}.",
+      "account_unfit": "This account can't be posted to. Choose another.",
+      "account_sensitive": "You don't have access to this account.",
+      "date_not_open": "Nothing can be posted on this day.",
+      "credit_over": "More is taken back than is left.",
+      "original_missing": "Say which document is taken back.",
+      "original_line_missing": "Say which line of the original this takes back."
+    }
   }
 }

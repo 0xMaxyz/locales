@@ -43,7 +43,8 @@
     "financeReports": "Reports",
     "financeSuppliers": "Suppliers",
     "financeTax": "Tax",
-    "financeTaxCodes": "Tax codes"
+    "financeTaxCodes": "Tax codes",
+    "financeBills": "Bills"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

@@ -43,7 +43,8 @@
     "financeReports": "گزارش‌ها",
     "financeSuppliers": "تأمین‌کنندگان",
     "financeTax": "مالیات",
-    "financeTaxCodes": "کدهای مالیاتی"
+    "financeTaxCodes": "کدهای مالیاتی",
+    "financeBills": "فاکتورهای خرید"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
