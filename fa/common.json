@@ -39,6 +39,19 @@
     "financeDetails": "حساب‌های تفصیلی",
     "financeReview": "مرور حساب‌ها",
     "financeTrialBalance": "تراز آزمایشی",
+    "financeLedger": "دفتر کل",
+    "financePurchases": "خرید",
+    "financeReports": "گزارش‌ها",
+    "financeSuppliers": "تأمین‌کنندگان",
+    "financeTax": "مالیات",
+    "financeTaxCodes": "کدهای مالیاتی",
+    "financeBills": "فاکتورهای خرید",
+    "financeSales": "فروش",
+    "financeInvoices": "فاکتورهای فروش",
+    "financeTreasury": "خزانه‌داری",
+    "financePayments": "دریافت و پرداخت",
+    "financeReceivables": "دریافتنی‌ها",
+    "financePayables": "پرداختنی‌ها",
     "apps": "برنامک‌ها",
     "appsRequests": "درخواست‌ها",
     "appsManage": "مدیریت"
@@ -51,7 +64,8 @@
     "display": "نمایش",
     "language": "زبان و منطقه",
     "profile": "پروفایل",
-    "account": "حساب"
+    "account": "حساب",
+    "supplier": "تأمین‌کننده"
   },
   "topbar": {
     "home": "خانه",
