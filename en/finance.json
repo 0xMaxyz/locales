@@ -1781,7 +1781,8 @@
     "days_one": "{{count}} day",
     "days_other": "{{count}} days",
     "allPaid": "Nothing is open.",
-    "nothingYet": "Nothing has been invoiced to this customer yet."
+    "nothingYet": "Nothing has been invoiced to this customer yet.",
+    "ofLimit": "{{percent}}% of the limit"
   },
   "statement": {
     "title": "Statement of account",
