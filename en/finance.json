@@ -2718,5 +2718,110 @@
       "item_less_open": "Less is open now than you set off.",
       "item_disputed": "One of them is disputed. Settle the dispute first or leave it out."
     }
+  },
+  "supplierStatement": {
+    "title": "Supplier reconciliation",
+    "go": "Compare their statement",
+    "hint": "Choose the statement of account the supplier sent you. It is compared with your books here, and nothing of it is stored.",
+    "theirFile": "Their file",
+    "compare": "Compare",
+    "between": "{{from}} to {{to}}",
+    "unit": "Unit",
+    "theirs": "Their statement",
+    "ours": "Our ledger",
+    "balance": "Balance",
+    "theirBalance": "Their balance",
+    "ourBalance": "Our balance",
+    "difference": "Difference",
+    "notTheirs": "Not in their books",
+    "notOurs": "Not in our books",
+    "before": "Balance before these days",
+    "states": {
+      "agrees": "Agrees",
+      "differs": "Differs"
+    },
+    "view": "Which entries",
+    "views": {
+      "all": "All",
+      "differs": "Different",
+      "agrees": "Agree"
+    },
+    "noneDiffers": "Everything agrees.",
+    "noneAgrees": "Nothing agrees.",
+    "turn": "Swap debit and credit",
+    "turnNow": "Swap them",
+    "lost": "Nothing on their statement agrees with our books. Perhaps debit and credit stand the other way round in this file.",
+    "omitted": "Some accounts are kept from you, so our side may be incomplete.",
+    "enterBill": "Enter the bill",
+    "openDraft": "Open it",
+    "open": {
+      "bill": "Open our bill",
+      "supplierCredit": "Open our credit",
+      "payment": "Open our payment",
+      "receipt": "Open our receipt",
+      "voucher": "Open our voucher"
+    },
+    "why": {
+      "opening": "The balances differed before {{day}} already. Ask for a statement that begins earlier.",
+      "theirBill": "We don’t have this bill. It may never have arrived.",
+      "draft": "We have this bill as a draft. It isn’t posted yet.",
+      "waiting": "We have this bill. It waits for approval.",
+      "theirPayment": "They booked a payment or a credit that we don’t have.",
+      "repeated": "They list this document twice.",
+      "amount": "The amounts are <a/> apart. Check our side, and correct or dispute it there.",
+      "later": "We booked it only after {{day}}.",
+      "ourPayment": "They haven’t booked this payment yet.",
+      "ourCredit": "They haven’t booked this credit yet.",
+      "ourBill": "They don’t list this bill. See whether it belongs to another supplier."
+    },
+    "reasons": {
+      "opening": "From before",
+      "theirBill": "Bills not here yet",
+      "theirPayment": "Payments we lack",
+      "repeated": "Listed twice",
+      "amount": "Other amounts",
+      "later": "Booked later here",
+      "ourBill": "Bills they don’t list",
+      "ourPayment": "Payments they lack",
+      "unlisted": "Not itemised by them"
+    },
+    "fields": {
+      "date": "Date",
+      "number": "Document number",
+      "description": "Description",
+      "debit": "Debit",
+      "credit": "Credit",
+      "amount": "Amount with a sign",
+      "balance": "Balance",
+      "side": "Debit or credit"
+    },
+    "stop": {
+      "columns": "Say which columns hold the date and the amounts: one with a sign, or one for debit and one for credit.",
+      "rows_one": "{{count}} row can’t be read. Check the columns, or leave it out: the comparison then shows what is missing.",
+      "rows_other": "{{count}} rows can’t be read. Check the columns, or leave them out: the comparison then shows what is missing.",
+      "none": "There are no lines in this table.",
+      "closing": "Type their closing balance."
+    },
+    "closing": "What we owe them, as they say",
+    "closingMissing": "The file doesn’t say it. Type it with a minus where they owe us.",
+    "closingHint": "Read from the file. Type it only where the file is wrong.",
+    "days": "Days compared",
+    "daysHint": "Choose a later day to see what we entered after their last line.",
+    "excel": {
+      "theirs": "Supplier’s statement",
+      "ours": "Our ledger",
+      "remark": "Remark"
+    },
+    "remark": {
+      "opening": "Balance before {{from}}",
+      "theirBill": "This bill hasn’t reached us",
+      "theirPayment": "Not in our ledger",
+      "repeated": "Listed twice",
+      "amount": "The amounts differ",
+      "later": "In our ledger after {{to}}",
+      "ourBill": "Not on the supplier’s statement",
+      "ourPayment": "Paid or credited, not on the supplier’s statement",
+      "unlisted": "Not itemised on the supplier’s statement"
+    }
   }
 }
