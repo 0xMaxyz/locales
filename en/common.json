@@ -41,7 +41,9 @@
     "financeLedger": "Ledger",
     "financePurchases": "Purchases",
     "financeReports": "Reports",
-    "financeSuppliers": "Suppliers"
+    "financeSuppliers": "Suppliers",
+    "financeTax": "Tax",
+    "financeTaxCodes": "Tax codes"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

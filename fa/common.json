@@ -41,7 +41,9 @@
     "financeLedger": "دفتر کل",
     "financePurchases": "خرید",
     "financeReports": "گزارش‌ها",
-    "financeSuppliers": "تأمین‌کنندگان"
+    "financeSuppliers": "تأمین‌کنندگان",
+    "financeTax": "مالیات",
+    "financeTaxCodes": "کدهای مالیاتی"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

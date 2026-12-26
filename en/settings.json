@@ -55,7 +55,11 @@
     "financeNumbering": "Numbering",
     "financeLimits": "Limits and duties",
     "financeRoutes": "Approval routes",
-    "financeStarts": "Automatic starts"
+    "financeStarts": "Automatic starts",
+    "financePosting": "Posting rules",
+    "financeCategories": "Categories",
+    "financeTerms": "Payment terms",
+    "financeMoneyAccounts": "Bank accounts and cash"
   },
   "files": {
     "title": "Files on tasks",
