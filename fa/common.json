@@ -44,7 +44,9 @@
     "financeSuppliers": "تأمین‌کنندگان",
     "financeTax": "مالیات",
     "financeTaxCodes": "کدهای مالیاتی",
-    "financeBills": "فاکتورهای خرید"
+    "financeBills": "فاکتورهای خرید",
+    "financeSales": "فروش",
+    "financeInvoices": "فاکتورهای فروش"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

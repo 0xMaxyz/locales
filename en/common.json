@@ -44,7 +44,9 @@
     "financeSuppliers": "Suppliers",
     "financeTax": "Tax",
     "financeTaxCodes": "Tax codes",
-    "financeBills": "Bills"
+    "financeBills": "Bills",
+    "financeSales": "Sales",
+    "financeInvoices": "Invoices"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

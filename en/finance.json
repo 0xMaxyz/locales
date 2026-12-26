@@ -792,7 +792,8 @@
     "postedBy": "Posted by",
     "prepared": "Prepared by",
     "checked": "Checked by",
-    "approved": "Approved by"
+    "approved": "Approved by",
+    "language": "Language of the invoice"
   },
   "limits": {
     "title": "Limits and duties",
@@ -1426,7 +1427,8 @@
       "waiting": "Waiting for approval",
       "late": "Late",
       "disputed": "Disputed",
-      "settled": "Settled"
+      "settled": "Settled",
+      "credits": "Returns"
     },
     "states": {
       "draft": "Draft",
@@ -1549,6 +1551,49 @@
     "mayBeTwice": "Perhaps it is entered twice",
     "openBills": "Open bills",
     "openMore_one": "{{count}} more",
-    "openMore_other": "{{count}} more"
+    "openMore_other": "{{count}} more",
+    "paid": "Paid",
+    "issue": "Issue",
+    "correct": {
+      "sale": "Return or correct",
+      "purchase": "Supplier credit"
+    },
+    "paperTitle": {
+      "invoice": "Sales invoice",
+      "creditNote": "Credit note"
+    },
+    "buyer": "Buyer",
+    "missing": "Missing",
+    "payTo": "Pay to",
+    "stamp": "Stamp and signature",
+    "instalments": "Instalments",
+    "credit": "Credit",
+    "owesNow": "Owes now",
+    "withThis": "With this invoice",
+    "overLimit": "This goes over their credit limit.",
+    "credits": "Returns and corrections",
+    "why": "Why",
+    "reasons": {
+      "returned": {
+        "sale": "Goods came back",
+        "purchase": "Goods sent back"
+      },
+      "price": {
+        "sale": "Price corrected",
+        "purchase": "Price corrected"
+      },
+      "cancelled": {
+        "sale": "Invoice cancelled",
+        "purchase": "Bill cancelled"
+      }
+    },
+    "on": {
+      "sale": "On the invoice",
+      "purchase": "On the bill"
+    },
+    "left": "Left",
+    "takenBack": "Returned",
+    "cheaperBy": "Cheaper by",
+    "nothingBack": "Say what is taken back."
   }
 }

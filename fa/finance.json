@@ -792,7 +792,8 @@
     "postedBy": "ثبت‌کننده",
     "prepared": "تنظیم‌کننده",
     "checked": "بررسی‌کننده",
-    "approved": "تأییدکننده"
+    "approved": "تأییدکننده",
+    "language": "زبان فاکتور"
   },
   "limits": {
     "title": "اختیارات و تفکیک وظایف",
@@ -1426,7 +1427,8 @@
       "waiting": "در انتظار تأیید",
       "late": "دیرکرد",
       "disputed": "مورد اعتراض",
-      "settled": "تسویه‌شده"
+      "settled": "تسویه‌شده",
+      "credits": "برگشتی"
     },
     "states": {
       "draft": "پیش‌نویس",
@@ -1549,6 +1551,49 @@
     "mayBeTwice": "شاید دو بار وارد شده باشد",
     "openBills": "فاکتورهای باز",
     "openMore_one": "{{count}} فاکتور دیگر",
-    "openMore_other": "{{count}} فاکتور دیگر"
+    "openMore_other": "{{count}} فاکتور دیگر",
+    "paid": "دریافت‌شده",
+    "issue": "صدور",
+    "correct": {
+      "sale": "برگشت یا اصلاح",
+      "purchase": "برگشت از خرید"
+    },
+    "paperTitle": {
+      "invoice": "فاکتور فروش",
+      "creditNote": "برگشت از فروش"
+    },
+    "buyer": "خریدار",
+    "missing": "ثبت نشده",
+    "payTo": "واریز به",
+    "stamp": "مهر و امضا",
+    "instalments": "اقساط",
+    "credit": "اعتبار",
+    "owesNow": "بدهی کنونی",
+    "withThis": "با این فاکتور",
+    "overLimit": "با این فاکتور، بدهی از سقف اعتبار مشتری بیشتر می‌شود.",
+    "credits": "برگشت‌ها و اصلاح‌ها",
+    "why": "علت",
+    "reasons": {
+      "returned": {
+        "sale": "برگشت کالا",
+        "purchase": "پس فرستادن کالا"
+      },
+      "price": {
+        "sale": "اصلاح قیمت",
+        "purchase": "اصلاح قیمت"
+      },
+      "cancelled": {
+        "sale": "ابطال فاکتور",
+        "purchase": "ابطال فاکتور"
+      }
+    },
+    "on": {
+      "sale": "در فاکتور",
+      "purchase": "در فاکتور"
+    },
+    "left": "مانده",
+    "takenBack": "برگشتی",
+    "cheaperBy": "کاهش قیمت واحد",
+    "nothingBack": "مشخص کنید چه چیزی برگشت می‌خورد."
   }
 }
