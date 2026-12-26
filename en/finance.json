@@ -2062,6 +2062,7 @@
       "unknown_reference": "Something chosen here is no longer there. Reload the page.",
       "document_invalid": "Something is missing. See what is marked.",
       "money_account_closed": "This account is only for some people, and you are not one of them."
-    }
+    },
+    "edit": "Edit"
   }
 }
