@@ -847,6 +847,24 @@
       "open": "Open minimap",
       "close": "Close minimap"
     },
+    "pad": {
+      "next": "Add next step",
+      "connect": "Connect to another step",
+      "more": "More tools",
+      "delete": "Delete",
+      "tools": {
+        "after_branch": "Add a branch",
+        "after_parallel": "Add parallel paths",
+        "after_wait": "Add a wait",
+        "after_end": "Add an end",
+        "after_terminate": "Add a terminate",
+        "to_branch": "Change to Branch",
+        "to_parallel": "Change to Parallel",
+        "to_end": "Change to End",
+        "to_terminate": "Change to Terminate",
+        "note": "Add a note"
+      }
+    },
     "callable": {
       "action": "Use as a step",
       "title": "Use this workflow as a step",
