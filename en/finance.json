@@ -191,7 +191,9 @@
       "invoice": "Invoice",
       "creditNote": "Credit note",
       "receipt": "Receipt",
-      "payment": "Payment"
+      "payment": "Payment",
+      "paymentRun": "Payment run",
+      "transfer": "Transfer between own accounts"
     },
     "prefix": "Before the number",
     "prefixHint": "Letters, digits and - / . _ only.",
@@ -1344,7 +1346,11 @@
       "saleDiscount": "Discounts on sales",
       "saleTax": "VAT on sales",
       "receivable": "Owed by customers",
-      "customerAdvance": "Received in advance"
+      "customerAdvance": "Received in advance",
+      "chequeInHand": "Cheques in hand",
+      "chequeInCollection": "Cheques at the bank",
+      "chequePayable": "Cheques we issued",
+      "cashInTransit": "Money on its way"
     },
     "exceptions_one": "{{count}} exception",
     "exceptions_other": "{{count}} exceptions",
@@ -1680,7 +1686,9 @@
     "method": "How",
     "methods": {
       "transfer": "Transfer",
-      "cash": "Cash"
+      "cash": "Cash",
+      "cheque": "Cheque",
+      "endorsed": "Cheque passed on"
     },
     "reference": "Bank reference",
     "reason": "Reason",
@@ -1727,7 +1735,8 @@
       "unknown_reference": "Something chosen here is no longer there. Reload the page.",
       "document_invalid": "Something is missing. See what is marked.",
       "invalid": "An amount can’t be right. Check the amounts.",
-      "second_person": "In this company a second person must do this."
+      "second_person": "In this company a second person must do this.",
+      "cheque_moved": "A cheque of it has gone on since. Undo that step on the cheque first."
     },
     "problems": {
       "party_missing": "Choose the party.",
@@ -1741,7 +1750,13 @@
       "settled_over": "More is matched than the amount.",
       "item_less_open": "Less is open now than is matched here.",
       "item_unfit": "This can’t be matched here.",
-      "item_disputed": "This bill is disputed. Settle the dispute first or leave it out."
+      "item_disputed": "This bill is disputed. Settle the dispute first or leave it out.",
+      "cheque_number_missing": "Type the number of the cheque.",
+      "cheque_due_missing": "Type the date on the cheque.",
+      "sayad_invalid": "A Sayad ID has 16 digits.",
+      "sayad_used": "Another cheque has this Sayad ID.",
+      "cheque_not_in_hand": "Choose a cheque that is in hand.",
+      "cheque_reason_missing": "Nobody has seen this cheque confirmed in Sayad. Say why it is passed on."
     }
   },
   "balances": {
