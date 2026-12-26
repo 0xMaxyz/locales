@@ -634,7 +634,7 @@
       "opening": "Voucher",
       "suppliers": "Suppliers"
     },
-    "limited": "You work in some branches of this company. Accounts and opening balances belong to the whole company, so you can't import them.",
+    "limited": "You work in some branches of this company. This belongs to the whole company, so you can't import it.",
     "choose": "Choose a file",
     "pick": "Choose a file or drop it here",
     "formats": "Excel (xlsx) or CSV, up to 10 MB and 20,000 rows",
