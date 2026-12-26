@@ -1001,6 +1001,22 @@
       },
       "ledger": {
         "difference": "Nightly check found a difference"
+      },
+      "bill": {
+        "posted": "Bill posted"
+      },
+      "invoice": {
+        "issued": "Invoice issued",
+        "overdue": "Invoice overdue"
+      },
+      "receipt": {
+        "posted": "Receipt posted"
+      },
+      "payment": {
+        "posted": "Payment posted"
+      },
+      "bankDetails": {
+        "changed": "Bank details entered or changed"
       }
     },
     "fields": {
