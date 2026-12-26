@@ -118,7 +118,8 @@
         "compare": "comparison",
         "errorText": "error message",
         "page": "page"
-      }
+      },
+      "page": "Page {{page}}: {{name}}"
     },
     "issues": {
       "title": "This form cannot be published yet",
@@ -283,7 +284,8 @@
       "money": "Money",
       "account": "Account",
       "costCentre": "Cost centre",
-      "detail": "Detail account"
+      "detail": "Detail account",
+      "page": "Page"
     },
     "attachment": {
       "title": "Files",
@@ -426,6 +428,20 @@
     "money": {
       "is": "An amount of money",
       "currency": "Currency"
+    },
+    "page": {
+      "title": "Title",
+      "otherLanguages": "Title in other languages",
+      "titleIn": {
+        "en": "Title in English",
+        "fa": "Title in Persian"
+      },
+      "untitled": "No title",
+      "newTitle": "Page {{page}}",
+      "add": "Add page",
+      "order": "Order",
+      "up": "Move up",
+      "down": "Move down"
     }
   },
   "runtime": {
