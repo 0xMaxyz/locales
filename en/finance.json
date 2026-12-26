@@ -916,7 +916,9 @@
     "tryNone": "It needs no approval.",
     "trySecond": "It needs no approval, but a second person must post it.",
     "titleOf": "{{kind}}, {{band}}",
-    "of": "Document"
+    "of": "Document",
+    "paymentSecondPerson": "A second person must post payments",
+    "paymentSecondPersonHint": "Then nobody pays what they entered themselves, nor to bank details that only they checked. Switch it off only where one person does everything."
   },
   "approval": {
     "line": "Approval",
@@ -1594,6 +1596,133 @@
     "left": "Left",
     "takenBack": "Returned",
     "cheaperBy": "Cheaper by",
-    "nothingBack": "Say what is taken back."
+    "nothingBack": "Say what is taken back.",
+    "pay": {
+      "purchase": "Pay",
+      "sale": "Record a receipt"
+    }
+  },
+  "payments": {
+    "title": "Receipts and payments",
+    "empty": "No receipts or payments yet.",
+    "search": "Number or party",
+    "new": {
+      "receipt": "Record a receipt",
+      "payment": "New payment"
+    },
+    "kinds": {
+      "receipt": "Receipt",
+      "payment": "Payment"
+    },
+    "party": "Party",
+    "account": "Account",
+    "settles": "Settles",
+    "views": {
+      "all": "All",
+      "in": "Received",
+      "out": "Paid",
+      "draft": "Drafts",
+      "waiting": "Waiting for approval",
+      "onAccount": "On account",
+      "takenBack": "Taken back"
+    },
+    "head": {
+      "receipt": "Money received",
+      "payment": "Payment"
+    },
+    "with": {
+      "receipt": "From",
+      "payment": "Pay to"
+    },
+    "place": {
+      "receipt": "Into",
+      "payment": "From"
+    },
+    "moved": {
+      "receipt": "How it came",
+      "payment": "How it is paid"
+    },
+    "pays": {
+      "receipt": "Which invoices it pays",
+      "payment": "What it pays"
+    },
+    "item": {
+      "receipt": "Invoice",
+      "payment": "Bill"
+    },
+    "now": {
+      "receipt": "Pays now",
+      "payment": "Paid now"
+    },
+    "nothingOpen": {
+      "receipt": "They owe nothing now. The money stays on account until an invoice uses it.",
+      "payment": "Nothing is open. The money stays on account until a bill uses it."
+    },
+    "method": "How",
+    "methods": {
+      "transfer": "Transfer",
+      "cash": "Cash"
+    },
+    "reference": "Bank reference",
+    "reason": "Reason",
+    "goesTo": "To their account",
+    "choose": "Choose",
+    "unchecked": "not checked yet",
+    "order": "Which come first",
+    "orders": {
+      "oldest": "Oldest first",
+      "byHand": "By hand"
+    },
+    "sums": {
+      "receipt": "Received",
+      "payment": "Paid",
+      "matched": "Matched",
+      "onAccount": "Kept on account",
+      "tooMuch": "Too much matched"
+    },
+    "checks": "Checks",
+    "checkedBy": "Bank details checked by {{name}}",
+    "bankChecked": "Bank details are checked",
+    "bankUnchecked": "Bank details still have to be checked",
+    "nothingDisputed": "Nothing disputed",
+    "somethingDisputed": "A disputed bill is among them",
+    "after": "After this",
+    "owesUs": "Owes us",
+    "freeCredit": "Free credit",
+    "settled": "What it settled",
+    "leftOnAccount": "Left on account",
+    "nothingToMatch": "Nothing is open that it could be matched with.",
+    "matchNow": "Match now: {{name}}",
+    "match": "Match",
+    "undoMatch": "Undo the match with {{number}}",
+    "undoTitle": "Undo this match?",
+    "undoBody": "Both are open again as before: {{number}} and what was matched with it. The match can be made again.",
+    "undo": "Undo match",
+    "holder": "Account holder",
+    "bank": "Bank",
+    "iban": "IBAN",
+    "stillReading": "The open bills are still being read. Try again in a moment.",
+    "takeBackBody": "Everything matched with it is open again, and a reversing voucher is posted. The money itself does not move.",
+    "errors": {
+      "money_account_closed": "This account or cash box is only for some people, and you are not one of them.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "document_invalid": "Something is missing. See what is marked.",
+      "invalid": "An amount can’t be right. Check the amounts.",
+      "second_person": "In this company a second person must do this."
+    },
+    "problems": {
+      "party_missing": "Choose the party.",
+      "party_on_hold": "Payments to them are on hold.",
+      "method_missing": "Say how the money moves.",
+      "amount_missing": "Enter an amount.",
+      "money_account_missing": "Choose the account or cash box.",
+      "bank_missing": "Choose the account it goes to.",
+      "bank_unchecked": "Somebody else has to check these bank details first.",
+      "bank_changing": "New bank details wait to take the place of these. Have them checked first.",
+      "settled_over": "More is matched than the amount.",
+      "item_less_open": "Less is open now than is matched here.",
+      "item_unfit": "This can’t be matched here.",
+      "item_disputed": "This bill is disputed. Settle the dispute first or leave it out."
+    }
   }
 }

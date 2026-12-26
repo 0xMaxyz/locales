@@ -46,7 +46,9 @@
     "financeTaxCodes": "کدهای مالیاتی",
     "financeBills": "فاکتورهای خرید",
     "financeSales": "فروش",
-    "financeInvoices": "فاکتورهای فروش"
+    "financeInvoices": "فاکتورهای فروش",
+    "financeTreasury": "خزانه‌داری",
+    "financePayments": "دریافت و پرداخت"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

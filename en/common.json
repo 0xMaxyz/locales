@@ -46,7 +46,9 @@
     "financeTaxCodes": "Tax codes",
     "financeBills": "Bills",
     "financeSales": "Sales",
-    "financeInvoices": "Invoices"
+    "financeInvoices": "Invoices",
+    "financeTreasury": "Treasury",
+    "financePayments": "Receipts and payments"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
