@@ -53,8 +53,8 @@
     "opening_not_first": "Opening balances belong to the first year. Later years carry over by themselves.",
     "lines_withheld": "This draft has lines you don't have access to, so you can't change or post it.",
     "files_withheld": "This voucher has lines you don't have access to, so its files aren't shown.",
-    "file_exists": "This voucher already has a file with this name.",
-    "file_kept": "The voucher is posted, so its files stay with it.",
+    "file_exists": "There is already a file with this name here.",
+    "file_kept": "It is posted, so its files stay with it.",
     "upload_incomplete": "The upload didn't finish. Try again.",
     "storage_quota_exceeded": "Your plan has no storage left for this file. Ask a workspace admin to upgrade.",
     "database_quota_exceeded": "The workspace database is full, so no file can be added. Ask a workspace admin to upgrade.",
@@ -63,12 +63,12 @@
     "opening_exists": "There are opening balances in this year already. Reverse that voucher first if you want to import them again.",
     "parent_sensitive": "The account above it is sensitive, so this one stays sensitive.",
     "other_year": "A correction can't move a voucher to another fiscal year. Reverse it and enter it again.",
-    "needs_approval": "Vouchers like this one need approval. Send it instead.",
+    "needs_approval": "This needs approval. Send it instead.",
     "second_person": "In this company a second person must post it.",
-    "waiting": "This voucher waits for approval. Take it back first.",
-    "not_waiting": "This voucher doesn’t wait for approval any more. Open it again.",
-    "no_route": "No approval route applies to this voucher.",
-    "route_unusable": "The workflow that approves this voucher can’t be started. Ask whoever sets up approval routes.",
+    "waiting": "This waits for approval. Take it back first.",
+    "not_waiting": "This doesn’t wait for approval any more. Open it again.",
+    "no_route": "No approval route applies to this.",
+    "route_unusable": "The workflow that approves this can’t be started. Ask whoever sets up approval routes.",
     "own_access": "You can't change your own access. Ask someone else who manages finance.",
     "access_limited": "Your own access is limited, so you can't change what others see.",
     "amount_invalid": "This currency has fewer decimals.",
@@ -81,7 +81,12 @@
     "workflow_not_published": "This workflow is not in use. Publish it first.",
     "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again.",
     "not_decided": "Nobody approved it. Its workflow needs a review or decision step for someone who didn't enter the voucher.",
-    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again."
+    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again.",
+    "party_needed": "This account shows what each party owes, so it always asks for a party.",
+    "matched": "This is matched with other entries. Undo the match first.",
+    "not_together": "These two amounts can’t be matched with each other.",
+    "less_open": "Less than this is still open. Load the page again.",
+    "before_items": "The date can’t be before the entries that are matched."
   },
   "calendar": {
     "persian": "Persian",
@@ -180,7 +185,13 @@
       "never": "Never"
     },
     "documents": {
-      "voucher": "Voucher"
+      "voucher": "Voucher",
+      "bill": "Bill",
+      "supplierCredit": "Supplier credit",
+      "invoice": "Invoice",
+      "creditNote": "Credit note",
+      "receipt": "Receipt",
+      "payment": "Payment"
     },
     "prefix": "Before the number",
     "prefixHint": "Letters, digits and - / . _ only.",
@@ -412,7 +423,7 @@
     "reasonLabel": "Reason. It stays with the earlier version.",
     "conflictTitle": "Someone else saved this draft first",
     "conflictBody": "Your text is still here. Keep it as a separate draft, or drop it and open theirs.",
-    "conflictPosted": "It was posted as voucher {{number}} meanwhile. Your text is still here. Keep it as a separate draft, or drop it and open the posted voucher.",
+    "conflictPosted": "It was posted as {{number}} meanwhile. Your text is still here. Keep it as a separate draft, or drop it and open the posted one.",
     "takeTheirs": "Open theirs",
     "keepMine": "Keep mine as a new draft",
     "leaveTitle": "Leave without saving?",
@@ -421,7 +432,7 @@
     "newerTitle": "Someone else changed this voucher",
     "newerBody": "Your correction was written over an older version, so it can't be saved. Close this to copy what you need, or drop your text and open the new version.",
     "leaveDraftBody": "What you typed last isn't saved, and is lost if you leave.",
-    "conflictWaiting": "It was sent for approval meanwhile. Your text is still here. Keep it as a separate draft, or drop it and open the voucher that was sent."
+    "conflictWaiting": "It was sent for approval meanwhile. Your text is still here. Keep it as a separate draft, or drop it and open the one that was sent."
   },
   "vouchers": {
     "states": {
@@ -522,7 +533,8 @@
     "downloadError": "Couldn't open this file. Please try again.",
     "deleteTitle": "Delete this file?",
     "deleteBody": "<b>{{name}}</b> is deleted for good.",
-    "deleteConfirm": "Delete file"
+    "deleteConfirm": "Delete file",
+    "show": "Show {{name}}"
   },
   "reports": {
     "trialBalance": "Trial balance",
@@ -605,7 +617,8 @@
     "name": "Import",
     "title": {
       "accounts": "Import accounts",
-      "opening": "Import opening balances"
+      "opening": "Import opening balances",
+      "suppliers": "Import suppliers"
     },
     "openingOf": "Opening balances of {{year}}",
     "steps": {
@@ -615,7 +628,8 @@
     },
     "done": {
       "accounts": "Accounts",
-      "opening": "Voucher"
+      "opening": "Voucher",
+      "suppliers": "Suppliers"
     },
     "limited": "You work in some branches of this company. Accounts and opening balances belong to the whole company, so you can't import them.",
     "choose": "Choose a file",
@@ -625,7 +639,8 @@
     "template": "Download the template",
     "hint": {
       "accounts": "One account per row. An account goes under the one whose code its own starts with: 1101 under 11, and 11 under 1.",
-      "opening": "One balance per row, with the code of its account and, where the account asks for one, of its detail."
+      "opening": "One balance per row, with the code of its account and, where the account asks for one, of its detail.",
+      "suppliers": "One supplier per row. Only the name is needed. Bank details wait for a second person to check them."
     },
     "rows_one": "{{count}} row",
     "rows_other": "{{count}} rows",
@@ -643,7 +658,19 @@
       "detail": "Detail code",
       "description": "Description",
       "debit": "Debit",
-      "credit": "Credit"
+      "credit": "Credit",
+      "nationalId": "National ID",
+      "economicCode": "Economic code",
+      "registrationNumber": "Registration number",
+      "postalCode": "Postal code",
+      "phone": "Phone",
+      "email": "Email",
+      "city": "City",
+      "address": "Address",
+      "contactName": "Contact",
+      "iban": "IBAN",
+      "bankName": "Bank",
+      "dueDate": "Due date"
     },
     "field": "What is needed",
     "inFile": "Column in the file",
@@ -696,7 +723,8 @@
     "checkAgain": "Check again",
     "create": {
       "accounts": "Add the accounts",
-      "opening": "Create opening voucher"
+      "opening": "Create opening voucher",
+      "suppliers": "Add the suppliers"
     },
     "newAccounts": "New accounts",
     "existing": "Already in your chart",
@@ -722,8 +750,26 @@
       "nature_unknown": "The side is debit, credit or either.",
       "unknown_parent": "The account above it is neither in the file nor in your chart.",
       "parent_level": "It would go under a subsidiary account, and nothing goes there.",
-      "parent_inactive": "The account above it is switched off."
-    }
+      "parent_inactive": "The account above it is switched off.",
+      "supplier_name_missing": "The name is missing.",
+      "supplier_twice": "This name is in the file more than once.",
+      "supplier_code_taken": "Another party has this code. Leave it empty to get the next free one.",
+      "nationalId_invalid": "This national ID can't be right.",
+      "economicCode_invalid": "This economic code can't be right.",
+      "postalCode_invalid": "This postal code can't be right.",
+      "iban_invalid": "This IBAN can't be right.",
+      "text_long": "One of the texts in this row is too long.",
+      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts.",
+      "date_invalid": "This is no date. Write it like 1405/10/04 or 2026-12-25."
+    },
+    "columnsOf": {
+      "suppliers": {
+        "code": "Supplier code",
+        "name": "Supplier name"
+      }
+    },
+    "newSuppliers": "New suppliers",
+    "existingSuppliers": "Already there"
   },
   "excel": {
     "button": "Excel",
@@ -748,14 +794,21 @@
     "postedBy": "Posted by",
     "prepared": "Prepared by",
     "checked": "Checked by",
-    "approved": "Approved by"
+    "approved": "Approved by",
+    "language": "Language of the invoice"
   },
   "limits": {
     "title": "Limits and duties",
     "upTo": "May approve up to",
     "role": "Role",
     "kinds": {
-      "voucher": "Vouchers"
+      "voucher": "Vouchers",
+      "bill": "Bills",
+      "supplierCredit": "Supplier credits",
+      "invoice": "Invoices",
+      "creditNote": "Credit notes",
+      "receipt": "Receipts",
+      "payment": "Payments"
     },
     "people_one": "{{count}} person",
     "people_other": "{{count}} people",
@@ -806,12 +859,18 @@
     "title": "Approval routes",
     "new": "New route",
     "add": "Add",
-    "empty": "No voucher needs approval yet. Add a route to say who decides, up to which amount.",
+    "empty": "Nothing needs approval yet. Add a route to say who decides on which documents, up to which amount.",
     "amount": "Amount",
     "onlyFor": "Only for",
     "through": "Goes through",
     "kinds": {
-      "voucher": "Vouchers"
+      "voucher": "Vouchers",
+      "bill": "Bills",
+      "supplierCredit": "Supplier credits",
+      "invoice": "Invoices",
+      "creditNote": "Credit notes",
+      "receipt": "Receipts",
+      "payment": "Payments"
     },
     "any": "Any amount",
     "over": "Over {{over}}",
@@ -821,8 +880,8 @@
     "posted": "Posted",
     "problems": {
       "not_published": "Its workflow is not in use any more, so nothing can be sent. Choose another one.",
-      "unsettled": "Its workflow can end without posting the voucher or giving it back.",
-      "undecided": "No step of its workflow approves the voucher, so nothing would be posted."
+      "unsettled": "Its workflow can end without posting the document or giving it back.",
+      "undecided": "No step of its workflow approves the document, so nothing would be posted."
     },
     "short": {
       "not_published": "not in use",
@@ -832,7 +891,13 @@
     "without": "Without a route",
     "noGaps": "Every voucher has a route.",
     "gap": {
-      "voucher": "Vouchers: {{band}}"
+      "voucher": "Vouchers: {{band}}",
+      "bill": "Bills: {{band}}",
+      "supplierCredit": "Supplier credits: {{band}}",
+      "invoice": "Invoices: {{band}}",
+      "creditNote": "Credit notes: {{band}}",
+      "receipt": "Receipts: {{band}}",
+      "payment": "Payments: {{band}}"
     },
     "secondPerson": "A second person must post these",
     "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
@@ -852,7 +917,10 @@
     "tryAmount": "Amount ({{unit}})",
     "tryNone": "It needs no approval.",
     "trySecond": "It needs no approval, but a second person must post it.",
-    "titleOf": "{{kind}}, {{band}}"
+    "titleOf": "{{kind}}, {{band}}",
+    "of": "Document",
+    "paymentSecondPerson": "A second person must post payments",
+    "paymentSecondPersonHint": "Then nobody pays what they entered themselves, nor to bank details that only they checked. Switch it off only where one person does everything."
   },
   "approval": {
     "line": "Approval",
@@ -867,13 +935,13 @@
     "openTask": "Open the task",
     "takeBack": "Take back",
     "send": "Send for approval",
-    "stuck": "A step of the approval failed. Whoever has it now can try it again. You can also take the voucher back.",
-    "startFailed": "The approval could not start yet. It is tried again every minute. You can also take the voucher back.",
+    "stuck": "A step of the approval failed. Whoever has it now can try it again. You can also take it back.",
+    "startFailed": "The approval could not start yet. It is tried again every minute. You can also take it back.",
     "returnedBy": "<b>{{name}}</b> sent it back",
     "refused": "It was approved, but could not be posted",
     "cancelled": "Its approval was cancelled",
     "ended": "Its approval ended without a decision",
-    "noLonger": "This voucher needs no approval any more. You can post it now."
+    "noLonger": "This needs no approval any more. You can post it now."
   },
   "decide": {
     "enteredBy": "Entered by",
@@ -898,7 +966,7 @@
     "documents": "Finance documents",
     "cannot": "You can't decide on it",
     "cannotWhy": "Some of its lines are hidden from you, and this step has no way to send it back. Pass it on to someone else.",
-    "loadError": "The voucher couldn't be loaded, so it can't be decided on.",
+    "loadError": "The document couldn’t be loaded, so it can’t be decided on.",
     "linked": {
       "event": "This started the task",
       "made": "Entered by this workflow"
@@ -933,6 +1001,22 @@
       },
       "ledger": {
         "difference": "Nightly check found a difference"
+      },
+      "bill": {
+        "posted": "Bill posted"
+      },
+      "invoice": {
+        "issued": "Invoice issued",
+        "overdue": "Invoice overdue"
+      },
+      "receipt": {
+        "posted": "Receipt posted"
+      },
+      "payment": {
+        "posted": "Payment posted"
+      },
+      "bankDetails": {
+        "changed": "Bank details entered or changed"
       }
     },
     "fields": {
@@ -1008,5 +1092,732 @@
     "noAmounts": "No earlier step asks for a number. Add a money field to a form first.",
     "oneSide": "Add at least one debit and one credit line.",
     "posting": "Posted when the person who did the last step may post vouchers. Otherwise it waits as a draft."
+  },
+  "suppliers": {
+    "title": "Suppliers",
+    "supplier": "Supplier",
+    "new": "New supplier",
+    "code": "Code",
+    "bank": "Bank details",
+    "late": "Late",
+    "owe": "We owe",
+    "count_one": "{{count}} supplier",
+    "count_other": "{{count}} suppliers",
+    "empty": "You have no suppliers yet. Add one, or bring them in from a file.",
+    "none": "No supplier matches.",
+    "search": "Code, name or national ID",
+    "view": "Which suppliers",
+    "views": {
+      "all": "All",
+      "balance": "With a balance",
+      "hold": "On hold",
+      "bank": "Bank details to check"
+    },
+    "bankWaits_one": "The bank details of {{count}} supplier wait for a second person to check them. Until then, no transfer goes to them.",
+    "bankWaits_other": "The bank details of {{count}} suppliers wait for a second person to check them. Until then, no transfer goes to them.",
+    "bankShow": "Show them",
+    "onHold": "On hold",
+    "paymentsWait": "Transfers wait",
+    "searchRest_one": "{{count}} more. Search to find it.",
+    "searchRest_other": "{{count}} more. Search to find them.",
+    "banks": {
+      "none": "None",
+      "checked": "Checked",
+      "pending": "Not checked",
+      "changed": "Changed, not checked"
+    }
+  },
+  "party": {
+    "edit": "Edit supplier",
+    "newCustomer": "New customer",
+    "numberWrong": "This number can't be right. Check its digits.",
+    "useKnown": "Use this one",
+    "openKnown": "Open",
+    "knownCustomer": "A customer has this name. If it is the same business, add it as a supplier too: it stays one record.",
+    "keptOnCustomer": "This is also a customer, so name, phone and address are kept there.",
+    "openCustomer": "Open customer",
+    "codeHint": "Leave empty for the next free code",
+    "person": "A person, not a company",
+    "payWithin": "We pay within",
+    "paysWithin": "Pays within",
+    "companyTerms": "As the company usually does",
+    "category": "Usual category",
+    "categoryHint": "Bills start with it. It can be changed on each line.",
+    "creditLimit": "Credit limit",
+    "creditLimitHint": "Leave empty for no limit",
+    "hold": "On hold",
+    "holdHint": "Nothing is paid to them until this is switched off.",
+    "holdHintCustomer": "Nothing is invoiced to them until this is switched off.",
+    "holdReason": "Reason",
+    "isOnHold": "On hold: nothing is paid to them.",
+    "terms": "Details",
+    "owesUs": "Owes us",
+    "fields": {
+      "name": "Name",
+      "nationalId": "National ID",
+      "economicCode": "Economic code",
+      "registrationNumber": "Registration number",
+      "postalCode": "Postal code",
+      "contactName": "Contact",
+      "phone": "Phone",
+      "email": "Email",
+      "city": "City",
+      "address": "Address",
+      "notes": "Notes"
+    },
+    "bank": {
+      "add": "Add bank account",
+      "addBody": "A second person checks it before the first transfer.",
+      "changeTitle": "Change bank details",
+      "changeBody": "Until a second person has checked the new number, no transfer goes to either of the two.",
+      "iban": "IBAN (Sheba)",
+      "name": "Bank",
+      "holder": "Account holder",
+      "none": "No bank account yet. You need one to pay by transfer.",
+      "states": {
+        "pending": "Not checked",
+        "checked": "Checked",
+        "rejected": "Rejected",
+        "retired": "No longer used"
+      },
+      "change": "Change",
+      "retire": "Stop using",
+      "did": {
+        "checked": "Checked on {{date}} by",
+        "rejected": "Rejected on {{date}} by"
+      },
+      "enteredBy": "Entered on {{date}} by",
+      "showOld_one": "Show {{count}} old one",
+      "showOld_other": "Show {{count}} old ones",
+      "hideOld": "Hide old ones",
+      "checkTitle": "Bank details to check",
+      "yourTurn": "Your turn: check the bank details",
+      "before": "Before",
+      "new": "New",
+      "called": "I called this number and they confirmed it",
+      "calledHint": "Call a number you already had, not one from the letter or email about the change.",
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "rejectTitle": "Reject these bank details",
+      "rejectBody": "They are not used. What was checked before stays in use.",
+      "why": "Why",
+      "waits": "Someone who may post vouchers has to check them.",
+      "notYou": "You entered them, so somebody else has to check them."
+    },
+    "errors": {
+      "name_taken": "Someone else has this name already.",
+      "code_taken": "This code is in use already.",
+      "no_code_left": "The codes for parties are used up. Widen their range under detail accounts.",
+      "numbers_invalid": "The numbers marked can't be right.",
+      "iban_invalid": "This IBAN can't be right. Check its digits.",
+      "iban_taken": "This account is there already.",
+      "second_person": "You entered these bank details, so somebody else has to confirm them.",
+      "decided": "Somebody has already decided on this.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "kept_elsewhere": "Name, phone and address of a customer are changed on the customer’s page."
+    },
+    "contact": "Contact",
+    "change": "Edit"
+  },
+  "trade": {
+    "active": "In use",
+    "off": "Switched off",
+    "all": "All",
+    "none": "Nothing here.",
+    "account": "Account",
+    "used": "Used this year",
+    "since": "From",
+    "from": "From {{date}}",
+    "fromTo": "{{from}} to {{to}}",
+    "add": "Add",
+    "open": "Open",
+    "for": "For",
+    "sides": {
+      "purchase": "Buying",
+      "sale": "Selling",
+      "both": "Both"
+    },
+    "activeHint": "Switched off, it is no longer offered on new documents.",
+    "errors": {
+      "name_taken": "This name is there already.",
+      "code_taken": "This code is there already.",
+      "date_taken": "There is already one from this day. Choose another day.",
+      "parts_sum": "The parts have to add up to 100%.",
+      "account_unfit": "This account can't be used here. Choose a subsidiary account that is active.",
+      "account_taken": "Another bank account or cash box uses this account.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "rule_used": "Documents of later days were posted by this rule, so it has to stay for them. Choose a later day.",
+      "wrong_side": "This tax code is for the other side.",
+      "no_rate_needed": "This tax code has no rate.",
+      "no_code_left": "The codes for bank accounts are used up. Widen their range under detail accounts.",
+      "iban_invalid": "This IBAN can't be right. Check its digits."
+    }
+  },
+  "taxCodes": {
+    "title": "Tax codes",
+    "new": "New code",
+    "view": "Which codes",
+    "search": "Code or name",
+    "code": "Code",
+    "name": "Name",
+    "now": "Rate now",
+    "noRate": "No rate",
+    "about": {
+      "standard": "Tax that goes to the tax office, or comes back from it.",
+      "noCredit": "Tax on a purchase that nobody gives back. It becomes part of the cost.",
+      "exempt": "No tax by law.",
+      "zero": "Taxed at 0%, as exports are."
+    },
+    "origin": "Where the rate comes from",
+    "setBy": "Set by",
+    "pack": "Country pack",
+    "company": "Your company",
+    "readOn": "Text read on",
+    "unconfirmed": "Have your accountant confirm this rate before you use it.",
+    "newRate": "A new rate",
+    "rate": "Rate",
+    "percent": "%",
+    "rateWrong": "A number from 0 to 100",
+    "source": "Official text",
+    "sourceHint": "A link, or the name of the law and its number",
+    "treatment": "Kind",
+    "treatments": {
+      "standard": "Taxed",
+      "noCredit": "Taxed, without credit",
+      "exempt": "Exempt",
+      "zero": "Zero rate"
+    },
+    "rateNext": "After saving, add its first rate."
+  },
+  "terms": {
+    "title": "Payment terms",
+    "new": "New terms",
+    "view": "Which terms",
+    "name": "Name",
+    "falls": "Falls due",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "atOnce": "on the invoice date",
+    "after_one": "after {{count}} day",
+    "after_other": "after {{count}} days",
+    "share": "Share",
+    "days": "Days after",
+    "shareOf": "Share of part {{part}}",
+    "daysOf": "Days until part {{part}}",
+    "removePart": "Remove part {{part}}",
+    "total": "Total",
+    "addPart": "Add a part",
+    "forCustomers": "Default for customers",
+    "forSuppliers": "Default for suppliers",
+    "forCustomersShort": "Default: customers",
+    "forSuppliersShort": "Default: suppliers",
+    "example": "{{amount}} {{unit}} invoiced today"
+  },
+  "categories": {
+    "title": "Categories",
+    "new": "New category",
+    "view": "Which categories",
+    "search": "Name or account",
+    "name": "Name",
+    "taxCode": "VAT code",
+    "noTax": "None",
+    "noRule": "No posting rule",
+    "noRuleYet": "No rule says yet which account this goes to, so nothing with it can be posted.",
+    "rule": "Posting rule",
+    "accountHint": "This makes its first posting rule. You can add it later."
+  },
+  "rules": {
+    "title": "Posting rules",
+    "new": "New rule",
+    "view": "Which rules",
+    "search": "Name or account",
+    "what": "For",
+    "of": "Amount",
+    "otherwise": "Everything else",
+    "purposes": {
+      "purchase": "What was bought",
+      "purchaseTax": "VAT on purchases",
+      "payable": "Owed to suppliers",
+      "supplierAdvance": "Paid in advance",
+      "sale": "What was sold",
+      "saleReturn": "Returned by customers",
+      "saleDiscount": "Discounts on sales",
+      "saleTax": "VAT on sales",
+      "receivable": "Owed by customers",
+      "customerAdvance": "Received in advance"
+    },
+    "exceptions_one": "{{count}} exception",
+    "exceptions_other": "{{count}} exceptions",
+    "used_one": "{{count}} document line",
+    "used_other": "{{count}} document lines",
+    "change": "Change the account",
+    "unless": "Exceptions",
+    "addCase": "Add an exception",
+    "end": "End",
+    "when": "When it is for",
+    "conditions": {
+      "party": "A customer or supplier",
+      "costCentre": "A cost centre",
+      "project": "A project"
+    },
+    "isParty": "Party:",
+    "isCentre": "Cost centre:",
+    "isProject": "Project:",
+    "sinceHint": "Documents dated before this day keep the rule from before.",
+    "try": "Try a document",
+    "tryNumber": "Number of a bill or invoice",
+    "tryNothing": "No bill or invoice has this number.",
+    "tryMissing": "A rule is missing for part of this document.",
+    "byRule": "By the rule from {{date}}"
+  },
+  "moneyAccounts": {
+    "title": "Bank accounts and cash boxes",
+    "new": "New account",
+    "view": "Which accounts",
+    "kind": "Kind",
+    "kinds": {
+      "bank": "Bank accounts",
+      "cash": "Cash boxes"
+    },
+    "name": "Name",
+    "number": "Number",
+    "accountNumber": "Account number",
+    "who": "Who enters payments",
+    "everybody": "Everybody who may",
+    "people_one": "{{count}} person",
+    "people_other": "{{count}} people",
+    "onlySome": "Only for some people",
+    "onlySomeHint": "Only they enter receipts and payments with it. Whoever approves or posts them need not be one of them.",
+    "addPerson": "Add a person",
+    "leaveOut": "Leave out {{name}}"
+  },
+  "documents": {
+    "lists": {
+      "purchase": "Bills",
+      "sale": "Invoices"
+    },
+    "new": {
+      "purchase": "New bill",
+      "sale": "New invoice"
+    },
+    "empty": {
+      "purchase": "No bills yet. Enter the first one from the supplier's paper.",
+      "sale": "No invoices yet."
+    },
+    "search": {
+      "purchase": "Number or supplier",
+      "sale": "Number or customer"
+    },
+    "document": {
+      "purchase": "Bill",
+      "sale": "Invoice"
+    },
+    "party": {
+      "purchase": "Supplier",
+      "sale": "Customer"
+    },
+    "partyNumber": {
+      "purchase": "Supplier's number",
+      "sale": "Customer's reference"
+    },
+    "date": {
+      "purchase": "Bill date",
+      "sale": "Invoice date"
+    },
+    "kinds": {
+      "bill": "Bill",
+      "supplierCredit": "Supplier credit",
+      "invoice": "Invoice",
+      "creditNote": "Credit note"
+    },
+    "titleOf": "{{kind}} {{number}}",
+    "draftOf": "{{kind}}, draft",
+    "due": "Due",
+    "today": "Today",
+    "daysLate_one": "{{count}} day late",
+    "daysLate_other": "{{count}} days late",
+    "stillOpen": "Open",
+    "none": "Nothing matches.",
+    "searchRest_one": "{{count}} more. Search to find it.",
+    "searchRest_other": "{{count}} more. Search to find them.",
+    "views": {
+      "all": "All",
+      "open": "Open",
+      "draft": "Drafts",
+      "waiting": "Waiting for approval",
+      "late": "Late",
+      "disputed": "Disputed",
+      "settled": "Settled",
+      "credits": "Returns"
+    },
+    "states": {
+      "draft": "Draft",
+      "waiting": "Waiting for approval",
+      "disputed": "Disputed",
+      "takenBack": "Taken back",
+      "purchase": {
+        "open": "Ready to pay",
+        "part": "Partly paid",
+        "settled": "Paid"
+      },
+      "sale": {
+        "open": "Issued",
+        "part": "Partly paid",
+        "settled": "Paid"
+      },
+      "credit": {
+        "open": "Not used yet",
+        "part": "Partly used",
+        "settled": "Used"
+      }
+    },
+    "figures": {
+      "purchase": "We owe suppliers",
+      "sale": "Customers owe us",
+      "soon": "Due in 14 days",
+      "late": "Late"
+    },
+    "copyOf": "{{party}}: number {{number}} is entered twice, here and as {{other}}.",
+    "compare": "Compare",
+    "removeCopy": "Remove the copy",
+    "sameNumber": "Same number as {{number}}",
+    "sameAmount": "Same amount and day as {{number}}",
+    "deleteBody": "It has no number yet, so nothing is left of it in the books. Its files are deleted too.",
+    "lines": "Lines",
+    "category": "Category",
+    "chooseCategory": "Choose a category",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "unitPrice": "Unit price",
+    "vat": "VAT",
+    "vatAt": "VAT, {{percent}}",
+    "noVat": "No VAT",
+    "net": "Net",
+    "discount": "Discount",
+    "discountPercent": "Discount, %",
+    "toPay": {
+      "purchase": "To pay, {{unit}}",
+      "sale": "To pay, {{unit}}"
+    },
+    "toCredit": "Credit, {{unit}}",
+    "otherAccount": "Another account",
+    "moreFields": "Cost centre, project, discount, account",
+    "project": "Project",
+    "agreed": "As agreed: {{terms}}",
+    "onItsDay": "On its date",
+    "ownDate": "Another day",
+    "parts_one": "In {{count}} part",
+    "parts_other": "In {{count}} parts",
+    "part": "Part {{part}}",
+    "paper": "Supplier's paper",
+    "manageFiles": "All files",
+    "willPost": "Voucher it posts",
+    "hiddenAccount": "An account you may not see",
+    "noAccount": "No account yet",
+    "setUp": "Set up",
+    "settlements": {
+      "purchase": "Payments",
+      "sale": "Receipts"
+    },
+    "usedFor": "Used for",
+    "creditOf": "Credit of",
+    "dispute": "Dispute",
+    "settleDispute": "Dispute settled",
+    "disputeTitle": "Dispute this document?",
+    "disputeBody": "It stays in the books and is marked, so that nobody pays it by mistake.",
+    "isDisputed": "Disputed.",
+    "isTakenBack": "Taken back on {{date}}.",
+    "takeBackTitle": "Take back {{number}}?",
+    "takeBackBody": "A reversing voucher is posted. Both vouchers stay in the books, and the supplier's number is free to be entered again.",
+    "did": {
+      "takenBack": "took it back out of the books"
+    },
+    "errors": {
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "party_number_taken": "This supplier's bill with this number is posted already.",
+      "document_invalid": "Something is missing. See what is marked.",
+      "issued": "An issued invoice stays as it is. Correct it with a credit note.",
+      "credited": "A credit takes part of it back. Take that one back first.",
+      "matched": "Payments are matched to it. Undo those first.",
+      "invalid": "An amount is too large. Check quantities and prices.",
+      "from_document": "This voucher came from a document. Correct the document."
+    },
+    "problems": {
+      "party_missing": "Choose who it is from or for.",
+      "party_inactive": "This business partner is switched off.",
+      "party_on_hold": "This customer is on hold, so nothing is invoiced to them.",
+      "party_number_missing": "Enter the supplier's number.",
+      "lines_missing": "Enter at least one line.",
+      "amount_missing": "Enter an amount.",
+      "category_missing": "Choose a category.",
+      "rate_missing": "No rate of this tax code is known for this day.",
+      "tax_code_unfit": "This tax code can't be used here.",
+      "category_unfit": "This category can't be used here.",
+      "rule_missing": "No posting rule says which account this goes to: {{purpose}}.",
+      "detail_missing": "Choose for this account: {{kind}}.",
+      "account_unfit": "This account can't be posted to. Choose another.",
+      "account_sensitive": "You don't have access to this account.",
+      "date_not_open": "Nothing can be posted on this day.",
+      "credit_over": "More is taken back than is left.",
+      "original_missing": "Say which document is taken back.",
+      "original_line_missing": "Say which line of the original this takes back."
+    },
+    "from": {
+      "purchase": "Bill from",
+      "sale": "Invoice to"
+    },
+    "posted": "Voucher",
+    "postsOnApproval": "Posts on approval",
+    "mayBeTwice": "Perhaps it is entered twice",
+    "openBills": "Open bills",
+    "openMore_one": "{{count}} more",
+    "openMore_other": "{{count}} more",
+    "paid": "Paid",
+    "issue": "Issue",
+    "correct": {
+      "sale": "Return or correct",
+      "purchase": "Supplier credit"
+    },
+    "paperTitle": {
+      "invoice": "Sales invoice",
+      "creditNote": "Credit note"
+    },
+    "buyer": "Buyer",
+    "missing": "Missing",
+    "payTo": "Pay to",
+    "stamp": "Stamp and signature",
+    "instalments": "Instalments",
+    "credit": "Credit",
+    "owesNow": "Owes now",
+    "withThis": "With this invoice",
+    "overLimit": "This goes over their credit limit.",
+    "credits": "Returns and corrections",
+    "why": "Why",
+    "reasons": {
+      "returned": {
+        "sale": "Goods came back",
+        "purchase": "Goods sent back"
+      },
+      "price": {
+        "sale": "Price corrected",
+        "purchase": "Price corrected"
+      },
+      "cancelled": {
+        "sale": "Invoice cancelled",
+        "purchase": "Bill cancelled"
+      }
+    },
+    "on": {
+      "sale": "On the invoice",
+      "purchase": "On the bill"
+    },
+    "left": "Left",
+    "takenBack": "Returned",
+    "cheaperBy": "Cheaper by",
+    "nothingBack": "Say what is taken back.",
+    "pay": {
+      "purchase": "Pay",
+      "sale": "Record a receipt"
+    },
+    "unreadable": "A field that is marked red is no number. Correct it first."
+  },
+  "payments": {
+    "title": "Receipts and payments",
+    "empty": "No receipts or payments yet.",
+    "search": "Number or party",
+    "new": {
+      "receipt": "Record a receipt",
+      "payment": "New payment"
+    },
+    "kinds": {
+      "receipt": "Receipt",
+      "payment": "Payment"
+    },
+    "party": "Party",
+    "account": "Account",
+    "settles": "Settles",
+    "views": {
+      "all": "All",
+      "in": "Received",
+      "out": "Paid",
+      "draft": "Drafts",
+      "waiting": "Waiting for approval",
+      "onAccount": "On account",
+      "takenBack": "Taken back"
+    },
+    "head": {
+      "receipt": "Money received",
+      "payment": "Payment"
+    },
+    "with": {
+      "receipt": "From",
+      "payment": "Pay to"
+    },
+    "place": {
+      "receipt": "Into",
+      "payment": "From"
+    },
+    "moved": {
+      "receipt": "How it came",
+      "payment": "How it is paid"
+    },
+    "pays": {
+      "receipt": "Which invoices it pays",
+      "payment": "What it pays"
+    },
+    "item": {
+      "receipt": "Invoice",
+      "payment": "Bill"
+    },
+    "now": {
+      "receipt": "Pays now",
+      "payment": "Paid now"
+    },
+    "nothingOpen": {
+      "receipt": "They owe nothing now. The money stays on account until an invoice uses it.",
+      "payment": "Nothing is open. The money stays on account until a bill uses it."
+    },
+    "method": "How",
+    "methods": {
+      "transfer": "Transfer",
+      "cash": "Cash"
+    },
+    "reference": "Bank reference",
+    "reason": "Reason",
+    "goesTo": "To their account",
+    "choose": "Choose",
+    "unchecked": "not checked yet",
+    "order": "Which come first",
+    "orders": {
+      "oldest": "Oldest first",
+      "byHand": "By hand"
+    },
+    "sums": {
+      "receipt": "Received",
+      "payment": "Paid",
+      "matched": "Matched",
+      "onAccount": "Kept on account",
+      "tooMuch": "Too much matched"
+    },
+    "checks": "Checks",
+    "checkedBy": "Bank details checked by {{name}}",
+    "bankChecked": "Bank details are checked",
+    "bankUnchecked": "Bank details still have to be checked",
+    "nothingDisputed": "Nothing disputed",
+    "somethingDisputed": "A disputed bill is among them",
+    "after": "After this",
+    "owesUs": "Owes us",
+    "freeCredit": "Free credit",
+    "settled": "What it settled",
+    "leftOnAccount": "Left on account",
+    "nothingToMatch": "Nothing is open that it could be matched with.",
+    "matchNow": "Match now: {{name}}",
+    "match": "Match",
+    "undoMatch": "Undo the match with {{number}}",
+    "undoTitle": "Undo this match?",
+    "undoBody": "Both are open again as before: {{number}} and what was matched with it. The match can be made again.",
+    "undo": "Undo match",
+    "holder": "Account holder",
+    "bank": "Bank",
+    "iban": "IBAN",
+    "stillReading": "The open bills are still being read. Try again in a moment.",
+    "takeBackBody": "Everything matched with it is open again, and a reversing voucher is posted. The money itself does not move.",
+    "errors": {
+      "money_account_closed": "This account or cash box is only for some people, and you are not one of them.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "document_invalid": "Something is missing. See what is marked.",
+      "invalid": "An amount can’t be right. Check the amounts.",
+      "second_person": "In this company a second person must do this."
+    },
+    "problems": {
+      "party_missing": "Choose the party.",
+      "party_on_hold": "Payments to them are on hold.",
+      "method_missing": "Say how the money moves.",
+      "amount_missing": "Enter an amount.",
+      "money_account_missing": "Choose the account or cash box.",
+      "bank_missing": "Choose the account it goes to.",
+      "bank_unchecked": "Somebody else has to check these bank details first.",
+      "bank_changing": "New bank details wait to take the place of these. Have them checked first.",
+      "settled_over": "More is matched than the amount.",
+      "item_less_open": "Less is open now than is matched here.",
+      "item_unfit": "This can’t be matched here.",
+      "item_disputed": "This bill is disputed. Settle the dispute first or leave it out."
+    }
+  },
+  "balances": {
+    "title": {
+      "customer": "Receivables",
+      "supplier": "Payables"
+    },
+    "owes": {
+      "customer": "Owes",
+      "supplier": "We owe"
+    },
+    "empty": {
+      "customer": "Nobody owes anything on this day.",
+      "supplier": "We owe nothing on this day."
+    },
+    "count": {
+      "customer_one": "{{count}} customer",
+      "customer_other": "{{count}} customers",
+      "supplier_one": "{{count}} supplier",
+      "supplier_other": "{{count}} suppliers"
+    },
+    "openItems": {
+      "customer": "Open invoices",
+      "supplier": "Open bills"
+    },
+    "at": "At",
+    "nextDue": "Next due",
+    "limit": "Limit",
+    "unused": "On account",
+    "overLimit": "Over the credit limit of",
+    "byAge": "By age",
+    "bands": {
+      "notDue": "Not due yet",
+      "to30": "1 to 30 days late",
+      "to90": "31 to 90 days late",
+      "over90": "Over 90 days late"
+    },
+    "short": {
+      "notDue": "Not due",
+      "to30": "1–30",
+      "to90": "31–90",
+      "over90": "Over 90"
+    },
+    "views": {
+      "all": "By age",
+      "soon": "Due in 14 days",
+      "late": "Late",
+      "overLimit": "Over the limit"
+    },
+    "thisYear": "Invoiced this year",
+    "items_one": "{{count}} invoice",
+    "items_other": "{{count}} invoices",
+    "paysAfter": "Pays on average after",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "allPaid": "Nothing is open.",
+    "nothingYet": "Nothing has been invoiced to this customer yet.",
+    "ofLimit": "{{percent}}% of the limit"
+  },
+  "statement": {
+    "title": "Statement of account",
+    "openItems": "Open items",
+    "from": "From",
+    "to": "To",
+    "on": "On",
+    "document": "Document",
+    "balance": "Balance, {{unit}}",
+    "open": "Open, {{unit}}",
+    "broughtForward": "Brought forward",
+    "closing": {
+      "customer": "To pay, {{unit}}",
+      "supplier": "We owe, {{unit}}"
+    },
+    "shown": "Shown",
+    "language": "Language",
+    "onlyOpen": "Only open items",
+    "ages": "Age of the debt"
   }
 }
