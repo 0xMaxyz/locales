@@ -960,7 +960,7 @@
     "documents": "Finance documents",
     "cannot": "You can't decide on it",
     "cannotWhy": "Some of its lines are hidden from you, and this step has no way to send it back. Pass it on to someone else.",
-    "loadError": "The voucher couldn't be loaded, so it can't be decided on.",
+    "loadError": "The document couldn’t be loaded, so it can’t be decided on.",
     "linked": {
       "event": "This started the task",
       "made": "Entered by this workflow"
@@ -1538,6 +1538,13 @@
       "credit_over": "More is taken back than is left.",
       "original_missing": "Say which document is taken back.",
       "original_line_missing": "Say which line of the original this takes back."
-    }
+    },
+    "from": {
+      "purchase": "Bill from",
+      "sale": "Invoice to"
+    },
+    "posted": "Voucher",
+    "postsOnApproval": "Posts on approval",
+    "mayBeTwice": "Perhaps it is entered twice"
   }
 }
