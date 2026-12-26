@@ -5,8 +5,10 @@
   "loading": "Loading…",
   "greeting": {
     "morning": "Good morning, {{name}}",
+    "noon": "Good afternoon, {{name}}",
     "afternoon": "Good afternoon, {{name}}",
     "evening": "Good evening, {{name}}",
+    "night": "Good night, {{name}}",
     "plain": "Welcome back"
   },
   "customize": "Customize",
