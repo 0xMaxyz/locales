@@ -53,6 +53,7 @@
     "find": "Find a setting",
     "noneFound": "No setting found.",
     "financeNumbering": "Numbering",
+    "calendar": "Working calendar",
     "financeLimits": "Limits and duties",
     "financeRoutes": "Approval routes",
     "financeStarts": "Automatic starts"
@@ -837,6 +838,7 @@
       "designWorkflow": "Design workflows",
       "publishDefinition": "Publish definitions",
       "cancelRun": "Cancel tasks",
+      "pauseRun": "Pause and resume work",
       "viewRunInspector": "View run inspector",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
@@ -1126,6 +1128,11 @@
       "lifetime": "Session lifetime (hours)",
       "mfaRequired": "Require multi-factor authentication",
       "mfaRequiredHint": "Every member must set up an authenticator app. Anyone who has not, including you, has to do it before they can go on."
+    },
+    "personalData": {
+      "title": "Personal data",
+      "allow": "People can download their own",
+      "allowHint": "Their profile, settings, sign-ins, assistant chats and reports to Eduba. Never task answers, comments or files. Each download is in the audit log."
     },
     "sso": {
       "title": "Single sign-on (SSO)",
@@ -1827,6 +1834,27 @@
       }
     }
   },
+  "calendar": {
+    "title": "Working calendar",
+    "use": "Deadlines count working time only",
+    "useTip": "Off: every hour counts, nights and days off too. People can work at any time either way.",
+    "timeZone": "Time zone",
+    "hours": "Working hours",
+    "off": "Off",
+    "from": "{{day}} from",
+    "to": "{{day}} until",
+    "backwards": "The day must end after it starts.",
+    "noDays": "Choose at least one working day.",
+    "holidays": "Holidays",
+    "date": "Date",
+    "name": "Name",
+    "add": "Add",
+    "remove": "Remove {{name}}",
+    "save": "Save",
+    "saved": "Working calendar saved.",
+    "saveError": "Couldn't save your changes. Please try again.",
+    "loadError": "We couldn’t load the working calendar. Try again."
+  },
   "preferences": {
     "title": "Preferences",
     "sub": "Personal settings that apply only to you on this device."
@@ -2015,7 +2043,25 @@
     "allow": "Yes, allow",
     "decline": "No thanks",
     "adminsTitle": "What workspace admins can see",
-    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either."
+    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either.",
+    "myData": {
+      "title": "My data",
+      "label": "A copy of my data",
+      "tip": "Your profile, settings, sign-ins, assistant chats and the reports you sent to Eduba. For task answers, comments and files, ask your workspace admin.",
+      "download": "Download",
+      "working": "Preparing…",
+      "error": "The download failed. Try again.",
+      "tooMany": "You have downloaded it several times. Try again in an hour.",
+      "off": "Your workspace has turned this off.",
+      "confirm": "Confirm it is you",
+      "password": "Your password",
+      "wrong": "The password is not right.",
+      "tooManyTries": "Too many attempts. Wait a few minutes and try again.",
+      "signIn": "You have no password here. Sign in again, then download.",
+      "signInAgain": "Sign in again",
+      "signOutFailed": "That did not work. Try again.",
+      "cancel": "Cancel"
+    }
   },
   "connectors": {
     "title": "Connectors",

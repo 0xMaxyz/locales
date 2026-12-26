@@ -5,8 +5,10 @@
   "loading": "در حال بارگذاری…",
   "greeting": {
     "morning": "صبح بخیر، {{name}}",
+    "noon": "ظهر بخیر، {{name}}",
     "afternoon": "عصر بخیر، {{name}}",
     "evening": "شب بخیر، {{name}}",
+    "night": "شب بخیر، {{name}}",
     "plain": "خوش آمدید"
   },
   "customize": "شخصی‌سازی",
@@ -207,7 +209,8 @@
     "sort": "مرتب‌سازی",
     "sortLate": "بیشترین تأخیر در ابتدا",
     "sortLeast": "کمترین حجم کار در ابتدا",
-    "clear": "پاک کردن"
+    "clear": "پاک کردن",
+    "paused": "متوقف"
   },
   "goToMyWork": "رفتن به کارهای من",
   "kpiHint": {

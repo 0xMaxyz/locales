@@ -5,8 +5,10 @@
   "loading": "Loading…",
   "greeting": {
     "morning": "Good morning, {{name}}",
+    "noon": "Good afternoon, {{name}}",
     "afternoon": "Good afternoon, {{name}}",
     "evening": "Good evening, {{name}}",
+    "night": "Good night, {{name}}",
     "plain": "Welcome back"
   },
   "customize": "Customize",
@@ -207,7 +209,8 @@
     "sort": "Sort",
     "sortLate": "Most late first",
     "sortLeast": "Least work first",
-    "clear": "Clear"
+    "clear": "Clear",
+    "paused": "Paused"
   },
   "goToMyWork": "Go to my work",
   "kpiHint": {
