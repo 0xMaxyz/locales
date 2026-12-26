@@ -40,7 +40,8 @@
     "finance_ledgerCheckFailed": "The books need attention",
     "run_paused": "Work was paused",
     "run_resumed": "Work goes on",
-    "finance_voucherReturned": "A voucher came back to you"
+    "finance_voucherReturned": "A voucher came back to you",
+    "app_publicLinkNotice": "The public page of an app needs you"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -112,5 +113,13 @@
     "returnedNoReason": "{{actorName}} sent it back.",
     "undecided": "Its approval ended without a decision, so it is a draft again.",
     "refused": "It was approved, but could not be posted."
+  },
+  "publicLink": {
+    "plan": "The workspace may have fewer public apps now, so its link was switched off.",
+    "daily_cap": "It reached its requests for a day, so its link is paused.",
+    "check": "Its form or workflow is not for people outside any more, so its link was switched off.",
+    "operator": "Eduba switched its link off. Open Apps to read why.",
+    "month_nearly": "The workspace has used most of this month's requests from outside.",
+    "month_used": "The workspace has used all of this month's requests from outside. Public pages take no more until next month."
   }
 }
