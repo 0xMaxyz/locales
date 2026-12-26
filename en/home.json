@@ -219,7 +219,8 @@
     "sort": "Sort",
     "sortLate": "Most late first",
     "sortLeast": "Least work first",
-    "clear": "Clear"
+    "clear": "Clear",
+    "paused": "Paused"
   },
   "goToMyWork": "Go to my work",
   "kpiHint": {
