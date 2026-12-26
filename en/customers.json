@@ -32,7 +32,8 @@
   "tabs": {
     "overview": "Overview",
     "contacts": "Contacts",
-    "documents": "Documents"
+    "documents": "Documents",
+    "finance": "Finance"
   },
   "actions": {
     "edit": "Edit",
