@@ -53,7 +53,11 @@
     "financePayables": "پرداختنی‌ها",
     "apps": "برنامک‌ها",
     "appsRequests": "درخواست‌ها",
-    "appsManage": "مدیریت"
+    "appsManage": "مدیریت",
+    "financeCheques": "چک‌ها",
+    "financeRuns": "پرداخت‌های گروهی",
+    "financeCash": "نقد و بانک",
+    "financeReconcile": "مغایرت‌گیری بانکی"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
