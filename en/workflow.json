@@ -174,7 +174,8 @@
       "group": "A group",
       "fromData": "From the run's data",
       "byRule": "By a rule",
-      "several": "Several people"
+      "several": "Several people",
+      "choose": "Choose who acts"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
