@@ -1839,5 +1839,229 @@
     "language": "Language",
     "onlyOpen": "Only open items",
     "ages": "Age of the debt"
+  },
+  "cheques": {
+    "title": "Cheques",
+    "cheque": "Cheque",
+    "titleOf": "Cheque {{number}}",
+    "search": "Number or name",
+    "register": "Register a cheque",
+    "write": "Write a cheque",
+    "direction": "Which cheques",
+    "directions": {
+      "in": "Received",
+      "out": "Issued"
+    },
+    "sums": {
+      "inHand": "In hand",
+      "inBank": "In collection",
+      "toPay": "To be paid"
+    },
+    "views": {
+      "inHand": "In hand",
+      "inBank": "In collection",
+      "toPay": "To be paid",
+      "cleared": "Cleared",
+      "bounced": "Bounced",
+      "passedOn": "Passed on",
+      "gone": "Returned or cancelled",
+      "all": "All"
+    },
+    "states": {
+      "inHand": "In hand",
+      "inBank": "In collection",
+      "passedOn": "Passed on",
+      "written": "Written",
+      "handedOver": "Handed over",
+      "cleared": "Cleared",
+      "bounced": "Bounced",
+      "returned": "Returned",
+      "replaced": "Replaced",
+      "stopped": "Stopped",
+      "cancelled": "Cancelled"
+    },
+    "events": {
+      "entered": "Entered as an earlier cheque",
+      "received": "Received",
+      "sentToBank": "Sent to the bank",
+      "passedOn": "Passed on",
+      "written": "Written",
+      "handedOver": "Handed over",
+      "cleared": "Cleared",
+      "bounced": "Bounced",
+      "returned": "Returned",
+      "replaced": "Replaced by another cheque",
+      "stopped": "Payment stopped",
+      "cancelled": "Cancelled"
+    },
+    "undid": "Taken back: {{step}}",
+    "sayad": {
+      "confirmed": "Confirmed",
+      "registered": "Registered",
+      "notFound": "Not found",
+      "notChecked": "Not looked up"
+    },
+    "sayadHint": {
+      "confirmed": "Registered in our name, and accepted by us",
+      "registered": "Not accepted yet",
+      "notFound": "The bank may refuse it",
+      "notChecked": "Nobody has looked in the bank’s app yet"
+    },
+    "sayadTitle": "In the bank’s app",
+    "inSayad": "In Sayad",
+    "sayadLeft_one": "{{count}} digit missing",
+    "sayadLeft_other": "{{count}} digits missing",
+    "week": "Week from {{date}}: {{in}} to receive, {{out}} to pay",
+    "weeksIn": "Received, by due week",
+    "weeksOut": "Issued",
+    "party": {
+      "in": "From",
+      "out": "To"
+    },
+    "dated": {
+      "in": "Received on",
+      "out": "Issued on"
+    },
+    "for": "For",
+    "dueOn": "Due {{date}}",
+    "ourAccount": {
+      "in": "Our bank account",
+      "out": "Drawn on"
+    },
+    "fields": {
+      "number": "Cheque number",
+      "sayadId": "Sayad ID, 16 digits",
+      "dueDate": "Due",
+      "bankName": "Bank",
+      "drawer": "Drawer, if somebody else",
+      "keptIn": "Kept in",
+      "chequebook": "Chequebook",
+      "bankAccount": "To our account",
+      "paid": "Paid by the bank, {{unit}}",
+      "paidHint": "Leave empty if nothing was paid.",
+      "certificate": "Tracking code",
+      "why": "Reason, if known"
+    },
+    "chosen_one": "{{count}} cheque chosen",
+    "chosen_other": "{{count}} cheques chosen",
+    "clearChosen": "Clear",
+    "choose": "Choose cheque {{number}}",
+    "chooseAll": "Choose all shown",
+    "count_one": "{{count}} cheque",
+    "count_other": "{{count}} cheques",
+    "empty": {
+      "in": "No received cheques yet.",
+      "out": "No issued cheques yet."
+    },
+    "none": "No cheques here.",
+    "passedTo": "Passed on to",
+    "takenBy": "Taken by",
+    "replacedBy": "Replaced by",
+    "replaces": "In place of",
+    "differs": "The cheques and the ledger don’t agree. Perhaps somebody posted to the account by hand, or an earlier cheque is not entered here.",
+    "differsCheques": "cheques",
+    "differsBooks": "ledger",
+    "history": "What happened to it",
+    "certificateTitle": "Certificate of non-payment",
+    "bouncedOn": "Bounced on",
+    "bankPaid": "Paid by the bank",
+    "owes": "Owes us",
+    "weOwe": "We owe",
+    "othersHeld": "Other cheques in hand",
+    "othersBounced": "Bounced in 12 months",
+    "editTitle": "Edit cheque {{number}}",
+    "next": "Your turn: what happens next",
+    "after": {
+      "replaced": "Take a new cheque",
+      "sentToBank": "Send it to the bank again",
+      "returned": "Give it back",
+      "paid": "They paid in another way"
+    },
+    "afterHint": {
+      "replaced": "The old one goes back",
+      "sentToBank": "They promised to fill the account",
+      "returned": "The debt stays open",
+      "paid": "Record a receipt"
+    },
+    "do": {
+      "sentToBank": "Deposit",
+      "cleared": "Cleared",
+      "bounced": "Bounced",
+      "passedOn": "Pass on",
+      "returned": "Return",
+      "replaced": "Exchange the cheques",
+      "undone": "Undo last step",
+      "handedOver": "Hand over",
+      "stopped": "Stop payment",
+      "cancelled": "Cancel cheque"
+    },
+    "ask": {
+      "sentToBank": "Send cheque {{number}} to the bank?",
+      "cleared": "Has cheque {{number}} cleared?",
+      "bounced": "Cheque {{number}} bounced",
+      "returned": "Return cheque {{number}}?",
+      "replaced": "A new cheque for {{number}}",
+      "undone": "Undo the last step of {{number}}?"
+    },
+    "about": {
+      "sentToBank": "It moves to cheques in collection until the bank answers.",
+      "cleared": "The money is in the bank account from this day on.",
+      "bounced": "What it had paid is open again. If the bank paid a part, only the rest opens.",
+      "returned": "The cheque leaves your hands, and what it had paid is open again.",
+      "replaced": "The old cheque goes back, and the new one pays the same.",
+      "undone": "For a step that was recorded by mistake. A reversing voucher is posted."
+    },
+    "depositMany_one": "Send {{count}} cheque to the bank",
+    "depositMany_other": "Send {{count}} cheques to the bank",
+    "noBooks": "No chequebook is entered yet.",
+    "bookOption_one": "{{account}}, {{first}} to {{last}} ({{count}} leaf left)",
+    "bookOption_other": "{{account}}, {{first}} to {{last}} ({{count}} leaves left)",
+    "nextLeaf": "The next unused leaf is filled in.",
+    "which": "Which cheque",
+    "noneInHand": "There is no cheque in hand.",
+    "notInHandNow": "This cheque is no longer in hand",
+    "heldOption": "{{number}}, {{name}}, due {{date}}, {{amount}}",
+    "whyUnconfirmed": "Why it is passed on unconfirmed",
+    "whyUnconfirmedHint": "Nobody has seen this cheque confirmed in the bank’s app.",
+    "stopReasons": {
+      "loss": "Lost",
+      "theft": "Stolen",
+      "forgery": "Forged",
+      "fraud": "Obtained by fraud",
+      "breachOfTrust": "Breach of trust",
+      "otherOffence": "Another offence"
+    },
+    "earlier": {
+      "open": "Enter earlier cheques",
+      "title": {
+        "in": "Earlier received cheques",
+        "out": "Earlier issued cheques"
+      },
+      "about": {
+        "in": "Cheques you already held when you started here. Nothing is posted for them, because the opening balance has them already. Type them, or choose an Excel or CSV file with headings such as customer, cheque number, due and amount.",
+        "out": "Cheques you had already given away when you started here. Nothing is posted for them, because the opening balance has them already. Type them, or choose an Excel or CSV file with headings such as supplier, cheque number, due and amount."
+      },
+      "account": {
+        "in": "Already sent to",
+        "out": "Drawn on"
+      },
+      "stillHere": "Not sent, still in hand",
+      "notFound": "Nobody found for",
+      "another": "Another cheque",
+      "remove": "Remove cheque {{row}}",
+      "add_one": "Add {{count}} cheque",
+      "add_other": "Add {{count}} cheques",
+      "noHeadings": "No column with cheque numbers and amounts was found. Give the columns headings in the first rows of the file.",
+      "tooMany": "A file can have up to {{count}} cheques. Split it."
+    },
+    "errors": {
+      "cheque_state": "This can’t be done with the cheque as it is now. Look at it again.",
+      "less_open": "Something it paid has been matched in another way since. Undo that match first.",
+      "settled_over": "It would settle more than its amount. Look at what it pays.",
+      "cheque_moved": "Somebody has recorded another step meanwhile. Look at the cheque again.",
+      "unknown_reference": "Something chosen here is no longer there. Reload the page.",
+      "document_invalid": "Something is missing. See what is marked.",
+      "money_account_closed": "This account is only for some people, and you are not one of them."
+    }
   }
 }
