@@ -2084,6 +2084,15 @@
     "decline": "No thanks",
     "adminsTitle": "What workspace admins can see",
     "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either.",
+    "riraMemory": {
+      "title": "What Rira remembers",
+      "body": "Only you can read this. Rira sends it to the AI provider with your messages.",
+      "label": "Rira's memory of you",
+      "save": "Save",
+      "reset": "Reset",
+      "saved": "Saved.",
+      "error": "That did not work. Try again."
+    },
     "myData": {
       "title": "My data",
       "label": "A copy of my data",

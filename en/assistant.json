@@ -3,11 +3,15 @@
     "title": {
       "create_project": "Ready to create a project",
       "report_problem": "Ready to report a problem",
+      "remember": "Ready to remember",
+      "forget": "Ready to forget",
       "default": "Ready to make a change"
     },
     "action": {
       "create_project": "Create project",
       "report_problem": "Send report",
+      "remember": "Remember",
+      "forget": "Forget",
       "default": "Confirm"
     },
     "openForm": "Open the form instead",
@@ -18,7 +22,8 @@
       "description": "Description",
       "workflowDefinitionId": "Workflow",
       "workflowRevisionId": "Workflow version",
-      "revisionSeriesId": "Revision series"
+      "revisionSeriesId": "Revision series",
+      "note": "Note"
     },
     "note": "Nothing changes until you confirm.",
     "discard": "Discard",
