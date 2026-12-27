@@ -780,7 +780,8 @@
       "magic_link": "لینک ورود",
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
-      "invoice": "فاکتور"
+      "invoice": "فاکتور",
+      "finance_document": "سند مالی"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",
