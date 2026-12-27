@@ -1049,7 +1049,7 @@
         "approved": "Expense claim approved"
       },
       "pettyCash": {
-        "low": "Petty cash is running low"
+        "low": "Petty cash running low"
       }
     },
     "fields": {
