@@ -2,41 +2,50 @@
   "ai": {
     "checklistEvaluator": {
       "name": "AI checklist evaluator",
-      "description": "AI goes through a checklist and says, for each item, whether it is met. It only advises, so put a human step after it."
+      "description": "AI goes through a checklist and says, for each item, whether it is met. It only advises, so put a human step after it.",
+      "unlike": "It goes through your own list of points. AI document review looks for problems by itself."
     },
     "checkpoint": {
       "name": "AI checkpoint",
-      "description": "AI judges the work so far against your criteria and returns pass, fail or needs a person, for a later condition to route on."
+      "description": "AI judges the work so far against your criteria and returns pass, fail or needs a person, for a later condition to route on.",
+      "unlike": "The only AI step whose result can choose the path. The other AI steps only advise."
     },
     "documentReview": {
       "name": "AI document review",
-      "description": "AI reads an attached document and writes a summary and a list of findings. It only advises, so put a human step after it."
+      "description": "AI reads an attached document and writes a summary and a list of findings. It only advises, so put a human step after it.",
+      "unlike": "It looks for problems in one document. AI checklist evaluator goes through your own list of points."
     },
     "summarizer": {
       "name": "AI summarizer",
-      "description": "AI writes a plain summary of a task's history for the reviewer. It decides nothing."
+      "description": "AI writes a plain summary of a task's history for the reviewer. It decides nothing.",
+      "unlike": "It only shortens what is there. To have a document judged, use AI document review."
     }
   },
   "doc": {
     "checkInputs": {
       "name": "Check input revisions",
-      "description": "Checks whether the work uses the latest revision of the project inputs handed off to it, and lists the outdated ones. It changes nothing; route on its status."
+      "description": "Checks whether the work uses the latest revision of the project inputs handed off to it, and lists the outdated ones. It changes nothing; route on its status.",
+      "unlike": "It looks at what the work was based on, not at the documents that the work produced."
     },
     "issueRevision": {
       "name": "Issue document revision",
-      "description": "Gives the task's selected documents their next revision label."
+      "description": "Gives the task's selected documents their next revision label.",
+      "unlike": "It numbers the revision. The documents can still change until Mark documents AFC."
     },
     "markAfc": {
       "name": "Mark documents AFC",
-      "description": "Marks the delivered documents AFC (approved for construction), so they can no longer be changed."
+      "description": "Marks the delivered documents AFC (approved for construction), so they can no longer be changed.",
+      "unlike": "It closes the documents to changes. Issue document revision only gives them their next revision."
     },
     "packageDeliverables": {
       "name": "Package deliverables (transmittal)",
-      "description": "Collects the latest documents of the finished tasks into one numbered transmittal you can download."
+      "description": "Collects the latest documents of the finished tasks into one numbered transmittal you can download.",
+      "unlike": "It makes one package to send out. Publish to project keeps a single document inside the project."
     },
     "publishToProject": {
       "name": "Publish to project",
-      "description": "Copies a task document into the project's permanent documents. The action is logged."
+      "description": "Copies a task document into the project's permanent documents. The action is logged.",
+      "unlike": "It keeps one document inside the project. Package deliverables makes a package to send out."
     }
   },
   "eduba": {
@@ -52,35 +61,43 @@
   "eng": {
     "applyTaskLock": {
       "name": "Apply task lock",
-      "description": "Lets only the person working this step edit the task, and takes or releases the lock."
+      "description": "Lets only the person working this step edit the task, and takes or releases the lock.",
+      "unlike": "It locks one task. To hold back new records on a whole project, use Project commit gate."
     },
     "commentThread": {
       "name": "Comment thread",
-      "description": "Adds to or reads the comments on a record."
+      "description": "Adds to or reads the comments on a record.",
+      "unlike": "Comments are for people to read. For a permanent line in the history, use History line."
     },
     "createProjectTree": {
       "name": "Create project tree",
-      "description": "Sets up a new project with its folders and a first files task. The inquiry number must be new."
+      "description": "Sets up a new project with its folders and a first files task. The inquiry number must be new.",
+      "unlike": "It sets up a new project. To add tasks to one that exists, use Create task tree."
     },
     "createTaskTree": {
       "name": "Create task tree",
-      "description": "Creates a main task with its sub-tasks and folders. Duplicate names are refused."
+      "description": "Creates a main task with its sub-tasks and folders. Duplicate names are refused.",
+      "unlike": "It adds to a project that exists. To set up a new project, use Create project tree."
     },
     "deadlineExtension": {
       "name": "Inquiry deadline extension",
-      "description": "Asks for more time on an inquiry and records the answer."
+      "description": "Asks for more time on an inquiry and records the answer.",
+      "unlike": "It changes the date only. The inquiry stays in its stage."
     },
     "directoryTree": {
       "name": "Directory tree",
-      "description": "Creates and reads the project's folders."
+      "description": "Creates and reads the project's folders.",
+      "unlike": "It works on folders. For the files in them, use File container."
     },
     "documentManagerQueue": {
       "name": "Document-manager queue",
-      "description": "Holds an approved task until a document manager handles it, then moves it on to the customer handover."
+      "description": "Holds an approved task until a document manager handles it, then moves it on to the customer handover.",
+      "unlike": "Unlike Review, no one is asked to approve: the task is already approved and waits for its handover."
     },
     "externalReview": {
       "name": "External review",
       "description": "Waits while you get sign-off from a customer or another outside party. The due date only sends reminders.",
+      "unlike": "Unlike Review, the answer comes from outside, and one of your own people records it.",
       "config": {
         "outcomes": {
           "hint": "The answers the customer can give. Leave empty for approved, commented and rejected.",
@@ -96,129 +113,159 @@
     },
     "fileContainer": {
       "name": "File container",
-      "description": "Creates, reads and adds revisions to the files of a task or project."
+      "description": "Creates, reads and adds revisions to the files of a task or project.",
+      "unlike": "It works on files. For the folders they sit in, use Directory tree."
     },
     "historyLine": {
       "name": "History line",
-      "description": "Adds a permanent line to the record's history."
+      "description": "Adds a permanent line to the record's history.",
+      "unlike": "It only adds a line. Record commit also marks the point that the record has reached."
     },
     "inquiryAccept": {
       "name": "Inquiry accept",
-      "description": "Moves an inquiry from Qualification to Proposal."
+      "description": "Moves an inquiry from Qualification to Proposal.",
+      "unlike": "It makes this one move only. For any other stage, use Inquiry stage change."
     },
     "inquiryChecklist": {
       "name": "Inquiry checklist",
-      "description": "Attaches or reads the checklist used to qualify an inquiry."
+      "description": "Attaches or reads the checklist used to qualify an inquiry.",
+      "unlike": "People go through this checklist. For a list that AI goes through, use AI checklist evaluator."
     },
     "inquiryDecline": {
       "name": "Inquiry decline",
-      "description": "Declines an inquiry, with a reason."
+      "description": "Declines an inquiry, with a reason.",
+      "unlike": "Unlike Inquiry stage change, it always needs a reason."
     },
     "inquiryStageChange": {
       "name": "Inquiry stage change",
-      "description": "Moves a project to another inquiry stage."
+      "description": "Moves a project to another inquiry stage.",
+      "unlike": "It can move to any stage that may come next. Inquiry accept only goes from Qualification to Proposal."
     },
     "judgeReview": {
       "name": "Judge review",
-      "description": "Applies the result of a supervise, check or approval step: passes the task on, or sends it back for rework."
+      "description": "Applies the result of a supervise, check or approval step: passes the task on, or sends it back for rework.",
+      "unlike": "It asks no one: it acts on the answer that a supervise, check or approve step got."
     },
     "notification": {
       "name": "Notification",
-      "description": "Sends a notification and goes on without waiting."
+      "description": "Sends a notification and goes on without waiting.",
+      "unlike": "It asks for nothing back. When someone must act, use Task or Decision."
     },
     "projectCheckEligibility": {
       "name": "Project check eligibility",
-      "description": "Checks that a project can be checked: it is open for records and has at least one task."
+      "description": "Checks that a project can be checked: it is open for records and has at least one task.",
+      "unlike": "It asks whether the project can be checked. Project commit gate asks whether it takes new records."
     },
     "projectCommitGate": {
       "name": "Project commit gate",
-      "description": "Stops new records while the project is waiting for a check or approval."
+      "description": "Stops new records while the project is waiting for a check or approval.",
+      "unlike": "It asks whether the project takes new records. Project check eligibility asks whether the project can be checked."
     },
     "recordCheck": {
       "name": "Record check",
-      "description": "Adds a check record to a task or project and marks it as waiting for that check."
+      "description": "Adds a check record to a task or project and marks it as waiting for that check.",
+      "unlike": "It only opens a check. Judge review records how the check ended."
     },
     "recordCommit": {
       "name": "Record commit",
-      "description": "Saves a permanent point in the history of a record."
+      "description": "Saves a permanent point in the history of a record.",
+      "unlike": "Unlike History line, it also marks the point that the record has reached."
     },
     "requestApprove": {
       "name": "Request approve",
-      "description": "Asks a person, role or group for the final internal approval."
+      "description": "Asks a person, role or group for the final internal approval.",
+      "unlike": "The last of three: after supervise and check. For a single review, use Review."
     },
     "requestCheck": {
       "name": "Request check",
-      "description": "Asks a person, role or group to check the work after supervision."
+      "description": "Asks a person, role or group to check the work after supervision.",
+      "unlike": "The second of three: after supervise and before approve. For a single review, use Review."
     },
     "requestSupervise": {
       "name": "Request supervise",
-      "description": "Asks a person, role or group to supervise a task's work."
+      "description": "Asks a person, role or group to supervise a task's work.",
+      "unlike": "The first of three: supervise, check, approve. For a single review, use Review."
     },
     "revisionList": {
       "name": "Revision list",
-      "description": "Reads a task's revisions and can add one."
+      "description": "Reads a task's revisions and can add one.",
+      "unlike": "These are the revisions of a task. To give a document its next revision, use Issue document revision."
     },
     "specialRequestCoversheet": {
       "name": "Special request (coversheet)",
-      "description": "Puts the task on hold for documents, and restores it when they are in."
+      "description": "Puts the task on hold for documents, and restores it when they are in.",
+      "unlike": "This one waits for documents. Special request (QC) waits for quality control."
     },
     "specialRequestQc": {
       "name": "Special request (QC)",
-      "description": "Puts the task on hold for QC, and restores it when QC is done."
+      "description": "Puts the task on hold for QC, and restores it when QC is done.",
+      "unlike": "This one waits for quality control. Special request (coversheet) waits for documents."
     }
   },
   "human": {
     "decision": {
       "name": "Decision",
-      "description": "A person picks one of the outcomes you set, and the workflow follows it."
+      "description": "A person picks one of the outcomes you set, and the workflow follows it.",
+      "unlike": "Unlike Review, you write the outcomes yourself. Put a Branch after it to follow each one."
     },
     "review": {
       "name": "Review",
-      "description": "A person approves the work or returns it with a reason. You can require a different person from an earlier step."
+      "description": "A person approves the work or returns it with a reason. You can require a different person from an earlier step.",
+      "unlike": "Unlike Decision, its outcomes are fixed: approved or returned, and a return always needs a reason."
     },
     "task": {
       "name": "Task",
-      "description": "A person does one piece of work, fills in your fields or adds files, and marks it done."
+      "description": "A person does one piece of work, fills in your fields or adds files, and marks it done.",
+      "unlike": "Unlike Decision, it has one way out: done."
     }
   },
   "work": {
     "assignTeam": {
       "name": "Assign team",
-      "description": "One person picks who is responsible, who reviews and the due date. Later steps go to those people."
+      "description": "One person picks who is responsible, who reviews and the due date. Later steps go to those people.",
+      "unlike": "The assignee of a step says who does that step. This one says who does the later steps."
     },
     "awaitLinkedTasks": {
       "name": "Await linked tasks",
-      "description": "Waits until this task's linked tasks meet a condition. By default, until none is open."
+      "description": "Waits until this task's linked tasks meet a condition. By default, until none is open.",
+      "unlike": "It waits for the tasks started from this one. Await enrolled tasks waits for the project's own tasks."
     },
     "awaitTasks": {
       "name": "Await enrolled tasks",
-      "description": "Waits until the project's enrolled tasks are finished, or until enough of them are."
+      "description": "Waits until the project's enrolled tasks are finished, or until enough of them are.",
+      "unlike": "It waits for the project's own tasks. Await linked tasks waits for the tasks started from this one."
     },
     "startLinkedTask": {
       "name": "Start linked task",
-      "description": "Starts a task on another published workflow, linked to this one, and goes on without waiting."
+      "description": "Starts a task on another published workflow, linked to this one, and goes on without waiting.",
+      "unlike": "It only starts the task. To wait for it, add Await linked tasks."
     }
   },
   "acc": {
     "postDocument": {
       "name": "Post the document",
-      "description": "Puts the document that this workflow decides on into the books, as the person who approved it. The books can refuse it, for example when the month is closed; give it back on that path."
+      "description": "Puts the document that this workflow decides on into the books, as the person who approved it. The books can refuse it, for example when the month is closed; give it back on that path.",
+      "unlike": "It posts the document that is being approved. Enter a voucher makes a new one."
     },
     "returnDocument": {
       "name": "Give the document back",
-      "description": "Makes the document a draft again and tells who sent it, with the reason that the approver gave."
+      "description": "Makes the document a draft again and tells who sent it, with the reason that the approver gave.",
+      "unlike": "It ends the approval with a no. For a yes, use Post the document."
     },
     "checkAuthority": {
       "name": "Check the approval limit",
-      "description": "Says whether the person who just approved may decide this amount. When it is over their limit, let a second person decide."
+      "description": "Says whether the person who just approved may decide this amount. When it is over their limit, let a second person decide.",
+      "unlike": "It checks the person and the amount. Check the period checks the date."
     },
     "checkPeriod": {
       "name": "Check the period",
-      "description": "Says whether the period of the document is still open. It changes nothing."
+      "description": "Says whether the period of the document is still open. It changes nothing.",
+      "unlike": "It checks the date. Check the approval limit checks the person and the amount."
     },
     "postJournalEntry": {
       "name": "Enter a voucher",
-      "description": "Enters a voucher with the accounts you choose here and the amounts from earlier steps. If the person who did the last step may post it, it goes into the books. If not, it waits as a draft for finance. One voucher per run."
+      "description": "Enters a voucher with the accounts you choose here and the amounts from earlier steps. If the person who did the last step may post it, it goes into the books. If not, it waits as a draft for finance. One voucher per run.",
+      "unlike": "It makes a new voucher. Post the document posts the one that is being approved."
     }
   }
 }
