@@ -850,7 +850,10 @@
       "visitor_code": "کد ورود به صفحهٔ عمومی",
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
-      "invoice": "فاکتور"
+      "invoice": "فاکتور",
+      "visitor_receipt": "رسید درخواست عمومی",
+      "visitor_result": "نتیجهٔ درخواست عمومی",
+      "mail_server_test": "آزمایش سرور ایمیل"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",

@@ -850,7 +850,10 @@
       "visitor_code": "Code for a public page",
       "notification": "Notification",
       "platform_notification": "Platform notice",
-      "invoice": "Invoice"
+      "invoice": "Invoice",
+      "visitor_receipt": "Receipt of a public request",
+      "visitor_result": "Result of a public request",
+      "mail_server_test": "Test of a mail server"
     },
     "filter": {
       "recipient": "Search by recipient",
