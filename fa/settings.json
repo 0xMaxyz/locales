@@ -61,7 +61,9 @@
     "financeCategories": "دسته‌های خرید و فروش",
     "financeTerms": "شرایط پرداخت",
     "financeMoneyAccounts": "حساب‌های بانکی و صندوق",
-    "financeExpenses": "هزینه‌های کارکنان"
+    "financeExpenses": "هزینه‌های کارکنان",
+    "financeMail": "ارسال اسناد با ایمیل",
+    "financeReminders": "یادآوری مطالبات"
   },
   "files": {
     "title": "فایل‌های وظیفه",

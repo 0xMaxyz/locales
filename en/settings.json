@@ -61,7 +61,9 @@
     "financeCategories": "Categories",
     "financeTerms": "Payment terms",
     "financeMoneyAccounts": "Bank accounts and cash",
-    "financeExpenses": "Expenses of staff"
+    "financeExpenses": "Expenses of staff",
+    "financeMail": "Documents by email",
+    "financeReminders": "Reminders"
   },
   "files": {
     "title": "Files on tasks",

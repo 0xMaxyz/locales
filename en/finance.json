@@ -3249,5 +3249,277 @@
       "detail_missing": "The account of a receipt needs this: {{kind}}. Choose it at the receipt.",
       "account_unfit": "An account it goes to can’t be posted to: {{purpose}}."
     }
+  },
+  "mail": {
+    "send": "Send",
+    "title": {
+      "customer": "Send to the customer",
+      "supplier": "Send to the supplier",
+      "receipt": "Send the receipt",
+      "payment": "Send the proof of payment"
+    },
+    "to": "To",
+    "cc": "Copy to",
+    "several": "Separate several addresses with a comma.",
+    "noAddress": "No email address is kept for them yet.",
+    "language": "Language",
+    "languages": {
+      "fa": "Persian",
+      "en": "English"
+    },
+    "subject": "Subject",
+    "text": "Text",
+    "readyMade": "Back to the ready-made text",
+    "from": "Goes out from",
+    "sender": "From",
+    "answersTo": "Answers go to",
+    "answersHere": "Answers go to this address too.",
+    "wrong": {
+      "address": "This isn’t an email address: {{address}}",
+      "many": "At most {{count}} addresses.",
+      "nobody": "Enter an address.",
+      "subject": "Enter a subject.",
+      "body": "Enter a text.",
+      "long": "At most {{count}} characters."
+    },
+    "off": {
+      "mail": "No mail server is set up, so nothing can be sent. Whoever runs Eduba for you sets it up.",
+      "pdf": "Documents go out as a PDF, and the service that makes it isn’t set up. Whoever runs Eduba for you sets it up. Until then you can print them."
+    },
+    "queued": "It is being sent. Whether it went out shows on this page.",
+    "before": "Sent before",
+    "byItself": "Sent automatically",
+    "openPdf": "Open the PDF",
+    "again": "Send again",
+    "states": {
+      "waiting": "Waiting",
+      "sending": "Being sent",
+      "sent": "Sent",
+      "failed": "Not sent",
+      "unclear": "Unclear"
+    },
+    "unclear": "The connection broke while it was being sent, so it may have arrived. Ask them before you send it again.",
+    "reasons": {
+      "not_configured": "No mail server is set up.",
+      "pdf_off": "The service that makes PDFs isn’t set up.",
+      "pdf_failed": "The PDF couldn’t be made.",
+      "paper_damaged": "The PDF kept for this document is damaged. Tell whoever runs Eduba for you.",
+      "too_large": "The PDF is too large for an email.",
+      "sign_in": "The mail server didn’t accept the sign-in of this workspace.",
+      "refused": "The mail server refused it.",
+      "some_refused": "Some of the addresses were refused:",
+      "unreachable": "The mail server couldn’t be reached.",
+      "document_changed": "The document changed before it went out.",
+      "paid_since": "It was not sent, because something changed while it waited: they may have paid, promised a day or been excluded.",
+      "failed": "It didn’t work."
+    },
+    "errors": {
+      "mail_off": "The mail server or the PDF service isn’t set up any more.",
+      "not_posted": "Only a posted document can be sent.",
+      "statement_withheld": "Some accounts of this party are kept from you, so you can’t send what they owe.",
+      "changed": "It is on its way already, or went out. Open the page again.",
+      "nothing_to_do": "Nothing of theirs is overdue any more."
+    },
+    "party": {
+      "title": "Documents by email",
+      "address": "Address for documents",
+      "addressHint": "Left empty, documents go to the email address above.",
+      "addressWrong": "Enter one email address.",
+      "language": "Language of documents",
+      "usualFa": "As usual: Persian",
+      "usualEn": "As usual: English",
+      "noReminders": "No automatic reminders",
+      "noRemindersHint": "Somebody can still send one by hand.",
+      "reasonNeeded": "Say why, so that others know."
+    },
+    "settings": {
+      "title": "Documents by email",
+      "sender": "Sender",
+      "address": "Goes out from",
+      "addressHint": "Set with the mail server.",
+      "name": "Name",
+      "nameHint": "What people see as the sender. Left empty, it is the name of the company.",
+      "replyHint": "Left empty, answers go to the address it goes out from.",
+      "texts": "Texts",
+      "kind": "Document",
+      "own": "Changed",
+      "places": "Filled in by itself",
+      "placesHint": "Press one to put it where you were writing.",
+      "unknown_one": "Nothing is filled in for this: {{names}}",
+      "unknown_other": "Nothing is filled in for these: {{names}}",
+      "look": {
+        "fa": "The Persian text needs a look.",
+        "en": "The English text needs a look."
+      }
+    },
+    "kinds": {
+      "invoice": "Invoice",
+      "creditNote": "Credit note",
+      "receipt": "Receipt",
+      "payment": "Proof of payment",
+      "statement": "Statement of account"
+    },
+    "places": {
+      "party": "Customer or supplier",
+      "company": "Company",
+      "number": "Number",
+      "date": "Date",
+      "due": "Due date",
+      "total": "Amount",
+      "original": "Its invoice",
+      "from": "First day",
+      "to": "Last day",
+      "closing": "Balance",
+      "count": "Number of invoices",
+      "days": "Days late",
+      "list": "List of invoices"
+    },
+    "submit": "Send"
+  },
+  "reminders": {
+    "errors": {
+      "nothing_to_do": "Nothing of theirs is overdue any more.",
+      "statement_withheld": "Some accounts of customers are kept from you, so you can’t see what was done.",
+      "invalid": "Choose today or a later day."
+    },
+    "notLoaded": "Reminders couldn’t be loaded.",
+    "views": {
+      "today": "To do today",
+      "promises": "Promises"
+    },
+    "nextStep": "Next step",
+    "levels": {
+      "1": "First reminder",
+      "2": "Second reminder",
+      "3": "Third reminder"
+    },
+    "short": {
+      "1": "First",
+      "2": "Second",
+      "3": "Third"
+    },
+    "which": "Reminder",
+    "steps": {
+      "promised": "Promised",
+      "call": "Call",
+      "excluded": "No reminders",
+      "unmatched": "Match their receipt",
+      "receiptWaiting": "Post their receipt",
+      "inBank": "Match a bank line",
+      "cheque": "Cheque in hand",
+      "disputed": "Disputed",
+      "noAddress": "Email address missing",
+      "lastFailed": "Last reminder not sent"
+    },
+    "reasons": {
+      "excluded": "Excluded:",
+      "promised": "They promised to pay by {{day}}.",
+      "unmatched": "Money of theirs isn’t matched with an invoice yet:",
+      "receiptWaiting": "A receipt from them isn’t posted yet:",
+      "inBank": "The bank statement of {{day}} has money that looks like theirs and isn’t matched yet:",
+      "cheque": "A cheque of theirs covers it:",
+      "disputed_one": "They dispute the invoice that is late.",
+      "disputed_other": "They dispute the invoices that are late.",
+      "noAddress": "No email address is kept for them.",
+      "lastFailed": "The last reminder didn’t go out. See why below.",
+      "reminded": "They were reminded of everything that is late now."
+    },
+    "notYet": "{{level}} on {{day}}",
+    "whyNot": "Why no reminder goes out by itself",
+    "resolve": {
+      "excluded": "Change it",
+      "unmatched": "Match it",
+      "receiptWaiting": "Open the receipt",
+      "inBank": "Go to reconciliation",
+      "cheque": "Open the cheques",
+      "disputed": "Open the invoice",
+      "noAddress": "Add an address",
+      "statementOld": "Import the statement",
+      "noStatement": "Set up a bank account"
+    },
+    "stopped": "No reminder goes out by itself today",
+    "stops": {
+      "mailOff": "No mail server is set up. Whoever runs Eduba for you sets it up.",
+      "dayOff": "Today isn’t a working day.",
+      "noStatement": "There is no bank account that customers pay into, so nobody can tell who has paid.",
+      "statementOld": "The statement of {{account}} goes only to {{day}}. Somebody may have paid since.",
+      "statementNone": "No statement of {{account}} was imported yet, so nobody can tell who has paid."
+    },
+    "leftOut": {
+      "nothing_late": "nothing is overdue any more",
+      "no_address": "no email address is kept",
+      "not_found": "not found any more"
+    },
+    "leftOutTitle": "Left out",
+    "nobody": "Nobody.",
+    "remind": "Remind",
+    "remindOne": "Send a reminder",
+    "queued": "The reminder is being sent.",
+    "picked_one": "{{count}} chosen",
+    "picked_other": "{{count}} chosen",
+    "pickNone": "Choose none",
+    "pickAll": "Choose all who are late",
+    "pickOne": "Choose {{name}}",
+    "manyTitle": "Send reminders?",
+    "get_one": "Gets a reminder",
+    "get_other": "Get a reminder",
+    "aloneHint": "You can still remind each of them alone.",
+    "sendMany_one": "Send {{count}} reminder",
+    "sendMany_other": "Send {{count}} reminders",
+    "tooMany": "At most {{count}} at once. Choose fewer.",
+    "handedOver_one": "{{count}} reminder is being sent.",
+    "handedOver_other": "{{count}} reminders are being sent.",
+    "recordPromise": "Record a promise",
+    "recordCall": "Call or note",
+    "payBy": "Pays by",
+    "amountHint": "Left empty, all of it.",
+    "note": "Note",
+    "said": "What was said",
+    "kinds": {
+      "call": "Call",
+      "note": "Note"
+    },
+    "promisedFor": "Promised for {{day}}",
+    "bounced": "Cheque bounced:",
+    "done": "What was done",
+    "nothingDone": "Nothing yet.",
+    "broken": "The day has passed, and it isn’t paid.",
+    "withdrawn": "Withdrawn",
+    "withdraw": "Withdraw",
+    "withdrawTitle": {
+      "promise": "Withdraw this promise?",
+      "call": "Withdraw this call?",
+      "note": "Withdraw this note?"
+    },
+    "withdrawPromise": "It stays here to be read, and reminders go on.",
+    "withdrawNote": "It stays here to be read.",
+    "words": "What it said",
+    "dispute": {
+      "title": "Does the customer dispute this invoice?",
+      "body": "It stays open, and nobody is reminded of it until the dispute is settled. A receipt can still be recorded.",
+      "meaning": "Nobody is reminded of it."
+    },
+    "settings": {
+      "title": "Reminders",
+      "levels_one": "{{count}} reminder",
+      "levels_other": "{{count}} reminders",
+      "reminder": "Reminder",
+      "sending": "Sending",
+      "automatic": "Send automatically",
+      "hours": "Working days, 9:00 to 17:00",
+      "since": "On since {{day}}, by {{name}}",
+      "statement": "Not when the last bank statement is older than",
+      "statementHint": "Somebody may have paid since.",
+      "days_one": "day",
+      "days_other": "days",
+      "daysWrong": "A number from {{least}} to {{most}}.",
+      "replyHint": "The same for all documents sent by email.",
+      "after": "Counted from the due date.",
+      "wouldSend": "It would send today",
+      "sends": "It sends today",
+      "askTitle": "Send reminders automatically?",
+      "askBody": "From now on they go out by themselves on working days between 9:00 and 17:00, one a day for each customer at most. Nobody looks at them first.",
+      "switchOn": "Switch on"
+    }
   }
 }
