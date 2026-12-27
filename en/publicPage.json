@@ -101,5 +101,31 @@
     "failed": "The file could not be fetched. Load the page again, then try once more.",
     "often": "Too many downloads. Wait a few minutes, then try again.",
     "pages": "Pages"
+  },
+  "mine": {
+    "title": "My requests",
+    "see": "See my requests",
+    "all": "All my requests",
+    "sent": "sent",
+    "answer": "Answer",
+    "withdraw": "Withdraw",
+    "sure": "Do you want to take this request back?",
+    "keep": "Keep it",
+    "yes": "Yes",
+    "no": "No",
+    "state": {
+      "received": "Received",
+      "progress": "In progress",
+      "approved": "Approved",
+      "rejected": "Not approved",
+      "done": "Done",
+      "withdrawn": "Withdrawn",
+      "cancelled": "Closed"
+    },
+    "error": {
+      "failed": "That did not work. Check your connection, then try again.",
+      "often": "That was too often. Wait a few minutes, then try again.",
+      "decided": "There is already an answer to this request, so it cannot be taken back."
+    }
   }
 }
