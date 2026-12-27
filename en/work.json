@@ -235,6 +235,16 @@
       "cancel": "Cancel",
       "error": "The drawing number could not be saved."
     },
+    "plan": {
+      "weight": "Progress weight (hours)",
+      "start": "Planned start",
+      "unset": "Not set",
+      "edit": "Edit",
+      "save": "Save",
+      "cancel": "Cancel",
+      "invalid": "Enter a number above zero.",
+      "error": "The changes could not be saved."
+    },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
