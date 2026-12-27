@@ -445,7 +445,8 @@
       "add": "Add page",
       "order": "Order",
       "up": "Move up",
-      "down": "Move down"
+      "down": "Move down",
+      "remove": "Delete page"
     }
   },
   "runtime": {
