@@ -32,7 +32,8 @@
   "tabs": {
     "overview": "نمای کلی",
     "contacts": "افراد رابط",
-    "documents": "اسناد"
+    "documents": "اسناد",
+    "finance": "مالی"
   },
   "actions": {
     "edit": "ویرایش",

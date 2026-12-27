@@ -105,11 +105,28 @@
     "duplicateName": "نام درگاه‌ها نباید تکراری باشد.",
     "missingName": "هر درگاه باید نام و نوع داشته باشد.",
     "wiring": {
-      "hint": "هر درگاهِ تعریف‌شده را به یک درگاه در بدنهٔ زیرگردش وصل کنید تا قرارداد رابط برقرار شود.",
-      "inputLabel": "وصل کردن ورودی «{{name}}» به یک درگاه در بدنه",
-      "outputLabel": "وصل کردن خروجی «{{name}}» از یک درگاه در بدنه",
-      "targetPlaceholder": "مصرف‌کننده (مثلاً node1.in)",
-      "sourcePlaceholder": "تولیدکننده (مثلاً node1.out)"
+      "inputStep": "مرحله‌ای که از ورودی «{{name}}» استفاده می‌کند",
+      "inputField": "فیلدی که ورودی «{{name}}» را می‌گیرد",
+      "outputStep": "مرحله‌ای که خروجی «{{name}}» را می‌دهد",
+      "outputField": "فیلدی که خروجی «{{name}}» را می‌دهد",
+      "chooseStep": "انتخاب مرحله",
+      "chooseField": "انتخاب فیلد",
+      "wholeStep": "کل مرحله",
+      "place": "{{step}}: {{field}}",
+      "also": "همچنین {{place}}",
+      "removeMore": "قطع اتصال {{place}}",
+      "byName": "استفاده از {{place}}",
+      "inputUnwired": "هنوز هیچ مرحله‌ای از این ورودی استفاده نمی‌کند.",
+      "outputUnwired": "هنوز هیچ مرحله‌ای این خروجی را نمی‌دهد.",
+      "gone": "این مرحله یا فیلد دیگر در نمودار نیست. مورد دیگری انتخاب کنید.",
+      "fields": {
+        "assignee": "مسئول",
+        "titleInput": "عنوان",
+        "descriptionInput": "توضیح",
+        "formInput": "فرم",
+        "outcome": "نتیجه",
+        "comment": "نظر"
+      }
     }
   },
   "palette": {
