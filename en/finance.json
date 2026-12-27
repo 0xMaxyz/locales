@@ -87,7 +87,8 @@
     "not_together": "These two amounts can’t be matched with each other.",
     "less_open": "Less than this is still open. Load the page again.",
     "before_items": "The date can’t be before the entries that are matched.",
-    "agreed": "Bank and ledger agree on this already. Open that reconciliation again first, or reverse it on a later day."
+    "agreed": "Bank and ledger agree on this already. Open that reconciliation again first, or reverse it on a later day.",
+    "in_use": "A posting rule, a bank account or a cash box uses it. Change that first, or switch the account off."
   },
   "calendar": {
     "persian": "Persian",
