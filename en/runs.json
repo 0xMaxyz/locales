@@ -156,7 +156,10 @@
       "round": {
         "started": "Round started"
       },
-      "unknown": "Other event"
+      "unknown": "Other event",
+      "ai": {
+        "invoked": "AI was used"
+      }
     },
     "sentence": {
       "step": {
@@ -175,6 +178,9 @@
           "resolved": "{{step}} was handled",
           "expired": "{{step}} expired before anyone acted",
           "cancelled": "{{step}} was withdrawn from the inbox"
+        },
+        "ai": {
+          "invoked": "AI worked on {{step}}"
         }
       },
       "actor": {
@@ -212,7 +218,8 @@
       "to": "To",
       "from": "From",
       "reason": "Reason"
-    }
+    },
+    "aiTokens": "{{tokens}} tokens"
   },
   "context": {
     "title": "Context",
