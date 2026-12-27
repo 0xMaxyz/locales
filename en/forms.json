@@ -633,6 +633,21 @@
       "holders": "Forms that can be updated to v{{version}}",
       "invalid": "Fix the problems in the group first.",
       "failed": "The group could not be published."
+    },
+    "update": {
+      "out": "v{{version}} is out",
+      "title": "Changes in v{{version}}",
+      "apply": "Update to v{{version}}",
+      "layoutOnly": "Only the layout or the translations changed.",
+      "failed": "The changes could not be loaded.",
+      "and": ", ",
+      "reason": {
+        "type": "another type",
+        "required": "now required",
+        "optional": "no longer required",
+        "options": "other options",
+        "label": "renamed"
+      }
     }
   }
 }
