@@ -1345,6 +1345,10 @@
         "rejected": "Rejected",
         "revoked": "Withdrawn"
       }
+    },
+    "ownOnly": {
+      "label": "Never use Eduba AI",
+      "hint": "Without your own model, AI stops. It does not switch to Eduba AI."
     }
   },
   "storage": {
