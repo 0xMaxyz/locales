@@ -1,5 +1,9 @@
 {
   "ai": {
+    "answer": {
+      "name": "AI answer",
+      "description": "AI reads the values you choose and gives the answers you list. It decides nothing: show them to a person."
+    },
     "checklistEvaluator": {
       "name": "AI checklist evaluator",
       "description": "AI goes through a checklist and says, for each item, whether it is met. It only advises, so put a human step after it.",
