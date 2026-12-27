@@ -330,7 +330,7 @@
       "creatorManager": "مدیر سازندهٔ وظیفه",
       "projectManager": "مدیر پروژه"
     },
-    "rowPerson": "فردی که در ردیف آن آمده",
+    "rowPerson": "شخصی که نامش در ردیف آمده",
     "rowStep": "{{step}}، ردیف {{row}}"
   },
   "stalledRound": {
