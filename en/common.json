@@ -2,6 +2,7 @@
   "appName": "Eduba",
   "appTagline": "Modular ERP + workflow platform for manufacturing SMEs and EPC contractors.",
   "phase": "Phase 0 — Skeleton",
+  "advanced": "Advanced",
   "nav": {
     "menu": "Open menu",
     "myWork": "My Work",
@@ -37,7 +38,27 @@
     "financeAccounts": "Chart of accounts",
     "financeDetails": "Detail accounts",
     "financeReview": "Account review",
-    "financeTrialBalance": "Trial balance"
+    "financeTrialBalance": "Trial balance",
+    "financeLedger": "Ledger",
+    "financePurchases": "Purchases",
+    "financeReports": "Reports",
+    "financeSuppliers": "Suppliers",
+    "financeTax": "Tax",
+    "financeTaxCodes": "Tax codes",
+    "financeBills": "Bills",
+    "financeSales": "Sales",
+    "financeInvoices": "Invoices",
+    "financeTreasury": "Treasury",
+    "financePayments": "Receipts and payments",
+    "financeReceivables": "Receivables",
+    "financePayables": "Payables",
+    "apps": "Apps",
+    "appsRequests": "Requests",
+    "appsManage": "Manage",
+    "financeCheques": "Cheques",
+    "financeRuns": "Payment runs",
+    "financeCash": "Cash and banks",
+    "financeReconcile": "Reconciliation"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
@@ -47,7 +68,8 @@
     "display": "Display",
     "language": "Language & region",
     "profile": "Profile",
-    "account": "Account"
+    "account": "Account",
+    "supplier": "Supplier"
   },
   "topbar": {
     "home": "Home",
@@ -176,7 +198,8 @@
   "planLimit": {
     "seats": "This workspace has reached its plan's limit for people{{max}}. Deactivate someone or ask an administrator to change the plan.",
     "publishedWorkflows": "This workspace has reached its plan's limit for published workflows{{max}}. Archive one or ask an administrator to change the plan.",
-    "runsPerMonth": "This workspace has used all of its plan's runs for this month{{max}}. Wait for next month or ask an administrator to change the plan."
+    "runsPerMonth": "This workspace has used all of its plan's runs for this month{{max}}. Wait for next month or ask an administrator to change the plan.",
+    "requestsPerMonth": "This workspace has sent all of its plan's requests for this month{{max}}. Ask your administrator."
   },
   "readOnly": {
     "banner": "This workspace is read-only because its plan has ended. You can still sign in, read, search and download. Paying restores it at once.",
