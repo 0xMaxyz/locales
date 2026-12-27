@@ -194,7 +194,9 @@
       "receipt": "Receipt",
       "payment": "Payment",
       "paymentRun": "Payment run",
-      "transfer": "Transfer between own accounts"
+      "transfer": "Transfer between own accounts",
+      "expenseClaim": "Expense claim",
+      "pettyCash": "Petty cash top-up"
     },
     "prefix": "Before the number",
     "prefixHint": "Letters, digits and - / . _ only.",
@@ -812,7 +814,9 @@
       "creditNote": "Credit notes",
       "receipt": "Receipts",
       "payment": "Payments",
-      "paymentRun": "Payment runs"
+      "paymentRun": "Payment runs",
+      "expenseClaim": "Expense claims",
+      "pettyCash": "Petty cash"
     },
     "people_one": "{{count}} person",
     "people_other": "{{count}} people",
@@ -875,7 +879,9 @@
       "creditNote": "Credit notes",
       "receipt": "Receipts",
       "payment": "Payments",
-      "paymentRun": "Payment runs"
+      "paymentRun": "Payment runs",
+      "expenseClaim": "Expense claims",
+      "pettyCash": "Petty cash"
     },
     "any": "Any amount",
     "over": "Over {{over}}",
@@ -903,7 +909,9 @@
       "creditNote": "Credit notes: {{band}}",
       "receipt": "Receipts: {{band}}",
       "payment": "Payments: {{band}}",
-      "paymentRun": "Payment runs: {{band}}"
+      "paymentRun": "Payment runs: {{band}}",
+      "expenseClaim": "Expense claims: {{band}}",
+      "pettyCash": "Petty cash: {{band}}"
     },
     "secondPerson": "A second person must post these",
     "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
@@ -1365,7 +1373,11 @@
       "chequeInHand": "Cheques in hand",
       "chequeInCollection": "Cheques at the bank",
       "chequePayable": "Cheques we issued",
-      "cashInTransit": "Money on its way"
+      "cashInTransit": "Money on its way",
+      "expense": "Expenses of staff",
+      "staffPayable": "Payable to staff",
+      "cashShort": "Cash that is missing",
+      "cashOver": "Cash that is over"
     },
     "exceptions_one": "{{count}} exception",
     "exceptions_other": "{{count}} exceptions",

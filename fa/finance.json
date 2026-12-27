@@ -194,7 +194,9 @@
       "receipt": "رسید دریافت",
       "payment": "رسید پرداخت",
       "paymentRun": "پرداخت گروهی",
-      "transfer": "انتقال بین حساب‌های خودمان"
+      "transfer": "انتقال بین حساب‌های خودمان",
+      "expenseClaim": "هزینهٔ کارکنان",
+      "pettyCash": "شارژ تنخواه"
     },
     "prefix": "پیش از شماره",
     "prefixHint": "فقط حروف لاتین، رقم و - / . _",
@@ -812,7 +814,9 @@
       "creditNote": "برگشت از فروش",
       "receipt": "دریافت‌ها",
       "payment": "پرداخت‌ها",
-      "paymentRun": "پرداخت‌های گروهی"
+      "paymentRun": "پرداخت‌های گروهی",
+      "expenseClaim": "هزینه‌های کارکنان",
+      "pettyCash": "تنخواه‌گردان"
     },
     "people_one": "{{count}} نفر",
     "people_other": "{{count}} نفر",
@@ -875,7 +879,9 @@
       "creditNote": "برگشت از فروش",
       "receipt": "دریافت‌ها",
       "payment": "پرداخت‌ها",
-      "paymentRun": "پرداخت‌های گروهی"
+      "paymentRun": "پرداخت‌های گروهی",
+      "expenseClaim": "هزینه‌های کارکنان",
+      "pettyCash": "تنخواه‌گردان"
     },
     "any": "هر مبلغ",
     "over": "بیش از {{over}}",
@@ -903,7 +909,9 @@
       "creditNote": "برگشت از فروش: {{band}}",
       "receipt": "دریافت‌ها: {{band}}",
       "payment": "پرداخت‌ها: {{band}}",
-      "paymentRun": "پرداخت‌های گروهی: {{band}}"
+      "paymentRun": "پرداخت‌های گروهی: {{band}}",
+      "expenseClaim": "هزینه‌های کارکنان: {{band}}",
+      "pettyCash": "تنخواه‌گردان: {{band}}"
     },
     "secondPerson": "ثبت این سندها با نفر دوم باشد",
     "secondPersonHint": "در این حالت کسی نمی‌تواند سندی را که خودش وارد کرده ثبت کند. اگر سند مسیر تأیید داشته باشد، واردکننده هیچ‌وقت تأییدکنندهٔ آن نیست.",
@@ -1365,7 +1373,11 @@
       "chequeInHand": "چک‌های نزد صندوق",
       "chequeInCollection": "چک‌های در جریان وصول",
       "chequePayable": "چک‌های پرداختنی",
-      "cashInTransit": "وجوه در راه"
+      "cashInTransit": "وجوه در راه",
+      "expense": "هزینه‌های کارکنان",
+      "staffPayable": "بدهی به کارکنان",
+      "cashShort": "کسری صندوق",
+      "cashOver": "اضافی صندوق"
     },
     "exceptions_one": "{{count}} استثنا",
     "exceptions_other": "{{count}} استثنا",
