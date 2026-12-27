@@ -27,6 +27,7 @@
     "task_commentMention": "You were mentioned in a task",
     "task_commentReply": "Someone replied to your comment",
     "token_slaWarning": "Task due soon",
+    "token_slaWarningLate": "Task is late",
     "check_requested": "Review requested",
     "run_failed": "Workflow failed",
     "run_completed": "Workflow completed",

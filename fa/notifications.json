@@ -27,6 +27,7 @@
     "task_commentMention": "در یک وظیفه از شما نام برده شد",
     "task_commentReply": "به نظر شما پاسخ داده شد",
     "token_slaWarning": "سررسید وظیفه نزدیک است",
+    "token_slaWarningLate": "سررسید وظیفه گذشته است",
     "check_requested": "درخواست بازبینی",
     "run_failed": "اجرای گردش‌کار ناموفق بود",
     "run_completed": "اجرای گردش‌کار کامل شد",
