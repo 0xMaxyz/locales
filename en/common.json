@@ -54,7 +54,11 @@
     "financePayables": "Payables",
     "apps": "Apps",
     "appsRequests": "Requests",
-    "appsManage": "Manage"
+    "appsManage": "Manage",
+    "financeCheques": "Cheques",
+    "financeRuns": "Payment runs",
+    "financeCash": "Cash and banks",
+    "financeReconcile": "Reconciliation"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
