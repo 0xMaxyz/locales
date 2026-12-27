@@ -1138,6 +1138,11 @@
       "allow": "People can download their own",
       "allowHint": "Their profile, settings, sign-ins, assistant chats and reports to Eduba. Never task answers, comments or files. Each download is in the audit log."
     },
+    "offlineAnswers": {
+      "title": "Phones",
+      "allow": "People can answer steps offline",
+      "allowHint": "A phone keeps a person's open steps for up to 7 days, without drawings or other files."
+    },
     "sso": {
       "title": "Single sign-on (SSO)",
       "sub": "Delegate sign-in to your identity provider (OIDC or SAML).",
@@ -1340,6 +1345,10 @@
         "rejected": "Rejected",
         "revoked": "Withdrawn"
       }
+    },
+    "ownOnly": {
+      "label": "Never use Eduba AI",
+      "hint": "Without your own model, AI stops. It does not switch to Eduba AI."
     }
   },
   "storage": {
@@ -1731,6 +1740,24 @@
       "name": "Name",
       "defaults": "Defaults for new people",
       "data": "Where data is kept"
+    },
+    "backups": {
+      "title": "Backups",
+      "intro": "Eduba backs up this workspace automatically. Before a big change, you can also make a backup yourself.",
+      "contents": "A backup holds projects, tasks, forms and settings. Files are not in it, and going back to a backup doesn't change them.",
+      "ownStorage": "A backup holds projects, tasks, forms and settings. Your files are in your own storage, so back those up yourself.",
+      "ownDatabase": "Your database is on your own server, so you make its backups yourself.",
+      "latest": "Latest backups",
+      "none": "There is no backup yet.",
+      "ok": "Done",
+      "failed": "Failed",
+      "manual": "Started by an admin",
+      "button": "Back up now",
+      "pending": "A backup is being made. You can leave this page and come back.",
+      "limit": "You can start {{max}} backups in {{hours}} hours. The next one is possible from {{date}}.",
+      "startError": "The backup didn't start. Try again.",
+      "restore": "To go back to a backup, contact Eduba. Everything entered since that backup is then lost.",
+      "restoreEmail": "To go back to a backup, write to <0>{{email}}</0>. Everything entered since that backup is then lost."
     },
     "export": {
       "title": "Export the workspace",
