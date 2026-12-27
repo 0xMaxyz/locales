@@ -60,7 +60,8 @@
     "financeCash": "Cash and banks",
     "financeReconcile": "Reconciliation",
     "expenses": "Expenses",
-    "financeExpenses": "Expense claims"
+    "financeExpenses": "Expense claims",
+    "financePettyCash": "Petty cash"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

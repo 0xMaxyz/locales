@@ -60,7 +60,8 @@
     "financeCash": "نقد و بانک",
     "financeReconcile": "مغایرت‌گیری بانکی",
     "expenses": "هزینه‌ها",
-    "financeExpenses": "هزینه‌های کارکنان"
+    "financeExpenses": "هزینه‌های کارکنان",
+    "financePettyCash": "تنخواه‌گردان"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
