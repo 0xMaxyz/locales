@@ -1614,7 +1614,9 @@
     },
     "paperTitle": {
       "invoice": "Sales invoice",
-      "creditNote": "Credit note"
+      "creditNote": "Credit note",
+      "receipt": "Receipt",
+      "payment": "Proof of payment"
     },
     "buyer": "Buyer",
     "missing": "Missing",
@@ -1653,7 +1655,11 @@
       "purchase": "Pay",
       "sale": "Record a receipt"
     },
-    "unreadable": "A field that is marked red is no number. Correct it first."
+    "unreadable": "A field that is marked red is no number. Correct it first.",
+    "paperParty": {
+      "receipt": "Received from",
+      "payment": "Paid to"
+    }
   },
   "payments": {
     "title": "Receipts and payments",
