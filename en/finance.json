@@ -1377,7 +1377,8 @@
       "expense": "Expenses of staff",
       "staffPayable": "Payable to staff",
       "cashShort": "Cash that is missing",
-      "cashOver": "Cash that is over"
+      "cashOver": "Cash that is over",
+      "pettyCash": "Petty cash"
     },
     "exceptions_one": "{{count}} exception",
     "exceptions_other": "{{count}} exceptions",

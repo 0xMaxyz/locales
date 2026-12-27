@@ -1377,7 +1377,8 @@
       "expense": "هزینه‌های کارکنان",
       "staffPayable": "بدهی به کارکنان",
       "cashShort": "کسری صندوق",
-      "cashOver": "اضافی صندوق"
+      "cashOver": "اضافی صندوق",
+      "pettyCash": "تنخواه"
     },
     "exceptions_one": "{{count}} استثنا",
     "exceptions_other": "{{count}} استثنا",
