@@ -2158,7 +2158,7 @@
     "details": "Details",
     "barred": {
       "second_person": "The other steps are for a second person.",
-      "needs_approval": "An approval decided on its payment, so it can’t be cancelled here."
+      "needs_approval": "An approval decided on its payment. Somebody who may finalize, and who neither entered nor approved it, can make it void."
     },
     "scan": {
       "title": "New cheque",
@@ -2175,6 +2175,19 @@
       "draft": "Saved as a draft",
       "receipt": "Open the receipt",
       "another": "Another cheque"
+    },
+    "print": {
+      "button": "Print",
+      "sheet": "Cover sheet for the bank",
+      "listTitle": "List of cheques",
+      "sheetTitle": "Cheques for collection",
+      "account": "For our account",
+      "handed": "Handed in by",
+      "taken": "Received for the bank",
+      "row": "No.",
+      "sayad": "Sayad number",
+      "cut": "Only the first {{count}} are printed. Narrow the list to print the rest.",
+      "none": "There is nothing to print here."
     }
   },
   "reconcile": {
