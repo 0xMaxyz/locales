@@ -67,5 +67,19 @@
       "title": "Creating work",
       "body": "Ready to start something? Use New Task to launch a workflow, fill in the details, and assign it."
     }
+  },
+  "designer": {
+    "palette": {
+      "title": "Add steps from here"
+    },
+    "canvas": {
+      "title": "Connect the steps in the order the work goes"
+    },
+    "properties": {
+      "title": "Select a step to choose who does it and by when"
+    },
+    "validation": {
+      "title": "See here what stops you from publishing"
+    }
   }
 }
