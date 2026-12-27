@@ -853,7 +853,8 @@
       "invoice": "فاکتور",
       "visitor_receipt": "رسید درخواست عمومی",
       "visitor_result": "نتیجهٔ درخواست عمومی",
-      "mail_server_test": "آزمایش سرور ایمیل"
+      "mail_server_test": "آزمایش سرور ایمیل",
+      "finance_document": "سند مالی"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",
