@@ -488,7 +488,11 @@
     "lockOne": "Lock {{period}}",
     "reopen": "Reopen",
     "reopenOne": "Reopen {{period}}",
-    "reason": "Why is it reopened? The reason is kept."
+    "reason": "Why is it reopened? The reason is kept.",
+    "pettyTitle": "Lock {{period}} without these receipts?",
+    "pettyBody_one": "{{count}} petty cash receipt of this period isn't posted yet. After locking it can't be posted on its date.",
+    "pettyBody_other": "{{count}} petty cash receipts of this period aren't posted yet. After locking they can't be posted on their dates.",
+    "lockAnyway": "Lock anyway"
   },
   "voucherPage": {
     "title": "Voucher",
@@ -3078,7 +3082,8 @@
       "for": "What was it for?",
       "first": "Add a receipt",
       "another": "Add another receipt"
-    }
+    },
+    "receiptsAgain": "The receipts stay with the other draft. Add them to this one again."
   },
   "petty": {
     "title": "Petty cash",
