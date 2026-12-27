@@ -42,7 +42,9 @@
     "run_paused": "Work was paused",
     "run_resumed": "Work goes on",
     "finance_voucherReturned": "A finance document came back to you",
-    "task_dueChanged": "The due date of your task changed"
+    "task_dueChanged": "The due date of your task changed",
+    "token_closedEarly": "A step you held is not needed any more",
+    "finance_expenseClaim": "Expense claim"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -119,5 +121,11 @@
   "due": {
     "span": "{{from}} → {{to}}",
     "unset": "not set"
+  },
+  "expense": {
+    "waiting": "{{actorName}} asks for your approval.",
+    "returned": "{{actorName}} sent it back: “{{reason}}”",
+    "returnedNoReason": "{{actorName}} sent it back.",
+    "approved": "It was approved and will be paid to you."
   }
 }

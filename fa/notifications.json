@@ -42,7 +42,9 @@
     "run_paused": "کار متوقف شد",
     "run_resumed": "کار ادامه پیدا کرد",
     "finance_voucherReturned": "یک سند مالی به شما برگشت",
-    "task_dueChanged": "سررسید وظیفهٔ شما تغییر کرد"
+    "task_dueChanged": "سررسید وظیفهٔ شما تغییر کرد",
+    "token_closedEarly": "مرحله‌ای که دست شما بود دیگر لازم نیست",
+    "finance_expenseClaim": "هزینهٔ کارکنان"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
@@ -119,5 +121,11 @@
   "due": {
     "span": "{{from}} ← {{to}}",
     "unset": "تعیین نشده"
+  },
+  "expense": {
+    "waiting": "{{actorName}} منتظر تأیید شماست.",
+    "returned": "{{actorName}} آن را برگرداند: «{{reason}}»",
+    "returnedNoReason": "{{actorName}} آن را برگرداند.",
+    "approved": "تأیید شد و به شما پرداخت می‌شود."
   }
 }
