@@ -76,7 +76,11 @@
       "aiAllowance": "اعتبار هوش مصنوعی در ماه",
       "tierDefault": "پیش‌فرض رده",
       "byDefault": "پیش‌فرض {{value}}",
-      "gb": "{{value}} گیگابایت"
+      "gb": "{{value}} گیگابایت",
+      "publicApps": "برنامک عمومی باز",
+      "publicRequestsPerMonth": "درخواست بیرونی در ماه",
+      "smsCodesPerMonth": "کد پیامکی در ماه",
+      "fromSettings": "طبق تنظیمات"
     },
     "retire": {
       "title": "کنار گذاشتن طرح",
@@ -323,6 +327,42 @@
       "cancel": "انصراف",
       "error": "تغییر ذخیره نشد. صفحه را تازه کنید و دوباره امتحان کنید.",
       "loadError": "وضعیت منع قانونی حذف بارگذاری نشد."
+    },
+    "publicApps": {
+      "title": "برنامک‌های عمومی",
+      "change": "تغییر",
+      "limit": "سقف",
+      "used": "مصرف",
+      "inForce": "مقدار",
+      "from": "از کجا",
+      "row": {
+        "publicApps": "باز به‌طور هم‌زمان",
+        "publicRequestsPerMonth": "درخواست‌های بیرونی این ماه",
+        "smsCodesPerMonth": "کدهای پیامکی این ماه"
+      },
+      "source": {
+        "workspace": "این فضای کاری",
+        "plan": "طرح",
+        "settings": "تنظیمات",
+        "tier": "رده"
+      },
+      "else": {
+        "plan": "در طرح {{value}} است",
+        "settings": "در تنظیمات {{value}} است",
+        "tier": "در رده {{value}} است"
+      },
+      "dialogTitle": "سقف برنامک‌های عمومی {{name}}",
+      "intro": "اگر خانه‌ای خالی بماند، عدد طرح و تنظیمات به کار می‌رود.",
+      "field": {
+        "publicApps": "باز هم‌زمان",
+        "publicRequestsPerMonth": "درخواست در ماه",
+        "smsCodesPerMonth": "کد پیامکی در ماه"
+      },
+      "reason": "دلیل",
+      "save": "ذخیره",
+      "cancel": "انصراف",
+      "error": "سقف‌ها ذخیره نشد. دوباره امتحان کنید.",
+      "loadError": "سقف‌ها بارگذاری نشد."
     }
   },
   "tenantForm": {
@@ -780,7 +820,8 @@
       "magic_link": "لینک ورود",
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
-      "invoice": "فاکتور"
+      "invoice": "فاکتور",
+      "finance_document": "سند مالی"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",
@@ -1515,7 +1556,8 @@
       "security": "ورود",
       "features": "قابلیت‌ها",
       "payments": "پرداخت آنلاین",
-      "retention": "نگهداری داده"
+      "retention": "نگهداری داده",
+      "publicApps": "برنامک‌های عمومی"
     },
     "field": {
       "FEEDBACK_ENABLED": "فرم بازخورد",
@@ -1531,7 +1573,9 @@
       "ZARINPAL_ENABLED": "پرداخت با زرین‌پال",
       "ZARINPAL_SANDBOX": "حالت آزمایشی زرین‌پال",
       "FX_RATE_ENABLED": "نرخ لحظه‌ای دلار",
-      "EMAIL_LOG_RETENTION_DAYS": "روزهای نگهداری گزارش رایانامه‌ها"
+      "EMAIL_LOG_RETENTION_DAYS": "روزهای نگهداری گزارش رایانامه‌ها",
+      "PUBLIC_REQUESTS_PER_MONTH": "درخواست‌های بیرونی در ماه",
+      "SMS_CODES_PER_MONTH": "کدهای پیامکی در ماه"
     },
     "help": {
       "FEEDBACK_ENABLED": "کاربرانِ واردشده می‌توانند از داخل برنامه بازخورد بفرستند.",
@@ -1547,7 +1591,19 @@
       "ZARINPAL_ENABLED": "پرداخت آنلاین را به فضاهای کاری پیشنهاد می‌کند.",
       "ZARINPAL_SANDBOX": "پرداخت‌ها به محیط آزمایشی زرین‌پال می‌روند و پول واقعی جابه‌جا نمی‌شود.",
       "FX_RATE_ENABLED": "قیمت دلار به ریال را از نوبیتکس می‌خواند.",
-      "EMAIL_LOG_RETENTION_DAYS": "ردیف‌های قدیمی‌تر هر روز پاک می‌شوند."
+      "EMAIL_LOG_RETENTION_DAYS": "ردیف‌های قدیمی‌تر هر روز پاک می‌شوند.",
+      "PUBLIC_REQUESTS_PER_MONTH": "برای هر فضای کاری Professional، مگر اینکه طرح یا خود فضای کاری عدد دیگری داشته باشد. با رسیدن به این عدد، صفحهٔ عمومی تا ماه بعد پاسخ نمی‌گیرد.",
+      "SMS_CODES_PER_MONTH": "برای هر فضای کاری Professional، مگر اینکه طرح یا خود فضای کاری عدد دیگری داشته باشد. بعد از آن کد ورود فقط با ایمیل فرستاده می‌شود."
+    },
+    "lower": {
+      "title": "به {{value}} در ماه کم شود؟",
+      "confirm": "کم کردن به {{value}}",
+      "cancel": "انصراف",
+      "unknown": "تعداد فضاهای کاری مشخص نشد. این تغییر فوراً اعمال می‌شود، حتی برای اشتراک‌های جاری.",
+      "reach_one": "این تغییر فوراً برای {{n}} فضای کاری Professional اعمال می‌شود.",
+      "reach_other": "این تغییر فوراً برای {{n}} فضای کاری Professional اعمال می‌شود.",
+      "over_one": "{{n}} فضای کاری این ماه بیشتر از این گرفته است:",
+      "over_other": "{{n}} فضای کاری این ماه بیشتر از این گرفته‌اند:"
     }
   },
   "refunds": {
