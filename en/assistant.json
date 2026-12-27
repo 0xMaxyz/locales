@@ -2,12 +2,15 @@
   "proposal": {
     "title": {
       "create_project": "Ready to create a project",
+      "report_problem": "Ready to report a problem",
       "default": "Ready to make a change"
     },
     "action": {
       "create_project": "Create project",
+      "report_problem": "Send report",
       "default": "Confirm"
     },
+    "openForm": "Open the form instead",
     "fields": {
       "name": "Name",
       "customer": "Customer",
