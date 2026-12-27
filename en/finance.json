@@ -1043,6 +1043,13 @@
       },
       "paymentRun": {
         "released": "Payment run released"
+      },
+      "expenseClaim": {
+        "sent": "Expense claim sent",
+        "approved": "Expense claim approved"
+      },
+      "pettyCash": {
+        "low": "Petty cash is running low"
       }
     },
     "fields": {
