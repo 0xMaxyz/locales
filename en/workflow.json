@@ -175,7 +175,9 @@
       "fromData": "From the run's data",
       "byRule": "By a rule",
       "several": "Several people",
-      "choose": "Choose who acts"
+      "choose": "Choose who acts",
+      "eachPerson": "Each person",
+      "eachRow": "Each row"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
@@ -722,6 +724,32 @@
         "approved": "Approved",
         "rejected": "Rejected"
       },
+      "repeat": {
+        "label": "Repeat",
+        "hint": "Open this step several times at once: one copy for each row of a list, or for each person. The workflow goes on when all copies are done.",
+        "once": "Opens once",
+        "rows": "For each row of a list",
+        "people": "For each person",
+        "noList": "No earlier form has a list of rows.",
+        "list": "List",
+        "name": "Name of each copy",
+        "nameHint": "This field is shown after the step name, so people can tell the copies apart.",
+        "nameFirst": "First text field",
+        "removePerson": "Remove {{name}}",
+        "result": "Approval",
+        "resultHint": "Which answer decides whether everyone approved. A Branch after this step can then ask whether all approved.",
+        "noResult": "Not an approval",
+        "outcome": "Outcome",
+        "yes": "Counts as approved",
+        "yesHint": "The answers of the subflow that mean yes, separated by commas.",
+        "values": {
+          "approved": "Approved",
+          "returned": "Returned"
+        },
+        "stop": "Stop at the first rejection",
+        "allApproved": "All approved",
+        "answers": "Answers"
+      },
       "resultPaths": {
         "title": "Results",
         "add": "Add a path for each result",
@@ -908,7 +936,10 @@
         "aiAnswerReadsUnknown": "Step '{{node}}' reads '{{name}}', but no step before it gives that.",
         "aiAnswerIncomplete": "Step '{{node}}' needs instructions, at least one value to read and at least one answer.",
         "aiAnswerNoPath": "Step '{{node}}' has no path for when AI gives no answer. Add a decision after it on “answered”.",
-        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out."
+        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out.",
+        "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
+        "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
+        "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
