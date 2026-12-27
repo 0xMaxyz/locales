@@ -2,6 +2,7 @@
   "appName": "Eduba",
   "appTagline": "پلتفرم ERP و گردش‌کار ماژولار برای کسب‌وکارهای تولیدی کوچک و متوسط و پیمانکاران EPC.",
   "phase": "فاز ۰ — اسکلت",
+  "advanced": "پیشرفته",
   "nav": {
     "menu": "باز کردن منو",
     "myWork": "کارهای من",
@@ -53,7 +54,11 @@
     "financePayables": "پرداختنی‌ها",
     "apps": "برنامک‌ها",
     "appsRequests": "درخواست‌ها",
-    "appsManage": "مدیریت"
+    "appsManage": "مدیریت",
+    "financeCheques": "چک‌ها",
+    "financeRuns": "پرداخت‌های گروهی",
+    "financeCash": "نقد و بانک",
+    "financeReconcile": "مغایرت‌گیری بانکی"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

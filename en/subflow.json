@@ -105,11 +105,28 @@
     "duplicateName": "Port names must be unique.",
     "missingName": "Every port needs a name and type.",
     "wiring": {
-      "hint": "Wire each declared port to a body node port to satisfy the interface contract.",
-      "inputLabel": "Wire input \"{{name}}\" to a body node port",
-      "outputLabel": "Wire output \"{{name}}\" from a body node port",
-      "targetPlaceholder": "consumed by (e.g. node1.in)",
-      "sourcePlaceholder": "produced by (e.g. node1.out)"
+      "inputStep": "Step that uses input \"{{name}}\"",
+      "inputField": "Field that takes input \"{{name}}\"",
+      "outputStep": "Step that gives output \"{{name}}\"",
+      "outputField": "Field that gives output \"{{name}}\"",
+      "chooseStep": "Choose a step",
+      "chooseField": "Choose a field",
+      "wholeStep": "The whole step",
+      "place": "{{step}}: {{field}}",
+      "also": "Also {{place}}",
+      "removeMore": "Disconnect {{place}}",
+      "byName": "Use {{place}}",
+      "inputUnwired": "No step uses this input yet.",
+      "outputUnwired": "No step gives this output yet.",
+      "gone": "This step or field is not in the diagram any more. Choose another.",
+      "fields": {
+        "assignee": "Assignee",
+        "titleInput": "Title",
+        "descriptionInput": "Description",
+        "formInput": "Form",
+        "outcome": "Outcome",
+        "comment": "Comment"
+      }
     }
   },
   "palette": {
