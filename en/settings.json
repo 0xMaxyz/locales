@@ -60,7 +60,8 @@
     "financePosting": "Posting rules",
     "financeCategories": "Categories",
     "financeTerms": "Payment terms",
-    "financeMoneyAccounts": "Bank accounts and cash"
+    "financeMoneyAccounts": "Bank accounts and cash",
+    "financeExpenses": "Expenses of staff"
   },
   "files": {
     "title": "Files on tasks",

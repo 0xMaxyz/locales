@@ -60,7 +60,8 @@
     "financePosting": "قواعد ثبت سند",
     "financeCategories": "دسته‌های خرید و فروش",
     "financeTerms": "شرایط پرداخت",
-    "financeMoneyAccounts": "حساب‌های بانکی و صندوق"
+    "financeMoneyAccounts": "حساب‌های بانکی و صندوق",
+    "financeExpenses": "هزینه‌های کارکنان"
   },
   "files": {
     "title": "فایل‌های وظیفه",

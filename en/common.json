@@ -58,7 +58,9 @@
     "financeCheques": "Cheques",
     "financeRuns": "Payment runs",
     "financeCash": "Cash and banks",
-    "financeReconcile": "Reconciliation"
+    "financeReconcile": "Reconciliation",
+    "expenses": "Expenses",
+    "financeExpenses": "Expense claims"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

@@ -58,7 +58,9 @@
     "financeCheques": "چک‌ها",
     "financeRuns": "پرداخت‌های گروهی",
     "financeCash": "نقد و بانک",
-    "financeReconcile": "مغایرت‌گیری بانکی"
+    "financeReconcile": "مغایرت‌گیری بانکی",
+    "expenses": "هزینه‌ها",
+    "financeExpenses": "هزینه‌های کارکنان"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
