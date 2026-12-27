@@ -175,7 +175,9 @@
       "fromData": "From the run's data",
       "byRule": "By a rule",
       "several": "Several people",
-      "choose": "Choose who acts"
+      "choose": "Choose who acts",
+      "eachPerson": "Each person",
+      "eachRow": "Each row"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
@@ -410,7 +412,8 @@
         "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
         "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
         "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has, <v>count({{name}})</v>, or the total of a column.",
-        "conditionRowsColumn": "<v>{{name}}</v> has no column <v>{{column}}</v> with numbers, so there is nothing to add up."
+        "conditionRowsColumn": "<v>{{name}}</v> has no column <v>{{column}}</v> with numbers, so there is nothing to add up.",
+        "conditionReadsAi": "<v>{{name}}</v> comes from AI in step “<v>{{step}}</v>”. Let a person confirm it in a form, and decide on that."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -507,12 +510,36 @@
         },
         "content": {
           "label": "Content to evaluate",
-          "hint": "Optional — usually mapped from an upstream step."
+          "hint": "Optional text of your own. To let AI see earlier answers, add them under “What it reads”."
         },
         "instructions": {
           "label": "Extra instructions",
           "hint": "Optional guidance appended to the checkpoint prompt."
         }
+      },
+      "aiAnswer": {
+        "instructions": "What should AI do?",
+        "instructionsExample": "Find the supplier and the total of this order.",
+        "reads": "What it reads",
+        "addRead": "Add a value",
+        "nothingToRead": "No step before this one collects anything yet.",
+        "gone": "No longer there",
+        "remove": "Remove {{name}}",
+        "answers": "What it answers",
+        "addAnswer": "Add an answer",
+        "answerLabel": "Name of the answer",
+        "type": "Type",
+        "types": {
+          "text": "Text",
+          "number": "Number",
+          "yesno": "Yes or no",
+          "date": "Date",
+          "choice": "One of a list"
+        },
+        "options": "One option per line",
+        "key": "Name in the workflow",
+        "keyWrong": "Use Latin letters and digits, starting with a small letter. Each name can be used once.",
+        "noAnswer": "After this step, add a decision on “answered” for when AI gives no answer."
       },
       "startForm": {
         "heading": "People",
@@ -643,7 +670,9 @@
         "companyId": "Company",
         "voucherText": "What the voucher is for",
         "lines": "Lines",
-        "date": "Date"
+        "date": "Date",
+        "reads": "What it reads",
+        "answers": "What it answers"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
@@ -694,6 +723,32 @@
         "done": "Done",
         "approved": "Approved",
         "rejected": "Rejected"
+      },
+      "repeat": {
+        "label": "Repeat",
+        "hint": "Open this step several times at once: one copy for each row of a list, or for each person. The workflow goes on when all copies are done.",
+        "once": "Opens once",
+        "rows": "For each row of a list",
+        "people": "For each person",
+        "noList": "No earlier form has a list of rows.",
+        "list": "List",
+        "name": "Name of each copy",
+        "nameHint": "This field is shown after the step name, so people can tell the copies apart.",
+        "nameFirst": "First text field",
+        "removePerson": "Remove {{name}}",
+        "result": "Approval",
+        "resultHint": "Which answer decides whether everyone approved. A Branch after this step can then ask whether all approved.",
+        "noResult": "Not an approval",
+        "outcome": "Outcome",
+        "yes": "Counts as approved",
+        "yesHint": "The answers of the subflow that mean yes, separated by commas.",
+        "values": {
+          "approved": "Approved",
+          "returned": "Returned"
+        },
+        "stop": "Stop at the first rejection",
+        "allApproved": "All approved",
+        "answers": "Answers"
       },
       "resultPaths": {
         "title": "Results",
@@ -845,6 +900,11 @@
         "subflowNestingTooDeep": "At step '{{node}}', subflows are nested {{depth}} levels deep. The limit is {{max}}.",
         "subflowNestingDeep": "At step '{{node}}', subflows are nested {{depth}} levels deep. Past 4 levels a run gets hard to follow.",
         "subflowTooManyProcesses": "This uses {{count}} subflow revisions in all. The limit is {{max}}.",
+        "forEachNested": "Step '{{node}}' repeats '{{subflow}}', which has a repeated step in it. A repeated step cannot hold another one.",
+        "forEachInvalid": "The repeat setting of step '{{node}}' cannot be used. Choose a list or people again.",
+        "forEachListUnknown": "Step '{{node}}' repeats for each row of '{{list}}', but no earlier form has that list.",
+        "forEachResultUnknown": "Step '{{node}}' looks for an approval in '{{output}}', but its subflow has no such output.",
+        "forEachRowOutside": "An input of step '{{node}}' reads a row, but the step is not repeated.",
         "linkedTaskPublisherCannotCreate": "Step '{{node}}' starts a linked task. Only someone who may create tasks can publish this workflow.",
         "linkedTaskTargetSelf": "Step '{{node}}' starts a task on this same workflow. Pick another workflow.",
         "linkedTaskTargetNotFound": "The workflow step '{{node}}' starts was not found. Pick another workflow.",
@@ -871,7 +931,15 @@
         "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path.",
         "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up.",
         "voucherPublisherCannotPost": "Step '{{node}}' enters a voucher. Only someone who may post vouchers in that company can publish this workflow.",
-        "voucherReadsUnknown": "Step '{{node}}' enters a voucher from '{{name}}', but no step before it asks for that. Its line would be left out."
+        "voucherReadsUnknown": "Step '{{node}}' enters a voucher from '{{name}}', but no step before it asks for that. Its line would be left out.",
+        "conditionReadsAi": "The condition decides on '{{name}}', which AI gives in step '{{step}}'. Let a person confirm it in a form, and decide on that.",
+        "aiAnswerReadsUnknown": "Step '{{node}}' reads '{{name}}', but no step before it gives that.",
+        "aiAnswerIncomplete": "Step '{{node}}' needs instructions, at least one value to read and at least one answer.",
+        "aiAnswerNoPath": "Step '{{node}}' has no path for when AI gives no answer. Add a decision after it on “answered”.",
+        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out.",
+        "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
+        "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
+        "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
@@ -1144,6 +1212,28 @@
       "skip": "Skip a day",
       "formError": "The form did not load. You can go on without it.",
       "due": "Due {{when}}"
+    },
+    "tests": {
+      "title": "Tests",
+      "run": "Run tests",
+      "save": "Save as a test",
+      "name": "Name of the test",
+      "taken": "There is a test with this name already.",
+      "full": "A workflow can have {{n}} tests.",
+      "passed": "Passed",
+      "failed": "Failed",
+      "remove": "Delete the test {{name}}",
+      "allPassed": "All tests passed.",
+      "publish": "These tests fail now",
+      "why": {
+        "stepGone": "The step {{where}} is no longer there.",
+        "fieldGone": "The form of {{where}} no longer has the field {{detail}}.",
+        "answerGone": "{{where}} no longer has the answer {{detail}}.",
+        "elsewhere": "It does not reach {{where}}. The work is at {{detail}}.",
+        "elsewhereNowhere": "It does not reach {{where}}. The work has ended.",
+        "ending": "After {{where}} the work goes to {{detail}}.",
+        "endingNowhere": "After {{where}} the work ends."
+      }
     },
     "steps": {
       "add": "Add a step",
