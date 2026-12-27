@@ -860,7 +860,8 @@
       "manageFinance": "Manage accounts and finance rules",
       "manageUsers": "Manage users & access",
       "manageDelegations": "Manage delegations",
-      "manageEmailIngest": "Manage email ingest"
+      "manageEmailIngest": "Manage email ingest",
+      "claimExpenses": "Claim own expenses"
     },
     "audit": {
       "heading": "Recent activity",

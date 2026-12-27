@@ -1311,7 +1311,8 @@
       "manageFinance": "مدیریت حساب‌ها و قواعد مالی",
       "manageUsers": "مدیریت کاربران و دسترسی‌ها",
       "manageDelegations": "مدیریت تفویض‌ها",
-      "manageEmailIngest": "مدیریت دریافت ایمیل"
+      "manageEmailIngest": "مدیریت دریافت ایمیل",
+      "claimExpenses": "ثبت هزینه‌های خود"
     },
     "audit": {
       "heading": "فعالیت‌های اخیر",
