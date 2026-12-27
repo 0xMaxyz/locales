@@ -222,8 +222,19 @@
     },
     "readyMade": {
       "title": "Ready-made",
+      "dialog": "Ready-made apps",
       "leave": "Leave",
       "travel": "Business trip",
+      "comments": "Comments",
+      "issue": "Issue report",
+      "survey": "Survey",
+      "files": "File pickup",
+      "for": {
+        "comments": "Form, open to anyone",
+        "issue": "Form with photos, sign-in with a code",
+        "survey": "Form, open to anyone",
+        "files": "Files, only people on the list"
+      },
       "failed": "The app could not be added. Try again."
     },
     "members": "Members",
