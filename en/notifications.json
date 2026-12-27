@@ -38,7 +38,9 @@
     "ai_creditExhausted": "AI credit has run out",
     "feedback_answered": "Eduba answered your request",
     "finance_ledgerCheckFailed": "The books need attention",
-    "finance_voucherReturned": "A voucher came back to you"
+    "run_paused": "Work was paused",
+    "run_resumed": "Work goes on",
+    "finance_voucherReturned": "A finance document came back to you"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -53,7 +55,8 @@
     "balances": "Accounts whose balance is not the sum of their entries: {{names}}.",
     "numbers": "Voucher numbers that are missing: {{names}}.",
     "chain": "Final vouchers that were changed, starting at voucher {{names}}.",
-    "listSeparator": ", "
+    "listSeparator": ", ",
+    "openItems": "Accounts whose unpaid amounts don’t add up to their balance: {{names}}."
   },
   "prefs": {
     "title": "Notification preferences",

@@ -174,7 +174,8 @@
       "group": "A group",
       "fromData": "From the run's data",
       "byRule": "By a rule",
-      "several": "Several people"
+      "several": "Several people",
+      "choose": "Choose who acts"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
@@ -230,7 +231,47 @@
         "certified": "Certified",
         "tenant": "Tenant",
         "community": "Community"
-      }
+      },
+      "info": "About {{name}}",
+      "about": {
+        "start": {
+          "text": "The workflow begins here.",
+          "unlike": "Every workflow has one. It can hold the form that people fill in to start."
+        },
+        "end": {
+          "text": "This path finishes here.",
+          "unlike": "Other paths that are still open go on. Terminate stops them too."
+        },
+        "branch": {
+          "text": "The work takes one path, chosen by the conditions that you set.",
+          "unlike": "It asks no one. For a person's choice, put a Decision before it. Parallel takes every path."
+        },
+        "parallel": {
+          "text": "The work takes every path at the same time.",
+          "unlike": "Branch takes only one. Bring the paths together again with Join."
+        },
+        "join": {
+          "text": "Waits until every parallel path has arrived, then goes on once.",
+          "unlike": "It belongs to Parallel. Paths that split at a Branch need no Join."
+        },
+        "wait": {
+          "text": "Pauses for the time that you set, then goes on by itself.",
+          "unlike": "It waits for time only. To wait for people, use a step such as Task."
+        },
+        "terminate": {
+          "text": "Stops the whole run at once, with every path that is still open.",
+          "unlike": "End finishes only its own path."
+        },
+        "subflow": {
+          "unlike": "A subflow runs several steps as one. A block is a single step."
+        },
+        "emptySubflow": {
+          "text": "A step that will run a subflow. You choose or create the subflow later.",
+          "unlike": "A listed subflow is linked as soon as you add it."
+        }
+      },
+      "emptySubflow": "Empty subflow",
+      "emptySubflowName": "Subflow"
     },
     "properties": {
       "title": "Properties",
@@ -416,7 +457,7 @@
           "placeholder": "Rule id (UUID)"
         },
         "advanced": {
-          "hint": "Raw AssigneeSpec JSON — for combined (any/all) specs or fixing a malformed value."
+          "hint": "The assignee as JSON text: to combine several (any/all), or to repair a broken value."
         },
         "taskSlot": {
           "hint": "Send this step to whoever the task is assigned to. Reassigning the task moves the step; the assignee needs no role.",
@@ -424,8 +465,9 @@
           "reviewer": "Task reviewer"
         },
         "taskParty": {
-          "hint": "Send this step to the person who created the task, or to the manager of its project (the person who created the project).",
+          "hint": "Send this step to the person who created the task, to that person's manager in the org chart, or to the manager of its project (the person who created the project).",
           "creator": "Task creator",
+          "creatorManager": "Task creator's manager",
           "projectManager": "Project manager"
         },
         "fromField": {
@@ -491,6 +533,11 @@
         "hoursLabel": "Duration (hours)",
         "unconfigured": "Set a duration — an unconfigured Wait fails to deploy.",
         "invalid": "Enter a positive number of hours."
+      },
+      "progressWeight": {
+        "label": "Progress weight (hours)",
+        "hint": "How much this step counts in progress. Empty: its time allowed.",
+        "invalid": "Enter a number above zero."
       },
       "fieldTypes": {
         "string": "Short text",
@@ -590,6 +637,8 @@
         "requireNote": "Require a note",
         "requireFile": "Require a file",
         "requireForm": "Require the form to be filled in",
+        "requireSignature": "Ask for a signature",
+        "allowUndrawnSignature": "Allow signing without drawing",
         "requireForOutcomes": "Only for these decisions (empty: all)",
         "companyId": "Company",
         "voucherText": "What the voucher is for",
@@ -639,6 +688,13 @@
         "remove": "Remove",
         "none": "No earlier steps to choose from"
       },
+      "result": {
+        "label": "Result",
+        "hint": "What the sender of a request sees when the workflow ends here.",
+        "done": "Done",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
       "resultPaths": {
         "title": "Results",
         "add": "Add a path for each result",
@@ -653,6 +709,12 @@
           "open": "Open",
           "closed": "Closed"
         }
+      },
+      "linkSubflow": {
+        "missing": "No subflow is linked to this step yet.",
+        "choose": "Choose a subflow",
+        "create": "Create a new one",
+        "failed": "The subflow could not be created. Try again."
       }
     },
     "validation": {
@@ -846,6 +908,24 @@
     "minimap": {
       "open": "Open minimap",
       "close": "Close minimap"
+    },
+    "pad": {
+      "next": "Add next step",
+      "connect": "Connect to another step",
+      "more": "More tools",
+      "delete": "Delete",
+      "tools": {
+        "after_branch": "Add a branch",
+        "after_parallel": "Add parallel paths",
+        "after_wait": "Add a wait",
+        "after_end": "Add an end",
+        "after_terminate": "Add a terminate",
+        "to_branch": "Change to Branch",
+        "to_parallel": "Change to Parallel",
+        "to_end": "Change to End",
+        "to_terminate": "Change to Terminate",
+        "note": "Add a note"
+      }
     },
     "callable": {
       "action": "Use as a step",
@@ -1062,7 +1142,8 @@
       "blocked": "This cannot be tried past “{{name}}”.",
       "day": "Day {{n}}",
       "skip": "Skip a day",
-      "formError": "The form did not load. You can go on without it."
+      "formError": "The form did not load. You can go on without it.",
+      "due": "Due {{when}}"
     },
     "steps": {
       "add": "Add a step",
@@ -1087,5 +1168,99 @@
       }
     },
     "version": "v{{number}}"
+  },
+  "file": {
+    "export": "Export",
+    "exportFor": "Export {{name}}",
+    "exportTitle": "Export to a file",
+    "name": "File name",
+    "inside": "Inside",
+    "find": "Find by name",
+    "alsoIn": "Comes along",
+    "permissions": "With their permissions",
+    "leftOut": "Left out",
+    "notes": "Look at these before you share it",
+    "stops": "These stop the export",
+    "checkFailed": "Couldn't check this. Try again.",
+    "exportFailed": "Couldn't export this. Try again.",
+    "exportChanged": "Something changed in the meantime. Look at the lists again.",
+    "download": "Download",
+    "cancel": "Cancel",
+    "close": "Close",
+    "import": "Import",
+    "importFile": "Import a file",
+    "importing": "Import {{name}}",
+    "notCertified": "Not certified",
+    "notJson": "That file isn't valid JSON.",
+    "notWorkflows": "This file holds no workflows from Eduba.",
+    "kind": {
+      "workflow": "Workflow",
+      "subflow": "Subflow",
+      "form": "Form",
+      "role": "Role"
+    },
+    "state": {
+      "new": "New",
+      "same": "Already here",
+      "different": "Differs from the one here"
+    },
+    "action": {
+      "create": "Create",
+      "copy": "Keep both, as “{{name}}”",
+      "use": "Use the one here",
+      "skip": "Leave out"
+    },
+    "actionFor": "What to do with {{name}}",
+    "chooseRole": "Choose a role",
+    "newRole": "Create this role",
+    "needed": "Something else needs it",
+    "rights": "Permissions of the new role",
+    "unknownRight": "Not available here",
+    "allow": "Allow",
+    "deny": "Deny",
+    "emptied": {
+      "person": "Named a person",
+      "group": "Named a group",
+      "role": "Named a role that is gone",
+      "item": "Named something of the other workspace",
+      "workflow": "Named a workflow that isn't in the file"
+    },
+    "emptiedHere": {
+      "person": "Names a person",
+      "group": "Names a group",
+      "role": "Names a role that is gone",
+      "item": "Names something of this workspace",
+      "workflow": "Names a workflow that isn't in the file"
+    },
+    "note": {
+      "named": "Holds a person's name",
+      "address": "Holds an address"
+    },
+    "stop": {
+      "secret": "Looks like a password or key",
+      "item": "Holds the ID of something in this workspace",
+      "expression": "Holds a formula for the engine",
+      "unsupported": "Holds something the designer can't draw",
+      "call": "Uses a subflow that is gone",
+      "empty": "Nothing is drawn yet"
+    },
+    "refused": {
+      "file_invalid": "This file can't be imported.",
+      "file_newer": "A newer version of Eduba made this file.",
+      "file_too_large": "This file is too large. The limit is 5 MB.",
+      "block_incompat": "This file uses steps that this workspace doesn't have.",
+      "workflow_file_changed": "Something here changed in the meantime. Look at the list again.",
+      "workflow_file_choice": "One of the choices isn't possible any more. Look at the list again.",
+      "other": "Couldn't import this file. Try again."
+    },
+    "done": "Imported",
+    "order": "Publish in this order",
+    "open": "Open {{name}}",
+    "kinds": {
+      "workflow": "Workflows",
+      "subflow": "Subflows",
+      "form": "Forms",
+      "role": "Roles"
+    }
   }
 }

@@ -211,7 +211,8 @@
       "startedFromHidden": "Started from a task you cannot open",
       "linkedHint": "Tasks started from this one",
       "byStep": "Started by the step <name>{{step}}</name>",
-      "byPerson": "Started by <name>{{person}}</name>"
+      "byPerson": "Started by <name>{{person}}</name>",
+      "startedFromRequest": "Started from the request <task>{{name}}</task>"
     },
     "people": {
       "title": "People",
@@ -234,6 +235,16 @@
       "cancel": "Cancel",
       "error": "The drawing number could not be saved."
     },
+    "plan": {
+      "weight": "Progress weight (hours)",
+      "start": "Planned start",
+      "unset": "Not set",
+      "edit": "Edit",
+      "save": "Save",
+      "cancel": "Cancel",
+      "invalid": "Enter a number above zero.",
+      "error": "The changes could not be saved."
+    },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
@@ -246,6 +257,7 @@
       "note": "A note",
       "file": "At least one file on the task",
       "form": "The form filled in",
+      "signature": "A signature",
       "missing": "Still needed",
       "forOutcomes": "only for: {{outcomes}}"
     },
@@ -308,7 +320,9 @@
       "node.waitStarted": "Awaiting action",
       "node.waitEnded": "Step completed",
       "task.comment.created": "Comment added",
-      "node.waiting": "Awaiting action"
+      "node.waiting": "Awaiting action",
+      "run.suspended": "Work was paused",
+      "run.resumed": "Work went on"
     },
     "description": "Description",
     "noDescription": "No description added yet.",
@@ -324,7 +338,7 @@
     "documentsLineageTitle": "Copied from the project's documents when this task was created.",
     "unassignable": {
       "title": "No one is assigned to a later step",
-      "message": "“{{step}}” is assigned to {{target}}, which currently matches no active user — so this task cannot move on until an admin fixes the assignment."
+      "message": "“{{step}}” is assigned to {{target}}, which currently matches nobody who may act on it — so this task cannot move on until an admin fixes the assignment."
     },
     "failedStep": {
       "title": "A step of this task could not run",
@@ -415,6 +429,7 @@
     "returnReason": "Reason for returning",
     "returnReasonRequired": "Write why you are returning it, then submit again.",
     "makerCannotReview": "You did this work, so someone else has to review it.",
+    "ownRequest": "This is your own request, so someone else has to decide on it.",
     "step": {
       "you": "You",
       "due": "Due {{date}}",
@@ -607,7 +622,8 @@
     "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one.",
     "theta": {
       "route": "It will travel like this"
-    }
+    },
+    "pauseUntilDone": "Pause this task until the new one is done"
   },
   "actions": {
     "menu": "Actions",
@@ -681,7 +697,10 @@
     "submitting": "Reassigning…",
     "auditNote": "This action is recorded in the audit log.",
     "error": "Couldn't reassign the step. Please try again.",
-    "success": "Step reassigned."
+    "success": "Step reassigned.",
+    "name": "Name somebody",
+    "nobody": "Nobody has it",
+    "ownRequest": "The person who sent the request can't decide on it."
   },
   "claim": {
     "error": "Couldn't claim this step. Please try again.",
@@ -740,7 +759,8 @@
     "handOverCount_one": "Hand over {{count, number}} to {{name}}",
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
-    "handOverFailed": "Not handed over"
+    "handOverFailed": "Not handed over",
+    "pausedStep": "Paused:"
   },
   "confirm": {
     "armed": "Confirm?"
@@ -750,5 +770,13 @@
     "person": "Remind {{name}}",
     "sent": "Reminded",
     "error": "The reminder was not sent. Try again."
+  },
+  "signature": {
+    "label": "Signature",
+    "hint": "Sign here",
+    "clear": "Clear",
+    "signUndrawn": "Sign without drawing",
+    "undrawn": "Signed without drawing",
+    "of": "Signature of {{name}}"
   }
 }
