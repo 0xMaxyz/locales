@@ -2,6 +2,7 @@
   "appName": "Eduba",
   "appTagline": "Modular ERP + workflow platform for manufacturing SMEs and EPC contractors.",
   "phase": "Phase 0 — Skeleton",
+  "advanced": "Advanced",
   "nav": {
     "menu": "Open menu",
     "myWork": "My Work",
