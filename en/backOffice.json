@@ -849,7 +849,8 @@
       "magic_link": "Sign-in link",
       "notification": "Notification",
       "platform_notification": "Platform notice",
-      "invoice": "Invoice"
+      "invoice": "Invoice",
+      "finance_document": "Finance document"
     },
     "filter": {
       "recipient": "Search by recipient",
