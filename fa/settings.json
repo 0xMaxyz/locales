@@ -202,7 +202,8 @@
       "workflow_builder": "دستیار طراحی گردش‌کار",
       "workflow_step": "مرحله‌های هوش مصنوعی در گردش‌کار",
       "inbound_email": "دسته‌بندی ایمیل‌های دریافتی",
-      "agent_access": "دسترسی عامل‌های هوشمند بیرونی (MCP)"
+      "agent_access": "دسترسی عامل‌های هوشمند بیرونی (MCP)",
+      "receipt_reading": "خواندن رسیدها برای درخواست هزینه"
     },
     "provider": {
       "title": "ارائه‌دهنده و مدل",
@@ -269,7 +270,8 @@
         "assistant": "دستیار",
         "workflow_builder": "طراح گردش‌کار",
         "workflow_step": "مرحلهٔ گردش‌کار",
-        "inbound_email": "ایمیل دریافتی"
+        "inbound_email": "ایمیل دریافتی",
+        "receipt_reading": "خواندن رسید"
       },
       "history": {
         "title": "تاریخچهٔ اعتبار",

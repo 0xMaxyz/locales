@@ -1221,7 +1221,8 @@
       "workflow_builder": "Workflow design assistant",
       "workflow_step": "AI steps in workflows",
       "inbound_email": "Sorting incoming email",
-      "agent_access": "Access for outside agents (MCP)"
+      "agent_access": "Access for outside agents (MCP)",
+      "receipt_reading": "Reading receipts for expense claims"
     },
     "provider": {
       "title": "Provider & model",
@@ -1288,7 +1289,8 @@
         "assistant": "Assistant",
         "workflow_builder": "Workflow builder",
         "workflow_step": "Workflow step",
-        "inbound_email": "Incoming email"
+        "inbound_email": "Incoming email",
+        "receipt_reading": "Reading a receipt"
       },
       "history": {
         "title": "Credit history",
