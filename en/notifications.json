@@ -22,6 +22,7 @@
   "types": {
     "token_assigned": "Task assigned",
     "token_takenBack": "A step offered to you was taken back",
+    "token_closedEarly": "A step you held is not needed any more",
     "token_reminded": "Reminder: a step is waiting for you",
     "task_fileAdded": "A file was added to your task",
     "task_commentMention": "You were mentioned in a task",
@@ -41,7 +42,8 @@
     "run_paused": "Work was paused",
     "run_resumed": "Work goes on",
     "finance_voucherReturned": "A finance document came back to you",
-    "app_publicLinkNotice": "The public page of an app needs you"
+    "app_publicLinkNotice": "The public page of an app needs you",
+    "finance_expenseClaim": "Expense claim"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -122,5 +124,11 @@
     "operator": "Eduba switched its link off. Open Apps to read why.",
     "month_nearly": "The workspace has used most of this month's requests from outside.",
     "month_used": "The workspace has used all of this month's requests from outside. Public pages take no more until next month."
+  },
+  "expense": {
+    "waiting": "{{actorName}} asks for your approval.",
+    "returned": "{{actorName}} sent it back: “{{reason}}”",
+    "returnedNoReason": "{{actorName}} sent it back.",
+    "approved": "It was approved and will be paid to you."
   }
 }
