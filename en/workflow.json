@@ -475,7 +475,8 @@
         },
         "fromField": {
           "hint": "This step goes to the one person named in that field. It does not go to everyone in a role.",
-          "empty": "Add a person field on the start step, or on a decision, first."
+          "empty": "Add a person field on the start step, or on a decision, first.",
+          "row": "{{column}} (this row)"
         }
       },
       "checkpoint": {
