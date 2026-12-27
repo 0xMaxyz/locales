@@ -329,7 +329,9 @@
       "creator": "the task's creator",
       "creatorManager": "the manager of the task's creator",
       "projectManager": "the project's manager"
-    }
+    },
+    "rowPerson": "the person named in its row",
+    "rowStep": "{{step}}, row {{row}}"
   },
   "stalledRound": {
     "banner_one": "1 task in this round can no longer finish, so this project cannot continue until it is reopened:",
