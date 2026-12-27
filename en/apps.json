@@ -76,7 +76,8 @@
     "notFound": "This request is not available to you.",
     "submitError": "Your answer was not sent. Try again.",
     "sendAgain": "Send again",
-    "nobody": "Nobody can take this step until an administrator names somebody."
+    "nobody": "Nobody can take this step until an administrator names somebody.",
+    "answersDeleted": "The answers were deleted on {{date}}."
   },
   "back": "Back",
   "manage": {
@@ -422,7 +423,13 @@
       "approved": "Your request was approved.",
       "rejected": "Your request was not approved.",
       "done": "Your request is done."
-    }
+    },
+    "keep": "Delete answers",
+    "keepHint": "Counted from the day a request ended. The number and the result stay.",
+    "keepAlways": "Never",
+    "keepMonths_one": "After {{n}} month",
+    "keepMonths_other": "After {{n}} months",
+    "noPrivacy": "There is no privacy notice yet. This app collects answers, so tell people what you do with them."
   },
   "visitors": {
     "add": "Add",
@@ -453,6 +460,13 @@
     "csv": "Import CSV",
     "emptyFile": "There is no email address or mobile number in this file.",
     "tooMany": "Add at most {{n}} at once.",
-    "noCustomers": "There are no customers yet."
+    "noCustomers": "There are no customers yet.",
+    "erase": "Erase",
+    "eraseTitle": "Erase {{name}}?",
+    "eraseBody": "The name, the email or number and the answers this person sent are deleted, here and in the workflow history. The requests stay, with their number and result, without the person.",
+    "eraseOpen": "Requests of theirs that are still open are closed.",
+    "eraseFinal": "This cannot be undone.",
+    "eraseNotNow": "This person cannot be erased now. Contact Eduba.",
+    "eraseFailed": "Not everything was erased, and the person is blocked. Press Erase again."
   }
 }
