@@ -41,7 +41,8 @@
     "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
     "run_paused": "کار متوقف شد",
     "run_resumed": "کار ادامه پیدا کرد",
-    "finance_voucherReturned": "یک سند مالی به شما برگشت"
+    "finance_voucherReturned": "یک سند مالی به شما برگشت",
+    "finance_expenseClaim": "هزینهٔ کارکنان"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
@@ -114,5 +115,11 @@
     "returnedNoReason": "{{actorName}} آن را برگرداند.",
     "undecided": "روند تأییدش بدون تصمیم تمام شد و دوباره پیش‌نویس است.",
     "refused": "تأیید شد، ولی ثبت آن ممکن نبود."
+  },
+  "expense": {
+    "waiting": "{{actorName}} منتظر تأیید شماست.",
+    "returned": "{{actorName}} آن را برگرداند: «{{reason}}»",
+    "returnedNoReason": "{{actorName}} آن را برگرداند.",
+    "approved": "تأیید شد و به شما پرداخت می‌شود."
   }
 }

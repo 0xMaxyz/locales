@@ -60,7 +60,10 @@
     "financePosting": "قواعد ثبت سند",
     "financeCategories": "دسته‌های خرید و فروش",
     "financeTerms": "شرایط پرداخت",
-    "financeMoneyAccounts": "حساب‌های بانکی و صندوق"
+    "financeMoneyAccounts": "حساب‌های بانکی و صندوق",
+    "financeExpenses": "هزینه‌های کارکنان",
+    "financeMail": "ارسال اسناد با ایمیل",
+    "financeReminders": "یادآوری مطالبات"
   },
   "files": {
     "title": "فایل‌های وظیفه",
@@ -202,7 +205,8 @@
       "workflow_builder": "دستیار طراحی گردش‌کار",
       "workflow_step": "مرحله‌های هوش مصنوعی در گردش‌کار",
       "inbound_email": "دسته‌بندی ایمیل‌های دریافتی",
-      "agent_access": "دسترسی عامل‌های هوشمند بیرونی (MCP)"
+      "agent_access": "دسترسی عامل‌های هوشمند بیرونی (MCP)",
+      "receipt_reading": "خواندن رسید برای صورت‌هزینه"
     },
     "provider": {
       "title": "ارائه‌دهنده و مدل",
@@ -269,7 +273,8 @@
         "assistant": "دستیار",
         "workflow_builder": "طراح گردش‌کار",
         "workflow_step": "مرحلهٔ گردش‌کار",
-        "inbound_email": "ایمیل دریافتی"
+        "inbound_email": "ایمیل دریافتی",
+        "receipt_reading": "خواندن رسید"
       },
       "history": {
         "title": "تاریخچهٔ اعتبار",
@@ -1339,7 +1344,8 @@
       "manageFinance": "مدیریت حساب‌ها و قواعد مالی",
       "manageUsers": "مدیریت کاربران و دسترسی‌ها",
       "manageDelegations": "مدیریت تفویض‌ها",
-      "manageEmailIngest": "مدیریت دریافت ایمیل"
+      "manageEmailIngest": "مدیریت دریافت ایمیل",
+      "claimExpenses": "ثبت هزینه‌های خود"
     },
     "audit": {
       "heading": "فعالیت‌های اخیر",
