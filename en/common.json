@@ -58,7 +58,10 @@
     "financeCheques": "Cheques",
     "financeRuns": "Payment runs",
     "financeCash": "Cash and banks",
-    "financeReconcile": "Reconciliation"
+    "financeReconcile": "Reconciliation",
+    "expenses": "Expenses",
+    "financeExpenses": "Expense claims",
+    "financePettyCash": "Petty cash"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
@@ -231,5 +234,15 @@
     "close": "Close",
     "language": "Language",
     "new": "New"
+  },
+  "aiHost": {
+    "sends": "Sends text to",
+    "noticeTitle": "AI here sends text to",
+    "noticeBody": "What you ask goes there, with the text it is about. The terms of that provider apply.",
+    "understood": "Understood",
+    "publish": "These steps send text to",
+    "photoTitle": "The photo is sent to",
+    "photoBody": "AI reads the receipt there. The terms of that provider apply.",
+    "photoGoes": "Photos are sent to"
   }
 }
