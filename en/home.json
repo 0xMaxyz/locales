@@ -179,6 +179,7 @@
     "usePro": "This step is done on the full page.",
     "nothingToDo": "Nothing waits for you on this task right now.",
     "whyLabel": "What needs fixing?",
+    "whyInside": "Why? Only your company reads this.",
     "cancel": "Cancel",
     "sendBack": "Send back",
     "go": "Send as “{{outcome}}”"
