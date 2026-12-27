@@ -166,7 +166,11 @@
       "pageLoose": "This is not on a page. In a form with pages, everything is on one.",
       "pageTitle": "The page has no title.",
       "pageEmpty": "The page is empty.",
-      "pagePlace": "Only a group at the top of the form can be a page."
+      "pagePlace": "Only a group at the top of the form can be a page.",
+      "fieldGroupNested": "A reusable group cannot hold another reusable group.",
+      "fieldGroupAnswer": "In a reusable group, “{{key}}” cannot start with an earlier answer, because that answer belongs to one workflow.",
+      "fieldGroupDueDate": "In a reusable group, “{{key}}” cannot be the task’s due date, because a form has only one.",
+      "fieldGroupPages": "A reusable group cannot have pages."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -441,7 +445,8 @@
       "add": "Add page",
       "order": "Order",
       "up": "Move up",
-      "down": "Move down"
+      "down": "Move down",
+      "remove": "Delete page"
     }
   },
   "runtime": {
@@ -558,6 +563,91 @@
       "none": "At most {{max}}",
       "within": "At most {{max}}",
       "outside": "Above {{max}}"
+    }
+  },
+  "groups": {
+    "title": "Reusable groups",
+    "one": "Reusable group",
+    "version": "v{{version}}",
+    "list": {
+      "kind": "What to list",
+      "new": "New group",
+      "loading": "Loading groups…",
+      "error": "The reusable groups could not be loaded.",
+      "actionError": "The group could not be changed.",
+      "empty": "No reusable groups yet",
+      "emptyArchived": "No archived groups.",
+      "column": "Group",
+      "find": "Find a group",
+      "noMatch": "No matching groups.",
+      "used_one": "{{count}} form",
+      "used_other": "{{count}} forms",
+      "older_one": "{{count}} on an older version",
+      "older_other": "{{count}} on an older version",
+      "create": {
+        "title": "New group",
+        "namePlaceholder": "Supplier details",
+        "error": "The group could not be created."
+      }
+    },
+    "editor": {
+      "back": "Reusable groups",
+      "nameLabel": "Group name",
+      "untitled": "Untitled group",
+      "archivedNotice": "This group is archived. Restore it from the list to edit it.",
+      "issuesTitle": "This group cannot be published yet",
+      "usedIn": "Used in",
+      "notUsed": "No form uses this group yet."
+    },
+    "palette": {
+      "fields": "Fields",
+      "all": "All reusable groups",
+      "empty": "No published groups yet.",
+      "loadError": "The reusable groups could not be loaded."
+    },
+    "addFailed": "The group could not be added. Try again.",
+    "panel": {
+      "open": "Open",
+      "keys": "Keys",
+      "unlink": "Unlink from the reusable group",
+      "setThere": "Set in the reusable group",
+      "yes": "Yes",
+      "no": "No",
+      "options": "Options"
+    },
+    "save": {
+      "action": "Save as reusable group",
+      "empty": "Add a field to the group first.",
+      "name": "Name",
+      "submit": "Save",
+      "cancel": "Cancel",
+      "failed": "The group could not be saved. Try again."
+    },
+    "outside": {
+      "shown": "“{{field}}” shows only for some values of “{{other}}”, which is outside this group.",
+      "required": "“{{field}}” is required only for some values of “{{other}}”, which is outside this group.",
+      "calc": "“{{field}}” is calculated from “{{other}}”, which is outside this group.",
+      "compare": "“{{field}}” is compared with “{{other}}”, which is outside this group."
+    },
+    "publish": {
+      "holders": "Forms that can be updated to v{{version}}",
+      "invalid": "Fix the problems in the group first.",
+      "failed": "The group could not be published."
+    },
+    "update": {
+      "out": "v{{version}} is out",
+      "title": "Changes in v{{version}}",
+      "apply": "Update to v{{version}}",
+      "layoutOnly": "Only the layout or the translations changed.",
+      "failed": "The changes could not be loaded.",
+      "and": ", ",
+      "reason": {
+        "type": "another type",
+        "required": "now required",
+        "optional": "no longer required",
+        "options": "other options",
+        "label": "renamed"
+      }
     }
   }
 }
