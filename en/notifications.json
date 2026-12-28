@@ -22,7 +22,6 @@
   "types": {
     "token_assigned": "Task assigned",
     "token_takenBack": "A step offered to you was taken back",
-    "token_closedEarly": "A step you held is not needed any more",
     "token_reminded": "Reminder: a step is waiting for you",
     "task_fileAdded": "A file was added to your task",
     "task_commentMention": "You were mentioned in a task",
@@ -43,6 +42,8 @@
     "run_paused": "Work was paused",
     "run_resumed": "Work goes on",
     "finance_voucherReturned": "A finance document came back to you",
+    "task_dueChanged": "The due date of your task changed",
+    "token_closedEarly": "A step you held is not needed any more",
     "finance_expenseClaim": "Expense claim"
   },
   "reset": {
@@ -116,6 +117,10 @@
     "returnedNoReason": "{{actorName}} sent it back.",
     "undecided": "Its approval ended without a decision, so it is a draft again.",
     "refused": "It was approved, but could not be posted."
+  },
+  "due": {
+    "span": "{{from}} → {{to}}",
+    "unset": "not set"
   },
   "expense": {
     "waiting": "{{actorName}} asks for your approval.",
