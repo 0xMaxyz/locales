@@ -219,7 +219,16 @@
         "dueChanged": "تغییر سررسید وظیفهٔ",
         "paused": "توقف موقت وظیفهٔ",
         "resumed": "ادامهٔ وظیفهٔ",
-        "handedOver": "واگذاری وظیفهٔ"
+        "handedOver": "واگذاری وظیفهٔ",
+        "personAdded": "افزودن به پروژه",
+        "personRemoved": "برداشتن از پروژه",
+        "personPart": "تغییر سمت در پروژه"
+      },
+      "part": {
+        "manager": "مدیر پروژه",
+        "deputy": "جانشین",
+        "member": "عضو",
+        "viewer": "بیننده"
       },
       "roundLabel": "دور {{round}}",
       "byActor": "— {{actor}}",

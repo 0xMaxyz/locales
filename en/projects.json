@@ -219,7 +219,16 @@
         "dueChanged": "changed the due date of",
         "paused": "paused",
         "resumed": "resumed",
-        "handedOver": "handed over"
+        "handedOver": "handed over",
+        "personAdded": "added to the project",
+        "personRemoved": "removed from the project",
+        "personPart": "changed the project part of"
+      },
+      "part": {
+        "manager": "Manager",
+        "deputy": "Deputy",
+        "member": "Member",
+        "viewer": "Viewer"
       },
       "roundLabel": "Round {{round}}",
       "byActor": "— {{actor}}",
