@@ -659,7 +659,8 @@
       "assigneeNotActive": "One of the people you picked isn't active, so they can't take this task. Pick someone else.",
       "validation": "Please check the highlighted fields.",
       "generic": "Couldn't create the task. Please try again.",
-      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one."
+      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one.",
+      "startFileGone": "A file is no longer there. Remove it and add it again."
     },
     "success": "Task created — {{name}}",
     "linkedTitle": "Start a linked task",
