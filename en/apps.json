@@ -222,8 +222,19 @@
     },
     "readyMade": {
       "title": "Ready-made",
+      "dialog": "Ready-made apps",
       "leave": "Leave",
       "travel": "Business trip",
+      "comments": "Comments",
+      "issue": "Issue report",
+      "survey": "Survey",
+      "files": "File pickup",
+      "for": {
+        "comments": "Form, open to anyone",
+        "issue": "Form with photos, sign-in with a code",
+        "survey": "Form, open to anyone",
+        "files": "Files, only people on the list"
+      },
       "failed": "The app could not be added. Try again."
     },
     "members": "Members",
@@ -415,7 +426,8 @@
       "public_dates": "The last day is before the day it opens.",
       "public_one_needs_sign_in": "One answer from each person needs people to sign in.",
       "failed": "It did not work. Try again.",
-      "public_file_needs_sign_in": "This app cannot be opened to anyone: its form asks for a file. Let people sign in with a code first."
+      "public_file_needs_sign_in": "This app cannot be opened to anyone: its form asks for a file. Let people sign in with a code first.",
+      "public_subflow": "This app cannot be opened: its workflow calls another workflow, which may do what people outside must not."
     },
     "mails": "Mail to the sender",
     "receipt": "Say that the request came in",
