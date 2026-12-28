@@ -1,0 +1,1273 @@
+{
+  "page": {
+    "title": "Lessons",
+    "progress": "{{done}} of {{total}} done",
+    "go": "Continue",
+    "start": "Start",
+    "minutes": "{{n}} min",
+    "optional": "Optional",
+    "computer": "On a computer",
+    "inOrder": "These lessons share one task, so they go in order.",
+    "known": "I know this",
+    "earlier": "Done in the earlier lessons",
+    "length": "{{lessons}} lessons, {{n}} min",
+    "then": "Then",
+    "place": "Lesson {{n}} of {{total}}",
+    "allDone": "All {{total}} done"
+  },
+  "intro": {
+    "what": "What this is",
+    "why": "Why it matters",
+    "do": "What you will do",
+    "practice": "Practice only. Nobody at your company sees it.",
+    "real": "This changes your own page. You can put it back at the end.",
+    "start": "Start the lesson"
+  },
+  "guide": {
+    "step": "Step {{n}} of {{total}}",
+    "why": "Why?",
+    "after": "Then you see",
+    "files": "Practice files",
+    "waiting": "{{name}} is working on it",
+    "wrongPage": "This lesson goes on in the practice task.",
+    "back": "Go there",
+    "leave": "Stop for now",
+    "fold": "Hide the guide",
+    "open": "Open the guide",
+    "away": "Your practice task is waiting"
+  },
+  "stuck": {
+    "open": "I’m stuck",
+    "show": "Show me where",
+    "ask": "Ask Rira",
+    "report": "Something is broken",
+    "restart": "Start this lesson again"
+  },
+  "check": {
+    "notYet": "Not yet: {{what}}",
+    "failed": "We could not check this just now. Your work is safe.",
+    "again": "Check again"
+  },
+  "done": {
+    "title": "Done",
+    "what": "What just happened",
+    "question": "One question",
+    "next": "Next",
+    "wrong": "Not quite. Look again and try once more."
+  },
+  "offer": {
+    "later": "Not now",
+    "title": "Learn Eduba by buying some steel"
+  },
+  "chapters": {
+    "first-task": {
+      "title": "Your first task",
+      "intro": "You look after orders in a small workshop that makes metal brackets. The workshop is out of steel. You ask for more, and three helpers do the steps that are not yours.",
+      "forWho": "Everyone"
+    },
+    "find-your-way": {
+      "title": "Find your way",
+      "intro": "Your steel is on the shelf. Now it is an ordinary morning with several jobs at once, and an app you can arrange the way you like.",
+      "forWho": "Everyone"
+    },
+    "apps": {
+      "title": "Use an app",
+      "intro": "You need two days off next week. You could phone Sam, or send a request that finds its own way.",
+      "forWho": "Everyone"
+    },
+    "whole-order": {
+      "title": "Follow a whole order",
+      "intro": "Blue Pump orders 20 brackets. The order goes through three phases and four helpers, and you are the person who holds it together.",
+      "forWho": "Everyone"
+    },
+    "start-work": {
+      "title": "Start work for others",
+      "intro": "The workshop needs bolts. This time you get the goal and no list of buttons.",
+      "forWho": "People who can start tasks"
+    },
+    "build": {
+      "title": "Build a workflow",
+      "intro": "People keep asking you for tools in the corridor. You will turn that into a workflow: a form, a decision and a way back. Then you run it and watch the helpers use it.",
+      "forWho": "People who design workflows, on a computer"
+    },
+    "ai": {
+      "title": "Work with AI",
+      "intro": "An assistant that reads quickly and is sometimes wrong. These lessons show where it helps and where you stay in charge.",
+      "forWho": "Only where the workspace has the AI feature"
+    }
+  },
+  "course": {
+    "meet-task": {
+      "title": "What a task is",
+      "what": "A task is one piece of work with a beginning and an end, like buying steel. It is made of steps, and each step belongs to one person. The route the steps follow is called a workflow.",
+      "why": "Most of your day in Eduba is doing your step and passing the work on. Once you can read this one page, you can read every task.",
+      "steps": [
+        {
+          "do": "Choose {common:nav.groupWork} in the menu. The practice task is in the list, marked {work:practice.badge}.",
+          "see": "One line for each step that waits for you."
+        },
+        {
+          "do": "Open the task and look at the line of dots under its name.",
+          "see": "Each dot is a step, with its person below it. Yellow means it is your turn."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can’t find the task",
+          "a": "Choose {inbox:theta.assignedToMe} at the top of the list and clear any filter. Practice tasks are not shown on {common:nav.home}."
+        },
+        {
+          "q": "Who are Tara and Sam?",
+          "a": "Practice helpers that Eduba plays. They are not people in your company, and nobody at work sees this task."
+        }
+      ],
+      "question": {
+        "q": "How many of the five steps are yours?",
+        "options": [
+          "One",
+          "Two",
+          "All five"
+        ],
+        "reason": "The first and the last. Tara and Sam do the three between them."
+      },
+      "done": "You can now tell a task, a step and a workflow apart, and see whose turn it is.",
+      "next": "The first step is waiting for you. Next you fill it in."
+    },
+    "fill-step": {
+      "title": "Fill in your step",
+      "what": "Most steps have a form: the questions that the next person needs answered. A red star marks an answer that must be there.",
+      "why": "Work gets interrupted. Eduba does not save your typing by itself, so you need to know how to put a half-filled form aside.",
+      "steps": [
+        {
+          "do": "Write what you need: “Steel sheet, 10 mm”. Set the quantity to 8 and choose a date.",
+          "see": "The list beside the form ticks off each answer."
+        },
+        {
+          "do": "Press {work:detail.saveDraft}, then leave the page and come back.",
+          "see": "Your answers are still there. Only you can see a draft."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "My answers are gone",
+          "a": "You left before pressing {work:detail.saveDraft}. Fill them in again and press it first this time."
+        },
+        {
+          "q": "Do I have to finish today?",
+          "a": "No. A draft waits until you submit. If the step has a deadline, it still counts."
+        }
+      ],
+      "done": "Your answers are kept as a draft. The step is still yours, and nobody else has seen anything yet.",
+      "next": "The form also asks for the supplier’s quote. Next you add a file, and get it wrong on purpose."
+    },
+    "fix-file": {
+      "title": "Add a file, and fix a wrong one",
+      "what": "A step can ask for files, such as a drawing, a photo or a quote. The file stays with the task, so everyone after you can open it.",
+      "why": "Everybody picks the wrong file one day. While the step is still yours, you can take it out as if it never happened. After you submit, you can’t.",
+      "steps": [
+        {
+          "do": "Press {forms:attachment.add} in the form and choose the practice file “Lunch menu”.",
+          "see": "The wrong file is now on the task."
+        },
+        {
+          "do": "Press {forms:attachment.remove} beside it.",
+          "see": "It is deleted for good, not only hidden."
+        },
+        {
+          "do": "Add “Steel quote” in its place.",
+          "see": "The form has everything it asks for."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "There is no {forms:attachment.remove}",
+          "a": "Only a file added inside the form can be removed. One added to the file list under {work:detail.detailsTitle} stays, and you can only add a {documents:actions.newRevision} of it."
+        },
+        {
+          "q": "The name is wrong, or I need to change the file",
+          "a": "Eduba does not rename or edit files. Change it on your device, remove the old one, then add the new one."
+        },
+        {
+          "q": "I have no file to add",
+          "a": "Both practice files are at the top of this guide. Save them to your device first."
+        }
+      ],
+      "done": "You added a wrong file, removed it and put the right one in. Nobody saw the mistake.",
+      "next": "The step is complete, but it is still with you. Next you pass it on."
+    },
+    "submit-take-back": {
+      "title": "Submit, and take it back",
+      "what": "Submitting ends your step and gives the work to the next person. Until that person finishes, you can still take it back.",
+      "why": "You will press submit one minute too early some day. Taking it back is faster, and kinder, than letting a colleague work on a mistake.",
+      "steps": [
+        {
+          "do": "Press {work:detail.submit}. It changes to {work:confirm.armed}. Press it once more.",
+          "see": "The yellow moves on, and the step is with Tara."
+        },
+        {
+          "do": "Press {work:detail.takeBack.open} and write a reason, such as “Wrong quantity”.",
+          "see": "The step is yours again, with your answers in it. Tara is told."
+        },
+        {
+          "do": "Change the quantity to 10 and submit again.",
+          "see": "Tara can start."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "The button went back to {work:detail.submit}",
+          "a": "The question lasts a few seconds. Press twice, without hurrying."
+        },
+        {
+          "q": "I don’t see {work:detail.takeBack.open}",
+          "a": "It is there only while the next person has not finished. After that, ask them in {work:comments.discussion} to send the work back."
+        },
+        {
+          "q": "What about my file?",
+          "a": "It stays on the task. After you have submitted once, a file can no longer be deleted."
+        }
+      ],
+      "done": "You handed the work on, changed your mind and handed it on again. Both reasons are written in the record.",
+      "next": "Tara is checking your request. There may be a question for you, so stay near."
+    },
+    "work-comes-back": {
+      "title": "When work comes back to you",
+      "what": "If something is missing, the next person sends the work back with a reason. Your step opens again with your old answers in it.",
+      "why": "A return is a normal part of the work, not a complaint. The reason tells you exactly what to fix, so read it before you change anything.",
+      "steps": [
+        {
+          "do": "Wait a moment. Watch the number on {common:nav.groupWork} in the menu.",
+          "see": "The step comes back, and the number goes up."
+        },
+        {
+          "do": "Open the task and read Tara’s reason under {work:theta.record}.",
+          "see": "“The driver needs a name. Who receives the steel?”"
+        },
+        {
+          "do": "Write a name under Details in the form, and submit again.",
+          "see": "Tara accepts it, and the work moves on to Sam."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Nothing has come back yet",
+          "a": "Tara needs a few seconds, and only while Eduba is open. Stay on this page."
+        },
+        {
+          "q": "Do I have to add the file again?",
+          "a": "No. The file is still in the form."
+        }
+      ],
+      "done": "The work came back, you read why, fixed one thing and sent it on.",
+      "next": "Now Sam has a question before approving. Next you answer it."
+    },
+    "comments": {
+      "title": "Talk about the work",
+      "what": "{work:comments.discussion} is where people talk about a task. A note you leave when you submit, and the reason when you send work back, are different: they become part of the record.",
+      "why": "Questions asked in the corridor get lost. Asked on the task, the answer is there for the next person too.",
+      "steps": [
+        {
+          "do": "Open {work:comments.discussion} on the task and read Sam’s question.",
+          "see": "“Why do we need it this week?”"
+        },
+        {
+          "do": "Answer in a sentence and press {work:comments.add}.",
+          "see": "Sam reads it and approves the purchase."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I don’t see {work:comments.discussion}",
+          "a": "You are in Easy mode, which leaves it out. Press {home:easyTask.openPro} on the task."
+        },
+        {
+          "q": "I wrote something wrong",
+          "a": "A comment can’t be edited. Delete it and write a new one. A line stays to say that one was removed."
+        },
+        {
+          "q": "Can I attach a file to a comment?",
+          "a": "No. Add the file to the task and mention it in the comment."
+        }
+      ],
+      "question": {
+        "q": "You want a colleague to notice your comment. What do you do?",
+        "options": [
+          "Write it and wait",
+          "Type @ and choose their name",
+          "Send the work back"
+        ],
+        "reason": "Eduba tells a person only when you name them with @ or reply to them. A plain comment notifies nobody."
+      },
+      "done": "You answered on the task itself, and the purchase was approved because of it.",
+      "next": "Tara has ordered the steel and it has just arrived. Next, you decide whether to accept it."
+    },
+    "decide-send-back": {
+      "title": "Decide, or send it back",
+      "what": "Some steps ask you to decide. Each button sends the work down its own path. {work:detail.sendBack.open} is not a decision: it returns the work to someone before you, to be fixed and come back.",
+      "why": "If you refuse when you meant “please fix this”, the purchase ends and somebody starts again from zero.",
+      "steps": [
+        {
+          "do": "Open your step and compare what you asked for with what arrived.",
+          "see": "One sheet is missing."
+        },
+        {
+          "do": "Press {work:detail.sendBack.open}, choose Tara and write the reason.",
+          "see": "Tara gets the missing sheet, and the step returns to you."
+        },
+        {
+          "do": "Now everything is there. Press “Accept the delivery”, then once more to confirm.",
+          "see": "The task is finished."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I refused it by mistake",
+          "a": "That ended the task, and a finished task can’t be reopened. Press {help:lessons.restart} to do this chapter’s task again."
+        },
+        {
+          "q": "It asks me to write something",
+          "a": "A reason is always needed when you send work back. The other person has nothing else to go by."
+        }
+      ],
+      "done": "You sent work back once and accepted it once, and you know when to use which.",
+      "next": "The task is closed. Where did it go, and who did what? That is the last lesson of this chapter."
+    },
+    "after-finish": {
+      "title": "Look back at finished work",
+      "what": "A finished task keeps everything: who did each step, when, the answers, the files and every reason.",
+      "why": "Weeks later someone asks “who approved this?”. You can answer in ten seconds, without phoning anyone.",
+      "steps": [
+        {
+          "do": "Open {work:theta.record} on the finished task.",
+          "see": "Every step from the first to the last, with the returns."
+        },
+        {
+          "do": "Press the step count in the header to open {work:detail.allSteps.link}, then choose {work:detail.allSteps.filter.mine}.",
+          "see": "Only the steps you did."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Where are my finished tasks?",
+          "a": "In {inbox:title}, under {inbox:theta.done}: finished tasks you were responsible for. Practice tasks are left out, so open this one from the lesson."
+        },
+        {
+          "q": "I did one step in someone else’s task",
+          "a": "Eduba has no list of those yet. Open the task from its project, a link or a notification."
+        }
+      ],
+      "question": {
+        "q": "Who approved the purchase?",
+        "options": [
+          "Tara",
+          "Sam",
+          "You"
+        ],
+        "reason": "Sam, after reading your answer. The record shows both."
+      },
+      "done": "Your first task is finished: asked, fixed, returned, discussed, decided and recorded.",
+      "next": "You know how one task works. The next chapter is about finding your way when you have twenty."
+    },
+    "my-work": {
+      "title": "All your work in one list",
+      "what": "{inbox:title} lists every step that waits for you, from all tasks and projects. One task can have two lines, if two of its steps are yours.",
+      "why": "With one job you need no list. With twenty, the question is which one first, and the list answers it.",
+      "steps": [
+        {
+          "do": "Open {common:nav.groupWork}. Three practice jobs have arrived together.",
+          "see": "Three lines from one task."
+        },
+        {
+          "do": "Choose {common:deadlines.dueSoon} above the list.",
+          "see": "Only the urgent job is left."
+        },
+        {
+          "do": "Finish that one first, then the other two in any order.",
+          "see": "The list is empty."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "What do the colours mean?",
+          "a": "Orange is due soon and red is late. They follow the deadline of your step, not of the whole task."
+        },
+        {
+          "q": "A step is there for several people",
+          "a": "Whoever is free takes it with {inbox:actions.claim}, and it leaves the others’ lists. {inbox:actions.release} gives it back."
+        },
+        {
+          "q": "I want to see tasks I started",
+          "a": "Change {inbox:theta.assignedToMe} to {inbox:theta.withRequests}."
+        }
+      ],
+      "done": "You did the urgent job first, because the list showed you which one it was.",
+      "next": "All three jobs belong to one project. Next, see what a project is."
+    },
+    "projects": {
+      "title": "What a project is",
+      "what": "A project holds tasks and documents that belong together, such as everything for one customer’s order.",
+      "why": "When the customer calls, you open one page instead of searching through ten tasks.",
+      "steps": [
+        {
+          "do": "Open {common:nav.projects} and choose your practice project.",
+          "see": "The steel purchase and the morning jobs are both in it."
+        },
+        {
+          "do": "Open {projects:detail.tabs.documents}.",
+          "see": "Your steel quote is there too."
+        },
+        {
+          "do": "Pin the project with {projects:card.pin}.",
+          "see": "It gets a place of its own in the menu. Only you see your pins."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "How do I add a person to a project?",
+          "a": "You don’t. The team is whoever works on its tasks."
+        },
+        {
+          "q": "I can’t make a project",
+          "a": "That needs a permission. Ask the person who manages your workspace."
+        }
+      ],
+      "done": "You found your work from the other side: through its project.",
+      "next": "Next, arrange the first page you see every morning."
+    },
+    "home": {
+      "title": "Arrange your home page",
+      "what": "{common:nav.home} shows your next step on top and small panels below it: deadlines, projects, figures. You choose the panels.",
+      "why": "A storekeeper and a manager need different mornings. Nobody else sees how you arrange yours.",
+      "steps": [
+        {
+          "do": "Open {common:nav.home} and press {home:customize}.",
+          "see": "The panels can be moved now."
+        },
+        {
+          "do": "Add {home:gadget.waiting.name} from the list at the side, and drag it where you like.",
+          "see": "It shows work of yours that is now with others."
+        },
+        {
+          "do": "Press {home:done}.",
+          "see": "Your page is saved for every device you use."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I want the old page back",
+          "a": "Press {home:customize}, then {home:reset}."
+        },
+        {
+          "q": "My practice jobs are not here",
+          "a": "Practice work is kept off this page, so it never mixes with real work."
+        }
+      ],
+      "done": "Your home page now shows what you want to know first.",
+      "next": "You can’t watch a page all day. Next, choose when Eduba calls you."
+    },
+    "notifications": {
+      "title": "Choose when Eduba tells you",
+      "what": "Eduba can tell you about new steps, reminders and mentions in the app, by email, or as a notification on your phone.",
+      "why": "Too many messages and you stop reading them. Too few and work waits for you without your knowing.",
+      "steps": [
+        {
+          "do": "Open the menu under your picture and choose {common:topbar.notificationSettings}.",
+          "see": "One line for each event, one column for each way to tell you."
+        },
+        {
+          "do": "Turn one off that you don’t need by email, or set {notifications:quiet.title} for your evenings.",
+          "see": "Saved for your account only."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can’t switch on email or phone",
+          "a": "Switch on {notifications:prefs.columnInApp} for that line first."
+        },
+        {
+          "q": "Nothing arrives on my iPhone",
+          "a": "Add Eduba to the Home Screen, open it from there, then allow notifications."
+        }
+      ],
+      "done": "Eduba now calls you the way you chose.",
+      "next": "Next, let your colleagues see who you are."
+    },
+    "profile": {
+      "title": "Show who you are",
+      "what": "Your profile is what colleagues see when they press your name: picture, job title, unit, and a status such as “In the workshop”.",
+      "why": "A face and a status save a phone call. People see at once whom they are asking, and whether you can answer.",
+      "steps": [
+        {
+          "do": "Open the menu under your picture and choose {common:people.status.set}.",
+          "see": "A small window opens."
+        },
+        {
+          "do": "Write “Learning Eduba”, set {common:people.status.clearAfter} to {common:people.status.in30m} and press {common:people.status.save}.",
+          "see": "It shows beside your name and goes away by itself."
+        },
+        {
+          "do": "If you like, choose {common:topbar.profile} and press {settings:profile.picture.upload}.",
+          "see": "The middle of the picture is used, so choose one with your face in the centre."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can’t change my name or job title",
+          "a": "Your administrator sets those."
+        },
+        {
+          "q": "I will be on leave",
+          "a": "A status only tells people. To hand your roles to a colleague for those days, open {settings:delegations.self.title} in Settings, in Pro mode."
+        }
+      ],
+      "done": "Colleagues now see a person, not only a name.",
+      "next": "One more lesson about you: how Eduba looks. You can skip it."
+    },
+    "look": {
+      "title": "Change how Eduba looks",
+      "what": "You can change the look, light or dark, text size, language and calendar, and switch between Easy and Pro.",
+      "why": "Larger text helps on a workshop screen. Easy mode leaves only what you need to do your steps.",
+      "steps": [
+        {
+          "do": "Open the menu under your picture and choose {common:topbar.displayPreferences}.",
+          "see": "{settings:display.skinTitle}, {settings:display.textSizeTitle} and the rest are here."
+        },
+        {
+          "do": "Try one. Keep it, or put it back.",
+          "see": "Light or dark is remembered on this device. The others follow you everywhere."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "The page looks quite different now",
+          "a": "You changed {settings:display.skinTitle}. Choose “Theta” again to match these lessons."
+        },
+        {
+          "q": "Some menu items are missing",
+          "a": "Easy mode hides them. Your rights have not changed."
+        }
+      ],
+      "done": "Eduba looks the way you want it.",
+      "next": "The next chapter is about apps: the quickest way to ask your company for something."
+    },
+    "send-request": {
+      "title": "Send a request with an app",
+      "what": "An app is a form that knows where to go. You fill it in, and Eduba takes it to the right people. What you send is called a request.",
+      "why": "You don’t have to know who approves what, and you can always see who has it now.",
+      "steps": [
+        {
+          "do": "Open {common:nav.apps} and choose Leave, marked {work:practice.badge}.",
+          "see": "A short form opens."
+        },
+        {
+          "do": "Fill in the days. Before you send it, look at {apps:send.next}.",
+          "see": "Sam decides first."
+        },
+        {
+          "do": "Press {apps:send.send}.",
+          "see": "Your request has a number, and it is with Sam."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Is this a real leave request?",
+          "a": "No. It is practice, nobody at work gets it, and your real leave does not change."
+        },
+        {
+          "q": "I left the page and the form is empty",
+          "a": "An app’s form can’t be saved halfway. Fill it in and send it in one go."
+        }
+      ],
+      "done": "One form, sent once. You did not have to look up who decides.",
+      "next": "Sam is reading it. Requests come back too, as you will see."
+    },
+    "returned-request": {
+      "title": "Follow a request to the end",
+      "what": "{apps:mine.title} shows everything you have sent and where it is. If a request comes back, you correct the same form and send it again.",
+      "why": "A request that waits for you looks the same as one that waits for your manager, unless you know where to look.",
+      "steps": [
+        {
+          "do": "Open {common:nav.apps} and find your request under {apps:mine.title}.",
+          "see": "It says {apps:state.turn}."
+        },
+        {
+          "do": "Read what Sam wrote, add who covers for you, and press {apps:request.sendAgain}.",
+          "see": "It goes to Sam once more."
+        },
+        {
+          "do": "Wait a moment on the request page.",
+          "see": "{apps:state.approved}."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I changed my mind",
+          "a": "Press {apps:request.withdraw}. You can until somebody else has finished a step."
+        },
+        {
+          "q": "It has been waiting for days",
+          "a": "Open the request and press {work:remind.button}. Eduba sends one reminder a day at most."
+        }
+      ],
+      "done": "Sent, returned, corrected and approved, all on one page.",
+      "next": "Now change chairs. Next, a request arrives for you."
+    },
+    "approve-request": {
+      "title": "Decide on someone’s request",
+      "what": "When a request needs your decision, it arrives in {inbox:title} like any other step, with the name of its app.",
+      "why": "Behind every request someone is waiting to plan their week. A quick, clear answer is worth more than a perfect one.",
+      "steps": [
+        {
+          "do": "Open {inbox:title}. Tara has asked for one day off.",
+          "see": "The step carries the app’s name."
+        },
+        {
+          "do": "Read it, then approve it, return it or reject it. The last two need a reason.",
+          "see": "Tara sees your answer at once."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Could I approve my own request?",
+          "a": "Never, whatever your role. Eduba gives it to someone else."
+        },
+        {
+          "q": "I only want to see requests",
+          "a": "Use the filter in {inbox:title} and choose {inbox:filters.appAny}."
+        }
+      ],
+      "done": "You have now sat on both sides of a request.",
+      "next": "You know tasks and requests. The next chapter puts everything together in one real order."
+    },
+    "order-prepare": {
+      "title": "Phase 1: prepare the order",
+      "what": "A larger workflow is divided into phases. In this one you take the order, Kian draws the bracket, Roya checks the drawing and you approve it.",
+      "why": "You will see that nobody types the same thing twice. What you write in the first form turns up in Kian’s.",
+      "steps": [
+        {
+          "do": "Fill in the order: Blue Pump, bracket, 20 pieces, steel. Submit it, then accept the order.",
+          "see": "The work goes to Kian."
+        },
+        {
+          "do": "Open Kian’s step while Kian is drawing.",
+          "see": "The part and the quantity are already filled in, from your form."
+        },
+        {
+          "do": "Read Roya’s report: one hole is missing. Return the drawing with a reason.",
+          "see": "Your reason appears in Kian’s form."
+        },
+        {
+          "do": "Approve the new drawing.",
+          "see": "Phase 1 is finished."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "It is not my turn",
+          "a": "A helper is working. The guide says who, and it takes a few seconds."
+        },
+        {
+          "q": "I approved the faulty drawing",
+          "a": "The work moves on without the hole, as it would in real life. Press {help:lessons.restart} to try the other way."
+        }
+      ],
+      "done": "One order, three people, one drawing that went back once. Every form knew what the last one said.",
+      "next": "With an approved drawing, two things can happen at the same time."
+    },
+    "order-make": {
+      "title": "Phase 2: make and check the parts",
+      "what": "Now the work splits. Kian makes the parts while you book the transport, and nothing goes on until both are done. Then you inspect the parts, with the same check that Roya used for the drawing.",
+      "why": "Doing two things at once saves days. And a check that is written once can be used wherever something needs checking.",
+      "steps": [
+        {
+          "do": "Book the transport: write a carrier in the note and submit.",
+          "see": "Your part is done, but the work waits for Kian."
+        },
+        {
+          "do": "Inspect the parts: 20 checked, 1 with a fault. Say what is wrong.",
+          "see": "The form works out that 19 are good."
+        },
+        {
+          "do": "Roya returns them and Kian fixes the bad one. Inspect again: 20 checked, none with a fault.",
+          "see": "Roya approves. Phase 2 is finished."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I submitted, but nothing moves",
+          "a": "Two paths have to meet. Look at the line of steps: one of them is still open."
+        },
+        {
+          "q": "The form refuses my numbers",
+          "a": "There can’t be more faulty parts than parts you checked."
+        }
+      ],
+      "question": {
+        "q": "Why does Roya approve the parts, and not you?",
+        "options": [
+          "Roya is the manager",
+          "You inspected them, so someone else has to approve",
+          "You were too slow"
+        ],
+        "reason": "This workflow does not let one person check and approve the same thing. In phase 1 it was the other way round."
+      },
+      "done": "You worked side by side with a helper, waited for each other, and used one check for two different things.",
+      "next": "Twenty good brackets. Someone has to pack them."
+    },
+    "order-deliver": {
+      "title": "Phase 3: deliver",
+      "what": "Tara packs, Kian loads the truck and you confirm that the customer has the parts. Then the order closes.",
+      "why": "Here you see the whole point: Tara packs exactly the number you found good, and you get Tara’s box count without asking.",
+      "steps": [
+        {
+          "do": "Open Tara’s step while Tara is packing.",
+          "see": "It asks for 20 good parts: your own number."
+        },
+        {
+          "do": "When it is your turn, read the boxes and the waybill number, then confirm the delivery.",
+          "see": "The order is delivered."
+        },
+        {
+          "do": "Open {work:detail.diagram} from the task’s menu.",
+          "see": "The whole order on one page: three phases, two forks and two loops."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can’t find the diagram",
+          "a": "It is in the ⋯ menu of the task, in Pro mode."
+        }
+      ],
+      "question": {
+        "q": "Where did the 20 in Tara’s form come from?",
+        "options": [
+          "Tara counted them",
+          "From your inspection",
+          "From the customer"
+        ],
+        "reason": "An answer in one step can be shown in any later one. That is what a workflow does with data."
+      },
+      "done": "You carried one order from the first call to the delivery. This is what your company’s own work can look like.",
+      "next": "Do you start tasks or design workflows? The next chapters are for you. If not, you have learned all you need."
+    },
+    "start-own-task": {
+      "title": "Start a task yourself",
+      "what": "Starting a task means choosing a workflow, giving the task a name and saying which project it belongs to. The workflow knows who does what.",
+      "why": "The name is the only thing people see in their lists. “Order 200 M8 bolts” gets done sooner than “Purchase”.",
+      "steps": [
+        {
+          "do": "Press {inbox:newTask} and choose the practice workflow “Material request”.",
+          "see": "{work:createTask.theta.route} shows who will do each step."
+        },
+        {
+          "do": "Name it so that a stranger would understand it, choose your practice project and create it.",
+          "see": "The first step is yours."
+        },
+        {
+          "do": "Now do your step as you did before: 200 bolts, M8, with the quote.",
+          "see": "Tara has it."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Which project do I choose?",
+          "a": "Here, only your practice project is offered. In real work, choose the order or customer it is for."
+        },
+        {
+          "q": "I forgot how to add the quote",
+          "a": "Press {forms:attachment.add} in the form. The practice files are at the top of this guide."
+        }
+      ],
+      "done": "You started a task and did your step without being told where to press.",
+      "next": "It has left your hands, but it is still your task. Next, see how to follow it."
+    },
+    "follow-task": {
+      "title": "Follow what you started",
+      "what": "A task you started stays in your sight, even when the steps are with others.",
+      "why": "Late work is rarely refused work. Usually somebody has not seen it, and you can find out who.",
+      "steps": [
+        {
+          "do": "In {inbox:title}, change {inbox:theta.assignedToMe} to {inbox:theta.withRequests}.",
+          "see": "Your bolts are there, though you have nothing to do."
+        },
+        {
+          "do": "Open the task and find who has it now.",
+          "see": "The name is under the open step."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "How do I stop a task I started by mistake?",
+          "a": "If you have the permission, {work:detail.cancelTask.action} is in the ⋯ menu of the task. It can’t be undone."
+        }
+      ],
+      "question": {
+        "q": "A real task has been with a colleague for three days. What do you try first?",
+        "options": [
+          "Cancel it and start again",
+          "Press Remind on the home page",
+          "Do the step for them"
+        ],
+        "reason": "Remind is in the panel “Waiting on others” on your home page, once a day for each step."
+      },
+      "done": "You can now start work and keep an eye on it.",
+      "next": "Until now somebody else drew the route. In the next chapter you draw it."
+    },
+    "read-workflow": {
+      "title": "Read a workflow",
+      "what": "A workflow is a drawing that Eduba follows. Boxes are steps, lines show the order, and a diamond is a place where the road divides.",
+      "why": "You have already walked this one: it is the steel purchase. Reading a road you know is the easiest way to learn the signs.",
+      "steps": [
+        {
+          "do": "The practice copy of “Material request” is open. Find the five steps you know.",
+          "see": "The same names as on the task page."
+        },
+        {
+          "do": "Select “Approve the purchase” and look at the panel beside it.",
+          "see": "Who does it, which form it has, and what can come out of it."
+        },
+        {
+          "do": "Follow both lines that leave the diamond.",
+          "see": "Each has a name: that is the answer that leads there."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Everything is too small",
+          "a": "Scroll to zoom, and drag the empty space to move around."
+        }
+      ],
+      "question": {
+        "q": "What happens when Sam rejects the purchase?",
+        "options": [
+          "It goes back to you",
+          "The task ends",
+          "Tara orders anyway"
+        ],
+        "reason": "The “Rejected” line leads to an end. In your own workflow you will do better and lead it back."
+      },
+      "done": "You can read a workflow: steps, order, forks and ends.",
+      "next": "Every step asks something. Next, make the questions."
+    },
+    "make-form": {
+      "title": "Make a form",
+      "what": "A form is a set of questions that you make once and attach to as many steps as you like. It has versions, so work that has started keeps the questions it began with.",
+      "why": "“I need a drill” starts five phone calls. Three good questions start none.",
+      "steps": [
+        {
+          "do": "Choose {forms:list.new}, name it “Tool request” and add a {forms:panel.types.textfield}: “Which tool?”",
+          "see": "The field appears on the form."
+        },
+        {
+          "do": "Add a {forms:panel.types.number}: “How many?”. Make both {forms:panel.required}.",
+          "see": "Both have a red star."
+        },
+        {
+          "do": "Press {forms:editor.modePreview} and fill it in as if you were the one asking.",
+          "see": "You notice what is unclear."
+        },
+        {
+          "do": "Press {forms:editor.publish}.",
+          "see": "Version 1 can now be used in a workflow."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Which field do I choose?",
+          "a": "One that can’t be filled in wrongly. A list is better than text, and a date is better than “soon”."
+        },
+        {
+          "q": "Will others see my practice form?",
+          "a": "No. Practice forms are yours alone and are not in the company’s list."
+        }
+      ],
+      "done": "Your form asks what matters and nothing more.",
+      "next": "A form alone goes nowhere. Next, give it a route."
+    },
+    "build-workflow": {
+      "title": "Build a basic workflow",
+      "what": "The smallest useful workflow has two steps: somebody asks and somebody decides. For each step you say who, and which form.",
+      "why": "Start small. A workflow that people use tomorrow beats one that covers every case next year.",
+      "steps": [
+        {
+          "do": "Choose {workflow:theta.newWorkflow} and name it “Tool request”. Add a {workflow:theta.add.task} and call it “Ask for a tool”.",
+          "see": "One box between the start and the end."
+        },
+        {
+          "do": "Give it to {workflow:modeler.properties.assignee.taskParty.creator} and choose your form under {workflow:modeler.properties.form.title}.",
+          "see": "Whoever starts the task fills in your questions."
+        },
+        {
+          "do": "Add an {workflow:theta.add.approval} after it, with the outcomes “Approved” and “Rejected”, and choose a role for it.",
+          "see": "A role, not a name, so that it still works when people change."
+        },
+        {
+          "do": "Press {workflow:theta.check}.",
+          "see": "It lists what is missing. Press an item to jump to it."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "It says nobody is assigned",
+          "a": "Select the step marked {workflow:modeler.chips.noAssignee} and choose who does it."
+        },
+        {
+          "q": "Will a real manager get this?",
+          "a": "No. In practice a helper plays every role you choose."
+        }
+      ],
+      "done": "You have a workflow that passes Eduba’s own checks.",
+      "next": "It approves and rejects, but both end the same way. Next, make the answer matter."
+    },
+    "branch-return": {
+      "title": "Let the answer choose the way",
+      "what": "A fork reads an answer and sends the work one way or the other. Eduba calls it {workflow:theta.add.decision} in the add bar. The person decides in the step before; the fork only follows.",
+      "why": "A “no” that ends the task teaches nobody anything. A “no” that goes back with a reason gets the right request the second time.",
+      "steps": [
+        {
+          "do": "Add {workflow:theta.add.decision} after the approval.",
+          "see": "A diamond with two ways out."
+        },
+        {
+          "do": "Set one line to be taken when the outcome is “Approved”, and lead it to the end.",
+          "see": "The panel writes the rule as a sentence."
+        },
+        {
+          "do": "Make the other line {workflow:modeler.properties.otherwise.label} and lead it back to “Ask for a tool”.",
+          "see": "A loop: ask, decide, ask again."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Which one is the decision?",
+          "a": "{workflow:theta.add.approval} is the step where a person decides. {workflow:theta.add.decision} is the diamond. You need both."
+        },
+        {
+          "q": "It warns about a default path",
+          "a": "Every fork needs one line for “none of the above”, or the work could stop there."
+        }
+      ],
+      "done": "Your workflow now listens to the answer, and a refusal is no longer a dead end.",
+      "next": "The person who buys the tool still can’t see what was asked. Next, carry the answer forward."
+    },
+    "carry-answer": {
+      "title": "Carry an answer forward",
+      "what": "A field can start with an answer from an earlier step. Eduba finds that answer by its name: the step, two underscores, the field.",
+      "why": "Everything typed twice is wrong once. You saw it in the bracket order, where the count reached the packing list by itself.",
+      "steps": [
+        {
+          "do": "Make a second form, “Purchase note”, with a text field “Tool”.",
+          "see": "A field that should fill itself."
+        },
+        {
+          "do": "Set its {forms:panel.prefill.label} to {forms:panel.prefill.answer}, and put the name that this guide shows for your first question under {forms:panel.prefill.answerKey}.",
+          "see": "The guide ticks when the name matches a real field."
+        },
+        {
+          "do": "Make it {forms:panel.readOnly}, publish the form, and put it on a new step “Buy the tool” after the approval.",
+          "see": "The buyer will read it, not type it."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Where do I find the name?",
+          "a": "The guide shows it with a button to copy it. In your own work, take the reference name of the step from its panel and the key of the field from the form editor."
+        },
+        {
+          "q": "Can I carry a file or a table?",
+          "a": "Not in this way. Text and numbers only. Files are on the task for everyone anyway."
+        }
+      ],
+      "done": "One person writes it, everyone after them reads it.",
+      "next": "Time to see it alive."
+    },
+    "run-yours": {
+      "title": "Run your own workflow",
+      "what": "Publishing makes a version that can be started. Tasks that are already running stay on the version they began with.",
+      "why": "A drawing always looks right. You find out what is missing when somebody has to work with it.",
+      "steps": [
+        {
+          "do": "Press {workflow:modeler.publish.button}. It goes into your practice space only.",
+          "see": "Version 1."
+        },
+        {
+          "do": "Start a task with it and ask for a cordless drill.",
+          "see": "Sam gets it, and says no: “We have two. Ask Kian first.”"
+        },
+        {
+          "do": "Correct your request and send it once more.",
+          "see": "Sam approves, Tara buys it, and the name of the tool is already in Tara’s form."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I want to change something now",
+          "a": "Change it and publish again. You get version 2, and the running task stays on version 1."
+        },
+        {
+          "q": "How do I make this real?",
+          "a": "Choose “Copy to our workflows” at the end of this lesson. It becomes an ordinary draft, for you to check and publish."
+        }
+      ],
+      "done": "You drew a route, and three helpers walked it, including the way back.",
+      "next": "Real workflows grow. The next lessons keep them readable."
+    },
+    "phases": {
+      "title": "Group steps into phases",
+      "what": "A phase puts several steps in one box with a name, like “Prepare” or “Deliver”. Open the box to see the steps.",
+      "why": "Nobody can follow fifteen boxes in a row. Three are easy.",
+      "steps": [
+        {
+          "do": "A longer practice workflow is open. Select the steps from “Make the drawing” to “Approve the drawing”.",
+          "see": "The selected steps are outlined."
+        },
+        {
+          "do": "Press {workflow:theta.add.phase} and name it “1. Prepare”.",
+          "see": "One box instead of three."
+        },
+        {
+          "do": "Do the same for the steps of making the parts.",
+          "see": "The page reads like a table of contents."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Eduba refuses my selection",
+          "a": "A phase has one way in and one way out. If a step sends work back, select the step it goes back to as well."
+        }
+      ],
+      "done": "Same workflow, easier to read. Nothing changed for the people who do the steps.",
+      "next": "Two of those phases contain the same three steps. Next, write them once."
+    },
+    "subflow": {
+      "title": "Write it once: subflows",
+      "what": "A subflow is a small workflow that others can call. In the bracket order, “Quality check” is one: called once for the drawing and once for the parts.",
+      "why": "When the way you check changes, you change it in one place. A phase only tidies the drawing; a subflow can be used again.",
+      "steps": [
+        {
+          "do": "Select “Inspect” and “Approve or return” and choose {workflow:modeler.extract.action}. Name it “Quality check”.",
+          "see": "Eduba connects what goes in and what comes out."
+        },
+        {
+          "do": "Open it and read {subflow:theta.comesIn} and {subflow:theta.goesOut}.",
+          "see": "In: what is checked and who checks. Out: the result and the count."
+        },
+        {
+          "do": "In the second place, delete the two copied steps and put your subflow there.",
+          "see": "One subflow, called twice."
+        },
+        {
+          "do": "Give the second call other people: this time you inspect.",
+          "see": "Same check, different hands."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Phase or subflow?",
+          "a": "Will you use the same steps somewhere else? Then a subflow. If not, a phase."
+        },
+        {
+          "q": "An answer from the subflow arrives empty",
+          "a": "Look at {subflow:interface.outputs}: each one must point at a step and a field inside."
+        }
+      ],
+      "done": "You turned a habit of your workshop into a part you can use anywhere.",
+      "next": "You know all the parts. The last build is a whole order."
+    },
+    "finish-order": {
+      "title": "Finish the bracket order",
+      "what": "Here is the order you followed earlier, with three parts taken out. Put them back so that it runs from the first form to the delivery.",
+      "why": "Real work is seldom a blank page. Most days you repair or extend something a colleague built.",
+      "steps": [
+        {
+          "do": "A returned drawing leads nowhere. Lead it back to Kian.",
+          "see": "Phase 1 has its loop again."
+        },
+        {
+          "do": "The parts are never checked. Call “Quality check” where it belongs, with the right people.",
+          "see": "Whoever inspects does not approve."
+        },
+        {
+          "do": "The delivery note does not show the number of boxes. Bring it out of “Pack and ship”.",
+          "see": "The field names the right answer."
+        },
+        {
+          "do": "Press {workflow:theta.check}, then run the order with the helpers.",
+          "see": "Delivered."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I don’t know where to begin",
+          "a": "Open the complete order beside yours from the top of this guide and compare them, phase by phase."
+        },
+        {
+          "q": "The check is clean, but the box count is empty",
+          "a": "A name is probably misspelt. It must be pack_ship__box_count."
+        }
+      ],
+      "done": "You completed a workflow with three phases, five forms, two subflows, two loops and two things at once. And you know why each is there.",
+      "next": "Two more, if you like: one step for every row of a list, and a workflow that becomes an app."
+    },
+    "repeat-step": {
+      "title": "One step for every row",
+      "what": "A step can open several times at once: one copy for each row of a list, or for each person. The work goes on when all copies are done.",
+      "why": "One order has three sizes to check, the next has twelve. You draw one step, and every size gets its own answer.",
+      "steps": [
+        {
+          "do": "Open “Quality check”. After “Inspect”, add an {workflow:theta.add.approval}, name it “Check the size” and give it to Roya.",
+          "see": "A normal step: it would open once."
+        },
+        {
+          "do": "Under {workflow:modeler.properties.repeat.label} choose {workflow:modeler.properties.repeat.rows}. The list is “Measured sizes”.",
+          "see": "The step now says that it opens for each row."
+        },
+        {
+          "do": "Choose “Where” under {workflow:modeler.properties.repeat.name}.",
+          "see": "Roya will see “Check the size: Hole” instead of the same name again and again."
+        },
+        {
+          "do": "Under {workflow:modeler.properties.repeat.result} choose {workflow:modeler.properties.repeat.outcome}, turn on {workflow:modeler.properties.repeat.stop} and press {workflow:theta.check}.",
+          "see": "One wrong size is enough: the other copies close by themselves."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "There is no list to choose",
+          "a": "The list comes from a form that is filled in before this step. Put the step after “Inspect”."
+        },
+        {
+          "q": "A row or a person?",
+          "a": "Several things to look at: rows. Several people who must all agree on one thing: people."
+        },
+        {
+          "q": "Does every row have its own checker?",
+          "a": "Add a {forms:panel.types.person} column to the list in the form. Then choose it for the step, under {workflow:modeler.properties.assignee.tabs.fromField}."
+        }
+      ],
+      "done": "You draw a step once, and the list decides how often it opens.",
+      "next": "One more, if you like: turn a workflow into an app."
+    },
+    "make-app": {
+      "title": "Turn a workflow into an app",
+      "what": "An app puts a sign on a workflow and hands it to everyone you choose. They see a form and an answer, not a diagram.",
+      "why": "The person at the lathe should not have to know the word “workflow” to get a drill.",
+      "steps": [
+        {
+          "do": "Open {common:nav.appsManage} under {common:nav.apps} and press {apps:manage.new}.",
+          "see": "Three short parts: form, what happens after it is sent, people."
+        },
+        {
+          "do": "Choose {apps:make.way.one}, and say who may use it and who decides.",
+          "see": "The preview shows what your colleagues will see."
+        },
+        {
+          "do": "Press {apps:make.saveDraft}. Don’t publish it yet.",
+          "see": "Nobody sees a draft except the people who make apps."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Is this practice?",
+          "a": "The draft is real, but nobody can use it until you publish. Delete it in {common:nav.appsManage} if you don’t want it."
+        }
+      ],
+      "done": "You can offer a workflow to the whole company without a single diagram.",
+      "next": "You have finished the building chapter."
+    },
+    "ask-rira": {
+      "title": "Ask Rira",
+      "what": "Rira answers questions about using Eduba, with links to the guide. Rira does not see your task list and does not do steps for you.",
+      "why": "Asking takes five seconds, looking takes five minutes. Checking the answer is still your job.",
+      "steps": [
+        {
+          "do": "Press {assistant:chat.open} at the top. Read where your text is sent.",
+          "see": "The name of the service that answers."
+        },
+        {
+          "do": "Ask: “How do I take back a step?”",
+          "see": "A short answer with a link."
+        },
+        {
+          "do": "Open the link and compare it with what you did in the first chapter.",
+          "see": "They should agree. When they don’t, the guide is right."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Is it private?",
+          "a": "Your chats are yours and are kept for 90 days. The text goes to the AI service your company chose, so leave out what you would not send by email."
+        }
+      ],
+      "question": {
+        "q": "Which of these can Rira do for you?",
+        "options": [
+          "Submit your step",
+          "Prepare a new project for you to confirm",
+          "Approve a purchase"
+        ],
+        "reason": "Rira can only prepare it. Nothing changes until you confirm."
+      },
+      "done": "You asked, got an answer and checked it.",
+      "next": "If you design workflows, Rira’s colleague in the designer can draw one with you."
+    },
+    "draft-with-ai": {
+      "title": "Draft a workflow with AI",
+      "what": "You describe how the work moves, the assistant asks a few questions and draws a draft. You check it and publish it yourself.",
+      "why": "A first draft in two minutes is worth having, even if a third of it is wrong. You can see that now, because you have built one by hand.",
+      "steps": [
+        {
+          "do": "Start a new practice workflow and describe it: “A machine breaks down. Someone reports it, the workshop repairs it, quality checks it.”",
+          "see": "Plain sentences are enough."
+        },
+        {
+          "do": "Tick {workflow:ai.interview.toggle} and answer.",
+          "see": "Leave a question empty if you are not sure."
+        },
+        {
+          "do": "Read {workflow:ai.todosHeading} and look for the way back when the repair fails.",
+          "see": "Often it is missing. Add it."
+        },
+        {
+          "do": "Press {workflow:ai.accept}, then {workflow:theta.check}.",
+          "see": "An ordinary draft, yours to finish."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "It says the credit is used up",
+          "a": "AI in lessons uses your company’s credit. Skip this lesson, or come back next month."
+        }
+      ],
+      "done": "The assistant drew, you judged. That is the right way round.",
+      "next": "AI can also sit inside a workflow. Next, see how to keep a person in charge of it."
+    },
+    "ai-step": {
+      "title": "Put AI inside a workflow",
+      "what": "{blocks:ai.answer.name} reads what earlier steps wrote and answers a question you set, such as “Which machine is this about?”. It decides nothing.",
+      "why": "Let it read and sort. Let a person decide. And plan for the day it gives no answer.",
+      "steps": [
+        {
+          "do": "Add {workflow:theta.add.ai} after the report and choose {blocks:ai.answer.name}.",
+          "see": "Say what it reads and what it should answer."
+        },
+        {
+          "do": "Put a {workflow:theta.add.decision} behind it: answered, or not.",
+          "see": "Without an answer, a person writes it."
+        },
+        {
+          "do": "Add a step where a person confirms the answer, then run it.",
+          "see": "An example answer, marked as an example. Correct it if it is wrong."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Why an example and not a real answer?",
+          "a": "So that the lesson is the same for everybody and costs nothing. In real work the answer is live."
+        }
+      ],
+      "done": "AI reads, a person confirms, and the work goes on even when AI is silent.",
+      "next": "That was the last lesson. New ones appear here when Eduba learns something new."
+    }
+  }
+}
