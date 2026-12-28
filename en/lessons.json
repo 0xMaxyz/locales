@@ -292,9 +292,9 @@
       "question": {
         "q": "You want a colleague to notice your comment. What do you do?",
         "options": [
+          "Send the work back",
           "Write it and wait",
-          "Type @ and choose their name",
-          "Send the work back"
+          "Type @ and choose their name"
         ],
         "reason": "Eduba tells a person only when you name them with @ or reply to them. A plain comment notifies nobody."
       },
@@ -359,9 +359,9 @@
       "question": {
         "q": "Who approved the purchase?",
         "options": [
-          "Tara",
           "Sam",
-          "You"
+          "You",
+          "Tara"
         ],
         "reason": "Sam, after reading your answer. The record shows both."
       },
@@ -705,9 +705,9 @@
       "question": {
         "q": "Why does Roya approve the parts, and not you?",
         "options": [
-          "Roya is the manager",
           "You inspected them, so someone else has to approve",
-          "You were too slow"
+          "You were too slow",
+          "Roya is the manager"
         ],
         "reason": "This workflow does not let one person check and approve the same thing. In phase 1 it was the other way round."
       },
@@ -741,8 +741,8 @@
       "question": {
         "q": "Where did the 20 in Tara’s form come from?",
         "options": [
-          "Tara counted them",
           "From your inspection",
+          "Tara counted them",
           "From the customer"
         ],
         "reason": "An answer in one step can be shown in any later one. That is what a workflow does with data."
@@ -804,9 +804,9 @@
       "question": {
         "q": "A real task has been with a colleague for three days. What do you try first?",
         "options": [
-          "Cancel it and start again",
+          "Do the step for them",
           "Press Remind on the home page",
-          "Do the step for them"
+          "Cancel it and start again"
         ],
         "reason": "Remind is in the panel “Waiting on others” on your home page, once a day for each step."
       },
@@ -840,9 +840,9 @@
       "question": {
         "q": "What happens when Sam rejects the purchase?",
         "options": [
-          "It goes back to you",
+          "Tara orders anyway",
           "The task ends",
-          "Tara orders anyway"
+          "It goes back to you"
         ],
         "reason": "The “Rejected” line leads to an end. In your own workflow you will do better and lead it back."
       },
@@ -1203,8 +1203,8 @@
         "q": "Which of these can Rira do for you?",
         "options": [
           "Submit your step",
-          "Prepare a new project for you to confirm",
-          "Approve a purchase"
+          "Approve a purchase",
+          "Prepare a new project for you to confirm"
         ],
         "reason": "Rira can only prepare it. Nothing changes until you confirm."
       },
