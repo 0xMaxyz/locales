@@ -1750,6 +1750,7 @@
   "costs": {
     "tabs": {
       "plans": "Plans",
+      "workspace": "Enterprise workspace",
       "items": "Cost items"
     },
     "unknown": "Not known yet",
@@ -1948,7 +1949,8 @@
       "priceFee": "Add the fee on the selling price to the costs, or confirm that there is none.",
       "population": "{{names}} has no paying customer, so it has no floor.",
       "feeTooHigh": "The fees on the selling price add up to 100% or more, so no price covers the cost.",
-      "marginTooHigh": "No price leaves that target margin after the fee on the selling price."
+      "marginTooHigh": "No price leaves that target margin after the fee on the selling price.",
+      "duration": "Enter the contract length to see the floor for the contract."
     },
     "breakdown": {
       "title": "{{category}} for one {{plan}} customer",
@@ -1961,6 +1963,33 @@
       "title": "Leave without saving?",
       "body": "What you typed in this scenario will be lost.",
       "confirm": "Leave"
-    }
+    },
+    "workspace": {
+      "label": "Workspace",
+      "choose": "Choose a workspace",
+      "plan": "Plan",
+      "server": "Server",
+      "shared": "Shared",
+      "dedicated": "Dedicated",
+      "contract": "Contract",
+      "monthly": "Cost a month",
+      "wholeBill": "Whole bill",
+      "part": "This workspace",
+      "all": "All of it",
+      "floorMonth": "Floor for a month",
+      "price": "Price for the contract",
+      "months": "Contract length",
+      "monthsUnit": "months",
+      "planNow": "Plan now",
+      "totalNow": "Total now",
+      "floorContract": "Floor for the contract",
+      "floorPlan": "Floor for the plan",
+      "planAtMargin": "Plan at that margin",
+      "yourPrice": "Your price for the plan",
+      "belowFloor": "Your price is {{amount}} below the floor for the contract.",
+      "noTerms": "This workspace has no plan yet.",
+      "otherCurrency": "This contract is in {{currency}}, so its price is not compared with the floor."
+    },
+    "openPlans": "Open Plans"
   }
 }
