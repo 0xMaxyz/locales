@@ -127,7 +127,9 @@
     "cancel": "Cancel",
     "submit": "Create project",
     "error": "Could not create the project. Please try again.",
-    "errorForbidden": "You don't have permission to create projects. Ask an administrator for access."
+    "errorForbidden": "You don't have permission to create projects. Ask an administrator for access.",
+    "managerLabel": "Manager",
+    "managerClear": "Clear"
   },
   "detail": {
     "breadcrumb": "Breadcrumb",
@@ -408,6 +410,31 @@
       "empty": "Nobody has worked on this project yet"
     },
     "loadError": "Could not load this.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "people": {
+      "onProject": "On this project",
+      "others": "Also worked on it",
+      "part": "Part",
+      "now": "Now",
+      "late_one": "{{count}} late",
+      "late_other": "{{count}} late",
+      "inactive": "Inactive",
+      "addPeople": "Add people",
+      "add": "Add",
+      "search": "Search people",
+      "noMatch": "Nobody found",
+      "remove": "Remove",
+      "removeTitle": "Remove {{name}}?",
+      "handOverTo": "Hand over to",
+      "changeManager": "Change the manager",
+      "changeManagerSubmit": "Change manager",
+      "newManager": "New manager",
+      "staysAs": "{{name}} stays as",
+      "offProject": "Not on the project",
+      "moveSteps_one": "Move {{count}} open step too",
+      "moveSteps_other": "Move {{count}} open steps too",
+      "cancel": "Cancel",
+      "saveError": "Not saved. Try again."
+    }
   }
 }

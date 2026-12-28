@@ -797,7 +797,12 @@
     "handedOver": "واگذار شد",
     "handOverFailed": "واگذار نشد",
     "pausedStep": "متوقف:",
-    "waitingStep": "در انتظار ارسال:"
+    "waitingStep": "در انتظار ارسال:",
+    "manage": {
+      "due": "مهلت {{date}}",
+      "pause": "توقف",
+      "cancel": "لغو کار"
+    }
   },
   "confirm": {
     "armed": "مطمئنید؟"
