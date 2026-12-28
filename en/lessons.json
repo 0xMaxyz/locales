@@ -21,7 +21,8 @@
     "do": "What you will do",
     "practice": "Practice only. Nobody at your company sees it.",
     "real": "This changes your own page. You can put it back at the end.",
-    "start": "Start the lesson"
+    "start": "Start the lesson",
+    "you": "You"
   },
   "guide": {
     "step": "Step {{n}} of {{total}}",
@@ -63,7 +64,30 @@
     "first-task": {
       "title": "Your first task",
       "intro": "You look after orders in a small workshop that makes metal brackets. The workshop is out of steel. You ask for more, and three helpers do the steps that are not yours.",
-      "forWho": "Everyone"
+      "forWho": "Everyone",
+      "task": "Steel for the brackets",
+      "route": [
+        {
+          "step": "Ask for the steel",
+          "by": ""
+        },
+        {
+          "step": "Check the quote",
+          "by": "Tara"
+        },
+        {
+          "step": "Approve the purchase",
+          "by": "Sam"
+        },
+        {
+          "step": "Order the steel",
+          "by": "Tara"
+        },
+        {
+          "step": "Check the delivery",
+          "by": ""
+        }
+      ]
     },
     "find-your-way": {
       "title": "Find your way",
