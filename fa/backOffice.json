@@ -153,7 +153,13 @@
     "features": "امکانات",
     "finance": "مالی",
     "selling": "فروش",
-    "gb": "گیگابایت"
+    "gb": "گیگابایت",
+    "belowFloor": "این قیمت {{amount}} از کف قیمت، یعنی {{floor}}، کمتر است.",
+    "estimate": "برآورد",
+    "estimateSaved": "تاریخ ذخیره",
+    "marginAtPrice": "حاشیهٔ سود با این قیمت",
+    "reason": "دلیل",
+    "reasonMissing": "برای ذخیرهٔ این قیمت، دلیل را بنویسید."
   },
   "tenants": {
     "title": "فضاهای کاری",

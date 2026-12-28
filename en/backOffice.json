@@ -153,7 +153,13 @@
     "features": "What is in it",
     "finance": "Finance",
     "selling": "Selling",
-    "gb": "GB"
+    "gb": "GB",
+    "belowFloor": "This price is {{amount}} below the floor of {{floor}}.",
+    "estimate": "Estimate",
+    "estimateSaved": "Saved",
+    "marginAtPrice": "Margin at this price",
+    "reason": "Reason",
+    "reasonMissing": "Write a reason to save this price."
   },
   "tenants": {
     "title": "Workspaces",
