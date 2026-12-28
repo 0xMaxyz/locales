@@ -268,7 +268,15 @@
     "failure": {
       "title": "This step failed",
       "code": "Error code:",
-      "intro": "Retry the step, or abandon it. Abandoning ends this branch of the run."
+      "intro": "Retry the step, or abandon it. Abandoning ends this branch of the run.",
+      "reason": {
+        "nothing_to_send": "No document of this task matches the step's selection, or none is uploaded completely.",
+        "attachments_too_large": "The documents are too large for one email.",
+        "attachment_unavailable": "A document could not be attached. It was removed, or the person who approved may not open it.",
+        "not_configured": "Email is not set up in this workspace. An administrator can do it in Settings.",
+        "transport": "The mail server did not accept the email.",
+        "recipient_not_fixed": "The address is not written in the step. Correct the workflow and publish it again."
+      }
     },
     "youBadge": "You",
     "fields": {
@@ -651,7 +659,8 @@
       "assigneeNotActive": "One of the people you picked isn't active, so they can't take this task. Pick someone else.",
       "validation": "Please check the highlighted fields.",
       "generic": "Couldn't create the task. Please try again.",
-      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one."
+      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one.",
+      "startFileGone": "A file is no longer there. Remove it and add it again."
     },
     "success": "Task created — {{name}}",
     "linkedTitle": "Start a linked task",
