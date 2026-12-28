@@ -524,7 +524,21 @@
       "confirm_other": "Submit {{count}} steps",
       "failed": "Not sent. Try again."
     },
-    "linesWithheld": "Some lines of this voucher are hidden from you, so you can only send it back."
+    "linesWithheld": "Some lines of this voucher are hidden from you, so you can only send it back.",
+    "due": {
+      "label": "Task due date",
+      "unset": "Not set",
+      "change": "Change",
+      "now": "Now",
+      "becomes": "Becomes",
+      "reason": "Reason",
+      "confirm": "Change date",
+      "cancel": "Cancel",
+      "close": "Close",
+      "error": "The due date could not be changed.",
+      "changed": "changed the due date",
+      "span": "{{from}} → {{to}}"
+    }
   },
   "createTask": {
     "title": "New task",
