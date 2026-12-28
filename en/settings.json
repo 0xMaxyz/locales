@@ -1240,6 +1240,7 @@
       "keyHint": "Encrypted at rest and never shown again. Used server-side only.",
       "ollamaBaseUrl": "Ollama base URL",
       "ollamaHint": "Your own Ollama endpoint — no key required; data stays in your network.",
+      "ollamaPublicHint": "The public https address of your own Ollama server. It takes no key, so limit who can reach it.",
       "ollamaRequired": "A base URL is required for an Ollama model.",
       "modelCustom": "Custom model…",
       "endpointFixed": "Endpoint: {{url}}",
