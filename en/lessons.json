@@ -264,7 +264,7 @@
         },
         {
           "q": "I don’t see {work:detail.takeBack.open}",
-          "a": "It is there only while the next person has not finished. After that, ask them in {work:comments.discussion} to send the work back."
+          "a": "It is inside your finished step, “Ask for the steel”. If that step is closed, press its name to open it. The button is there only while the next person has not finished. After that, ask them in {work:comments.discussion} to send the work back."
         },
         {
           "q": "What about my file?",
