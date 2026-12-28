@@ -854,7 +854,8 @@
       "visitor_receipt": "رسید درخواست عمومی",
       "visitor_result": "نتیجهٔ درخواست عمومی",
       "mail_server_test": "آزمایش سرور ایمیل",
-      "finance_document": "سند مالی"
+      "finance_document": "سند مالی",
+      "document_delivery": "ارسال سند"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",
