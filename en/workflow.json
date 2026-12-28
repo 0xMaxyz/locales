@@ -940,7 +940,8 @@
         "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out.",
         "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
         "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
-        "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several."
+        "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several.",
+        "deliveryNotApproved": "Step '{{step}}' sends documents out, but work can reach it with nobody having decided. Put a Decision step before it on every path, or turn off \"Needs an approval first\". A repeated Decision does not count."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {

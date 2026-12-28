@@ -821,7 +821,8 @@
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
       "invoice": "فاکتور",
-      "finance_document": "سند مالی"
+      "finance_document": "سند مالی",
+      "document_delivery": "ارسال سند"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",

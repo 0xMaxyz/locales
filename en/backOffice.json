@@ -821,7 +821,8 @@
       "notification": "Notification",
       "platform_notification": "Platform notice",
       "invoice": "Invoice",
-      "finance_document": "Finance document"
+      "finance_document": "Finance document",
+      "document_delivery": "Document delivery"
     },
     "filter": {
       "recipient": "Search by recipient",
