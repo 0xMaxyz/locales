@@ -213,7 +213,15 @@
         "roundStarted": "started",
         "gateResolved": "resolved gate on",
         "customerRevisionApplied": "applied customer revision",
-        "workflowRevisionMoved": "moved workflow version"
+        "workflowRevisionMoved": "moved workflow version",
+        "targetDate": "changed the target date",
+        "status": "changed the project status",
+        "owningUnitId": "changed the owning unit",
+        "customerId": "changed the customer",
+        "dueChanged": "changed the due date of",
+        "paused": "paused",
+        "resumed": "resumed",
+        "handedOver": "handed over"
       },
       "roundLabel": "Round {{round}}",
       "byActor": "— {{actor}}",
@@ -226,7 +234,10 @@
         "currentRound": "Current round",
         "none": "No workflow"
       },
-      "workflowRevision": "v{{from}} → v{{to}}"
+      "workflowRevision": "v{{from}} → v{{to}}",
+      "handedTo": "to {{person}}",
+      "span": "{{from}} → {{to}}",
+      "unset": "not set"
     },
     "description": "Description",
     "showDescription": "Show description",
