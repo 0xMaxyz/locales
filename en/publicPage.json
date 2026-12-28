@@ -45,7 +45,9 @@
     "invalid": "Some answers need a correction. See the fields marked in red.",
     "often": "That was too often. Wait a few minutes, then try again.",
     "failed": "It was not sent. Your answers are still here: check your connection, then try again.",
-    "signIn": "Please sign in again. Your answers are kept."
+    "signIn": "Please sign in again. Your answers are kept.",
+    "fileGone": "A file is no longer there. Remove it and add it again.",
+    "tooMany": "Five files at most can go with one form."
   },
   "signIn": {
     "title": "Sign in with a code",
@@ -100,7 +102,13 @@
     "until": "until {{date}}",
     "failed": "The file could not be fetched. Load the page again, then try once more.",
     "often": "Too many downloads. Wait a few minutes, then try again.",
-    "pages": "Pages"
+    "pages": "Pages",
+    "refused": {
+      "kind": "This kind of file is not accepted. Send a picture, a PDF, a Word, Excel or PowerPoint file without macros, or a text file.",
+      "size": "This file is too large. 10 MB is the most for one file.",
+      "often": "That was too often. Wait a few minutes, then try again.",
+      "failed": "The file was not uploaded. Check your connection, then try again."
+    }
   },
   "mine": {
     "title": "My requests",

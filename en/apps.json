@@ -217,7 +217,6 @@
       "app_workflow_invalid": "The workflow cannot run as it is. Open it in the designer to see what is missing.",
       "app_no_start_form": "The workflow has no form to send. Add one to its start, and publish it.",
       "app_needs_project": "This workflow needs a project, and a request has none.",
-      "app_asks_for_file": "The form asks for a file, which a request cannot carry yet. Take the file field out.",
       "tier_limit_exceeded": "Your plan has no room for another published workflow.",
       "failed": "The app was not saved. Try again."
     },
@@ -415,7 +414,8 @@
       "public_slug_taken": "Another app has this address already. Choose another one.",
       "public_dates": "The last day is before the day it opens.",
       "public_one_needs_sign_in": "One answer from each person needs people to sign in.",
-      "failed": "It did not work. Try again."
+      "failed": "It did not work. Try again.",
+      "public_file_needs_sign_in": "This app cannot be opened to anyone: its form asks for a file. Let people sign in with a code first."
     },
     "mails": "Mail to the sender",
     "receipt": "Say that the request came in",
