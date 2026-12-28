@@ -851,6 +851,9 @@
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
       "invoice": "فاکتور",
+      "visitor_receipt": "رسید درخواست عمومی",
+      "visitor_result": "نتیجهٔ درخواست عمومی",
+      "mail_server_test": "آزمایش سرور ایمیل",
       "finance_document": "سند مالی"
     },
     "filter": {
