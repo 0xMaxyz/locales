@@ -211,7 +211,15 @@
         "roundStarted": "شروع",
         "gateResolved": "تصمیم در مرحلهٔ تأیید وظیفهٔ",
         "customerRevisionApplied": "اعمال بازنگری مشتری",
-        "workflowRevisionMoved": "انتقال به نسخهٔ دیگری از گردش‌کار"
+        "workflowRevisionMoved": "انتقال به نسخهٔ دیگری از گردش‌کار",
+        "targetDate": "تغییر تاریخ پایان برنامه‌ریزی‌شده",
+        "status": "تغییر وضعیت پروژه",
+        "owningUnitId": "تغییر واحد مالک",
+        "customerId": "تغییر مشتری",
+        "dueChanged": "تغییر سررسید وظیفهٔ",
+        "paused": "توقف موقت وظیفهٔ",
+        "resumed": "ادامهٔ وظیفهٔ",
+        "handedOver": "واگذاری وظیفهٔ"
       },
       "roundLabel": "دور {{round}}",
       "byActor": "— {{actor}}",
@@ -224,7 +232,10 @@
         "currentRound": "دور جاری",
         "none": "بدون گردش‌کار"
       },
-      "workflowRevision": "نسخهٔ {{from}} ← نسخهٔ {{to}}"
+      "workflowRevision": "نسخهٔ {{from}} ← نسخهٔ {{to}}",
+      "handedTo": "به {{person}}",
+      "span": "{{from}} ← {{to}}",
+      "unset": "تعیین نشده"
     },
     "description": "توضیحات",
     "showDescription": "نمایش توضیحات",
