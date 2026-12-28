@@ -847,6 +847,7 @@
       "cancelRun": "Cancel tasks",
       "pauseRun": "Pause and resume work",
       "viewRunInspector": "View run inspector",
+      "managePublicApps": "Open apps to people outside",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
       "createProject": "Create projects",
