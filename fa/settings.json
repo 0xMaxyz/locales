@@ -535,7 +535,9 @@
       "seats": "کاربران",
       "unlimited": "نامحدود",
       "gb": "{{count}} گیگابایت",
-      "usedOf": "{{used}} از {{cap}}"
+      "usedOf": "{{used}} از {{cap}}",
+      "publicApps": "برنامک‌های عمومی باز",
+      "publicRequestsPerMonth": "درخواست بیرونی در ماه"
     },
     "interval": {
       "monthly": "پرداخت ماهانه",
@@ -589,7 +591,11 @@
         "monthly": "ماهی {{price}}",
         "annual": "سالی {{price}}",
         "custom": "{{price}}، با پرداخت توافقی"
-      }
+      },
+      "publicAppCount_one": "{{n}} برنامک عمومی هم‌زمان",
+      "publicAppCount_other": "{{n}} برنامک عمومی هم‌زمان",
+      "publicRequestCount_one": "{{n}} درخواست بیرونی در ماه",
+      "publicRequestCount_other": "{{n}} درخواست بیرونی در ماه"
     }
   },
   "referralCredits": {
