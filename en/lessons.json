@@ -1022,7 +1022,7 @@
           "see": "The selected steps are outlined."
         },
         {
-          "do": "Press {workflow:theta.add.phase} and name it “1. Prepare”.",
+          "do": "Press {workflow:theta.add.phase} and name it “Prepare”.",
           "see": "One box instead of three."
         },
         {
