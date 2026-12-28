@@ -673,7 +673,10 @@
         "lines": "Lines",
         "date": "Date",
         "reads": "What it reads",
-        "answers": "What it answers"
+        "answers": "What it answers",
+        "to": "To",
+        "subject": "Subject",
+        "requireApproval": "Needs an approval first"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
