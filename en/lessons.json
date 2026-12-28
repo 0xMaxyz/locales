@@ -155,7 +155,11 @@
         "reason": "The first and the last. Tara and Sam do the three between them."
       },
       "done": "You can now tell a task, a step and a workflow apart, and see whose turn it is.",
-      "next": "The first step is waiting for you. Next you fill it in."
+      "next": "The first step is waiting for you. Next you fill it in.",
+      "notYet": {
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "fill-step": {
       "title": "Fill in your step",
@@ -182,7 +186,12 @@
         }
       ],
       "done": "Your answers are kept as a draft. The step is still yours, and nobody else has seen anything yet.",
-      "next": "The form also asks for the supplier’s quote. Next you add a file, and get it wrong on purpose."
+      "next": "The form also asks for the supplier’s quote. Next you add a file, and get it wrong on purpose.",
+      "notYet": {
+        "submitted": "the step is already submitted. Take it back first.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "fix-file": {
       "title": "Add a file, and fix a wrong one",
@@ -217,7 +226,13 @@
         }
       ],
       "done": "You added a wrong file, removed it and put the right one in. Nobody saw the mistake.",
-      "next": "The step is complete, but it is still with you. Next you pass it on."
+      "next": "The step is complete, but it is still with you. Next you pass it on.",
+      "notYet": {
+        "wrongFile": "the lunch menu is still in the form.",
+        "submitted": "the step is already submitted. Take it back first.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "submit-take-back": {
       "title": "Submit, and take it back",
@@ -230,7 +245,7 @@
         },
         {
           "do": "Press {work:detail.takeBack.open} and write a reason, such as “Wrong quantity”.",
-          "see": "The step is yours again, with your answers in it. Tara is told."
+          "see": "The step is yours again, with your answers in it. Tara sees that you took it back."
         },
         {
           "do": "Change the quantity to 10 and submit again.",
@@ -252,7 +267,11 @@
         }
       ],
       "done": "You handed the work on, changed your mind and handed it on again. Both reasons are written in the record.",
-      "next": "Tara is checking your request. There may be a question for you, so stay near."
+      "next": "Tara is checking your request. There may be a question for you, so stay near.",
+      "notYet": {
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "work-comes-back": {
       "title": "When work comes back to you",
@@ -280,10 +299,19 @@
         {
           "q": "Do I have to add the file again?",
           "a": "No. The file is still in the form."
+        },
+        {
+          "q": "I don’t see {work:theta.record}",
+          "a": "You are in Easy mode, which leaves it out. Press {home:easyTask.openPro} on the task."
         }
       ],
       "done": "The work came back, you read why, fixed one thing and sent it on.",
-      "next": "Now Sam has a question before approving. Next you answer it."
+      "next": "Now Sam has a question before approving. Next you answer it.",
+      "notYet": {
+        "yourStep": "your first step is waiting for you.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "comments": {
       "title": "Talk about the work",
@@ -323,7 +351,12 @@
         "reason": "Eduba tells a person only when you name them with @ or reply to them. A plain comment notifies nobody."
       },
       "done": "You answered on the task itself, and the purchase was approved because of it.",
-      "next": "Tara has ordered the steel and it has just arrived. Next, you decide whether to accept it."
+      "next": "Tara has ordered the steel and it has just arrived. Next, you decide whether to accept it.",
+      "notYet": {
+        "yourStep": "your first step is waiting for you.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "decide-send-back": {
       "title": "Decide, or send it back",
@@ -335,18 +368,18 @@
           "see": "One sheet is missing."
         },
         {
-          "do": "Press {work:detail.sendBack.open}, choose Tara and write the reason.",
+          "do": "Press {work:detail.sendBack.open}, choose “Order the steel” and write the reason.",
           "see": "Tara gets the missing sheet, and the step returns to you."
         },
         {
-          "do": "Now everything is there. Press “Accept the delivery”, then once more to confirm.",
+          "do": "Now everything is there. Press {work:detail.outcome.accept_the_delivery}, then once more to confirm.",
           "see": "The task is finished."
         }
       ],
       "stuck": [
         {
           "q": "I refused it by mistake",
-          "a": "That ended the task, and a finished task can’t be reopened. Press {help:lessons.restart} to do this chapter’s task again."
+          "a": "That ended the task, and a finished task can’t be reopened. Press {lessons:stuck.restart} to do this chapter’s task again."
         },
         {
           "q": "It asks me to write something",
@@ -354,7 +387,15 @@
         }
       ],
       "done": "You sent work back once and accepted it once, and you know when to use which.",
-      "next": "The task is closed. Where did it go, and who did what? That is the last lesson of this chapter."
+      "next": "The task is closed. Where did it go, and who did what? That is the last lesson of this chapter.",
+      "notYet": {
+        "acceptedAtOnce": "the delivery was accepted with a sheet missing. Start this lesson again to try the return.",
+        "refused": "the delivery was refused, and that ended the task. Start this lesson again.",
+        "yourStep": "your first step is waiting for you.",
+        "samAsks": "Sam is waiting for your answer in the discussion.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "after-finish": {
       "title": "Look back at finished work",
@@ -378,6 +419,10 @@
         {
           "q": "I did one step in someone else’s task",
           "a": "Eduba has no list of those yet. Open the task from its project, a link or a notification."
+        },
+        {
+          "q": "I don’t see {work:theta.record}",
+          "a": "You are in Easy mode, which leaves it out. Press {home:easyTask.openPro} on the task."
         }
       ],
       "question": {
@@ -390,7 +435,12 @@
         "reason": "Sam, after reading your answer. The record shows both."
       },
       "done": "Your first task is finished: asked, fixed, returned, discussed, decided and recorded.",
-      "next": "You know how one task works. The next chapter is about finding your way when you have twenty."
+      "next": "You know how one task works. The next chapter is about finding your way when you have twenty.",
+      "notYet": {
+        "noEnd": "the task is not finished yet.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "my-work": {
       "title": "All your work in one list",

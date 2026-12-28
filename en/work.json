@@ -287,7 +287,9 @@
       "skipped": "Skipped",
       "retry": "Retry",
       "abandon": "Abandon",
-      "returned": "Returned"
+      "returned": "Returned",
+      "accept_the_delivery": "Accept the delivery",
+      "refuse_the_delivery": "Refuse the delivery"
     },
     "comment": "Note for the next step",
     "commentPlaceholder": "Add a note for the next reviewer…",
