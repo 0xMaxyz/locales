@@ -847,6 +847,7 @@
       "invite_resend": "دعوت (ارسال مجدد)",
       "password_reset": "بازنشانی رمز عبور",
       "magic_link": "لینک ورود",
+      "visitor_code": "کد ورود به صفحهٔ عمومی",
       "notification": "اعلان",
       "platform_notification": "اعلان مدیریت پلتفرم",
       "invoice": "فاکتور",
