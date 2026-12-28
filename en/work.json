@@ -814,7 +814,12 @@
     "handedOver": "Handed over",
     "handOverFailed": "Not handed over",
     "pausedStep": "Paused:",
-    "waitingStep": "Waiting to be sent:"
+    "waitingStep": "Waiting to be sent:",
+    "manage": {
+      "due": "Due {{date}}",
+      "pause": "Pause",
+      "cancel": "Cancel work"
+    }
   },
   "confirm": {
     "armed": "Confirm?"
