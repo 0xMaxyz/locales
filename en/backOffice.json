@@ -365,6 +365,35 @@
       "cancel": "Cancel",
       "error": "The limits were not saved. Try again.",
       "loadError": "The limits could not be loaded."
+    },
+    "publicPages": {
+      "title": "Open to the outside",
+      "page": "Page",
+      "who": "Who may open it",
+      "reports": "Reports",
+      "action": "Action",
+      "entry": {
+        "anyone": "Anyone with the link",
+        "code": "Anyone who signs in with a code",
+        "listed": "Only people on the list"
+      },
+      "off": "Off now",
+      "stopped": "Switched off by a platform admin",
+      "stop": "Switch off…",
+      "allow": "Allow again",
+      "stopTitle": "Switch off {{name}}?",
+      "stopBody": "The page closes now. The administrators of the workspace are told why, and cannot open it again until you allow it.",
+      "reason": "Reason, as they will read it",
+      "stopConfirm": "Switch off",
+      "cancel": "Cancel",
+      "error": "Nothing was changed. Try again.",
+      "loadError": "The public pages could not be loaded.",
+      "kind": {
+        "secrets": "Asks for passwords or card numbers",
+        "pretends": "Pretends to be somebody else",
+        "offensive": "Offensive",
+        "other": "Something else"
+      }
     }
   },
   "tenantForm": {
@@ -820,9 +849,13 @@
       "invite_resend": "Invite (resent)",
       "password_reset": "Password reset",
       "magic_link": "Sign-in link",
+      "visitor_code": "Code for a public page",
       "notification": "Notification",
       "platform_notification": "Platform notice",
       "invoice": "Invoice",
+      "visitor_receipt": "Receipt of a public request",
+      "visitor_result": "Result of a public request",
+      "mail_server_test": "Test of a mail server",
       "finance_document": "Finance document"
     },
     "filter": {
@@ -1577,6 +1610,7 @@
       "FX_RATE_ENABLED": "Live dollar rate",
       "EMAIL_LOG_RETENTION_DAYS": "Days to keep the e-mail log",
       "PUBLIC_REQUESTS_PER_MONTH": "Requests from outside a month",
+      "PUBLIC_REQUESTS_PER_DAY_PER_APP": "Requests from outside a day for one app",
       "SMS_CODES_PER_MONTH": "Codes by SMS a month"
     },
     "help": {
@@ -1595,6 +1629,7 @@
       "FX_RATE_ENABLED": "Reads the dollar to rial price from Nobitex.",
       "EMAIL_LOG_RETENTION_DAYS": "Older rows are deleted each day.",
       "PUBLIC_REQUESTS_PER_MONTH": "For each Professional workspace, unless its plan or the workspace has its own number. At this number a public page takes no more answers until the next month.",
+      "PUBLIC_REQUESTS_PER_DAY_PER_APP": "At this number the link pauses and the owner of the app is told.",
       "SMS_CODES_PER_MONTH": "For each Professional workspace, unless its plan or the workspace has its own number. Then sign-in codes go by email only."
     },
     "lower": {
