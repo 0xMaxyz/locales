@@ -118,6 +118,11 @@
       "title": "Work with AI",
       "intro": "An assistant that reads quickly and is sometimes wrong. These lessons show where it helps and where you stay in charge.",
       "forWho": "Only where the workspace has the AI feature"
+    },
+    "outside": {
+      "title": "Open an app to people outside",
+      "intro": "Blue Pump has its brackets. Now its people want to tell you when a part is wrong, and to fetch their papers themselves. None of them has an account in Eduba.",
+      "forWho": "People who manage public apps, where the plan has them"
     }
   },
   "course": {
@@ -1346,6 +1351,164 @@
       ],
       "done": "AI reads, a person confirms, and the work goes on even when AI is silent.",
       "next": "That was the last lesson. New ones appear here when Eduba learns something new."
+    },
+    "open-outside": {
+      "title": "Open an app to people outside",
+      "what": "A public app has a page of its own with an address. Whoever opens it is a visitor: they have no account, and see the form and your company’s name, never your colleagues or your workflow.",
+      "why": "A complaint by phone lives in one person’s memory. Sent through a page, it has a number, a photo and somebody who must answer it.",
+      "steps": [
+        {
+          "do": "Open {common:nav.appsManage} under {common:nav.apps} and add the ready-made app {apps:make.readyMade.issue}. Look at its form, then press {apps:make.publish}.",
+          "see": "The app is live, but still closed to people outside."
+        },
+        {
+          "do": "Open {apps:tabs.share}. Choose {apps:share.entry.code}, write two sentences under {apps:share.text.privacy} and press {apps:make.save}.",
+          "see": "The code is how you know who wrote. The notice tells them what you do with their answers."
+        },
+        {
+          "do": "Turn on {apps:share.toOpen}.",
+          "see": "The badge says {apps:outside.open}, with the address beside it."
+        },
+        {
+          "do": "Copy the address and open it in a private window of your browser. Sign in with an email address of your own that is not your work address, and report a loose bracket.",
+          "see": "You get a number. That is all a visitor hears for now."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "Is this practice?",
+          "a": "No, the page is real, and anybody with the address can open it. Don’t give the address to anyone. You close the page in the last lesson of this chapter."
+        },
+        {
+          "q": "I can’t turn it on",
+          "a": "The message on that page says why. Most often the app is not published yet, or the plan has no more public apps: then close another one first."
+        },
+        {
+          "q": "The code does not arrive",
+          "a": "Look in the spam folder, wait a minute and press {publicPage:signIn.again}."
+        }
+      ],
+      "done": "Somebody without an account has sent you a request, and you know which address it came from.",
+      "next": "Keep the private window open. Next, you give that visitor a file."
+    },
+    "hand-out-files": {
+      "title": "Hand out files",
+      "what": "The same page can offer files. Each file is for everyone who may open the app or for the people you name, and you see who has fetched it.",
+      "why": "An attachment that you sent last month can’t be corrected. A file on the page can: put a new version there, and the next person gets the right one.",
+      "steps": [
+        {
+          "do": "Open {common:nav.appsManage}, choose {apps:manage.edit} in the menu of the app, tick {apps:make.offer.hasFiles} and save.",
+          "see": "The app has a new page, {apps:tabs.files}."
+        },
+        {
+          "do": "Press {apps:files.add} there and choose the practice file “Delivery note”. Under {apps:files.who} choose {apps:files.addresses} and write the address you signed in with.",
+          "see": "Any other visitor does not even see that this file exists."
+        },
+        {
+          "do": "Load the page in the private window again and download the file.",
+          "see": "Back on {apps:tabs.files}, look at {apps:files.fetched}: your visitor is counted."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can only choose {apps:files.everyoneList}",
+          "a": "Visitors of this app do not sign in, so Eduba can’t tell one from another. Choose {apps:share.entry.code} on {apps:tabs.share} first."
+        },
+        {
+          "q": "The visitor does not see the file",
+          "a": "Compare the address letter by letter with the one they signed in with, and look at the last day of the file."
+        }
+      ],
+      "question": {
+        "q": "The note has a mistake, and two people have it already. What do you do?",
+        "options": [
+          "Withdraw it and add another file",
+          "Send them a mail with the right file",
+          "Choose “New version” in the menu of the file"
+        ],
+        "reason": "The file keeps its place and its readers, and the list shows who still has the old version."
+      },
+      "done": "One person fetched one file, and you can prove it.",
+      "next": "The page works in both directions now. Next, read what came in."
+    },
+    "read-outside": {
+      "title": "Read what came in",
+      "what": "What a visitor sends is a request like any other, with a number, steps and a result. Instead of a colleague, it says {apps:outside.from}, with the address if they signed in.",
+      "why": "The person outside can’t walk over to your desk. The page is all they have, so know what it tells them.",
+      "steps": [
+        {
+          "do": "Open {apps:tabs.answers} of the app.",
+          "see": "One line for each request and one column for each question."
+        },
+        {
+          "do": "Press {apps:table.filter} and choose {apps:outside.from} under {apps:table.sender}.",
+          "see": "Only what visitors sent. {apps:table.csv} saves the same rows as a file."
+        },
+        {
+          "do": "Open your report, read it and look at who has it now.",
+          "see": "Whoever has it decides in {inbox:title}, as with a request of a colleague."
+        },
+        {
+          "do": "In the private window, open {publicPage:mine.see}.",
+          "see": "The visitor sees where the request stands, and no names."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "I can’t decide on my own report",
+          "a": "If you signed in with your work address, Eduba knows that it is you, and nobody decides on their own request."
+        },
+        {
+          "q": "Can I send it back for a correction?",
+          "a": "Not to somebody outside. Approve it or reject it, and they can send a new one."
+        }
+      ],
+      "question": {
+        "q": "You reject a visitor’s report and write why. What do they read?",
+        "options": [
+          "The result only",
+          "Your reason and your name",
+          "Your reason, without your name"
+        ],
+        "reason": "Your reason is for colleagues. What visitors should read, you write once on {apps:tabs.share}, under {apps:share.text.rejected}."
+      },
+      "done": "You know both sides of the page: what you read, and what they do.",
+      "next": "One thing is left: who may come in, and how you close the door."
+    },
+    "visitors-close": {
+      "title": "Look after visitors, and close the page",
+      "what": "{apps:tabs.visitors} shows who may sign in and who has. You can shut somebody out, and an administrator can erase what a person sent.",
+      "why": "You keep other people’s data now. Someone will ask you to delete theirs, and an open page that nobody watches collects more every day.",
+      "steps": [
+        {
+          "do": "Open {apps:tabs.visitors} and find your own address under {apps:visitors.signedIn}. Choose {apps:visitors.block} in its menu.",
+          "see": "Load the page in the private window: you are signed out."
+        },
+        {
+          "do": "Choose {apps:visitors.unblock}. If you are an administrator, choose {apps:visitors.erase} instead and read what it deletes before you confirm.",
+          "see": "After erasing, the request stays with its number and result, and the person and the answers are gone."
+        },
+        {
+          "do": "Open {apps:tabs.share} and turn {apps:share.toOpen} off.",
+          "see": "{apps:outside.closed}. Visitors read that the page is not available."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "There is no {apps:visitors.erase} in the menu",
+          "a": "Only somebody who manages members has it, because it can’t be undone."
+        },
+        {
+          "q": "Must I delete old answers by hand?",
+          "a": "No. On {apps:tabs.share}, set {apps:share.keep} to a number of months, and Eduba does it."
+        },
+        {
+          "q": "I don’t need the app any more",
+          "a": "Choose {apps:manage.archive} in its menu under {common:nav.appsManage}."
+        }
+      ],
+      "done": "You opened a page to the world, looked after the people who came, and closed it again.",
+      "next": "When you open one for real, choose {apps:share.entry.listed} if you know who should come."
     }
   }
 }
