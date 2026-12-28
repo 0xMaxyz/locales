@@ -129,7 +129,9 @@
     "error": "Could not create the project. Please try again.",
     "errorForbidden": "You don't have permission to create projects. Ask an administrator for access.",
     "managerLabel": "Manager",
-    "managerClear": "Clear"
+    "managerClear": "Clear",
+    "startFormInvalid": "Some answers are not valid. Check the form and try again.",
+    "startFileGone": "A file is no longer there. Remove it and add it again."
   },
   "detail": {
     "breadcrumb": "Breadcrumb",
