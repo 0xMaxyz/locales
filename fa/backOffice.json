@@ -37,7 +37,8 @@
     "refunds": "بازپرداخت‌ها",
     "refundsWaitingCount_one": "یک درخواست در انتظار",
     "refundsWaitingCount_other": "{{count}} درخواست در انتظار",
-    "aiEndpoints": "درگاه‌های هوش مصنوعی"
+    "aiEndpoints": "درگاه‌های هوش مصنوعی",
+    "costCalculator": "محاسبهٔ هزینه"
   },
   "plans": {
     "title": "فهرست طرح‌ها",
@@ -1744,6 +1745,135 @@
       "approved": "تأیید شده",
       "rejected": "رد شده",
       "revoked": "لغو شده"
+    }
+  },
+  "costs": {
+    "tabs": {
+      "items": "اقلام هزینه"
+    },
+    "unknown": "هنوز مشخص نیست",
+    "period": "ماه",
+    "add": "افزودن هزینه",
+    "addConfirm": "افزودن",
+    "newTitle": "هزینهٔ جدید",
+    "edit": "ویرایش",
+    "editItem": "ویرایش {{name}}",
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "retire": "کنار گذاشتن…",
+    "excluded": "خارج از محاسبه",
+    "total": "جمع",
+    "bill": "فاکتور",
+    "billRef": "فاکتور {{ref}}",
+    "estimate": "برآورد",
+    "month": "یک ماه",
+    "year": "یک سال",
+    "months_one": "{{count}} ماه",
+    "months_other": "{{count}} ماه",
+    "perServer": "{{amount}} برای هر سرور",
+    "percentOfItems_one": "{{percent}} از {{count}} مورد",
+    "percentOfItems_other": "{{percent}} از {{count}} مورد",
+    "percentOfPrice": "{{percent}} از قیمت فروش",
+    "splitTip": "زیرساخت مشترک همیشه بر اساس وزن طرح‌ها تقسیم می‌شود.",
+    "loadError": "اقلام هزینه بارگذاری نشد. لطفاً دوباره تلاش کنید.",
+    "col": {
+      "item": "عنوان",
+      "scope": "برای",
+      "amount": "مبلغ",
+      "covers": "دوره",
+      "split": "مبنای تقسیم",
+      "monthly": "دلار در ماه"
+    },
+    "category": {
+      "infrastructure": "زیرساخت",
+      "support": "پشتیبانی",
+      "accounts": "اشتراک‌ها و خدمات",
+      "overhead": "هزینه‌های سربار"
+    },
+    "scope": {
+      "all": "همهٔ فضاهای کاری پولی",
+      "servers": "فضاهای کاری روی سرور مشترک",
+      "workspace": "یک فضای کاری"
+    },
+    "split": {
+      "weight": "وزن طرح",
+      "equal": "سهم مساوی",
+      "own": "وزن‌های جدا",
+      "none": "بدون تقسیم",
+      "price": "قیمت فروش"
+    },
+    "kind": {
+      "fixed": "مبلغ",
+      "quantity": "تعداد × هزینهٔ واحد",
+      "percent": "درصد"
+    },
+    "percentOfChoice": {
+      "items": "هزینه‌های انتخابی",
+      "price": "قیمت فروش"
+    },
+    "field": {
+      "name": "عنوان",
+      "category": "دسته",
+      "kind": "نوع",
+      "scope": "برای",
+      "amount": "مبلغ به دلار",
+      "unitCost": "هزینهٔ واحد به دلار",
+      "serverPrice": "هزینهٔ ماهانهٔ هر سرور به دلار",
+      "quantity": "تعداد",
+      "covers": "این مبلغ برای",
+      "percent": "درصد",
+      "percentOf": "درصد از",
+      "source": "منبع",
+      "billNumber": "شمارهٔ فاکتور",
+      "billDate": "تاریخ فاکتور",
+      "split": "مبنای تقسیم",
+      "counted": "در محاسبه بیاید",
+      "excludedReason": "دلیل خارج ماندن از محاسبه"
+    },
+    "invalid": {
+      "name": "عنوان را وارد کنید.",
+      "amount": "مبلغی از صفر به بالا و حداکثر با ۶ رقم اعشار وارد کنید.",
+      "quantity": "عددی از صفر به بالا و حداکثر با ۶ رقم اعشار وارد کنید.",
+      "percent": "درصدی بین ۰ تا ۱۰۰ و حداکثر با ۴ رقم اعشار وارد کنید.",
+      "weights": "وزن‌ها باید بیشتر از صفر باشند.",
+      "excludedReason": "دلیل را وارد کنید."
+    },
+    "errors": {
+      "save": "چیزی تغییر نکرد. لطفاً دوباره تلاش کنید.",
+      "retired": "شخص دیگری این هزینه را کنار گذاشته است.",
+      "percentOfPercent": "نمی‌توان از یک درصد، درصد دیگری گرفت.",
+      "baseScope": "درصد و هزینه‌هایی که از آن‌ها گرفته می‌شود باید برای فضاهای کاری یکسانی باشند."
+    },
+    "toast": {
+      "added": "{{name}} افزوده شد.",
+      "saved": "{{name}} ذخیره شد.",
+      "retired": "{{name}} کنار گذاشته شد."
+    },
+    "retireConfirm": {
+      "title": "{{name}} کنار گذاشته شود؟",
+      "body": "از {{month}} به بعد دیگر حساب نمی‌شود. ماه‌های قبل و محاسبه‌های ذخیره‌شده آن را نگه می‌دارند.",
+      "confirm": "کنار گذاشتن"
+    },
+    "common": {
+      "shared_servers": "سرورهای مشترک",
+      "dedicated_server": "سرور اختصاصی",
+      "backup_server": "سرور دوم پشتیبان‌گیری",
+      "storage_traffic": "فضای ذخیره‌سازی و ترافیک",
+      "domain_dns": "دامنه و DNS",
+      "support_hours": "ساعت کار پشتیبانی",
+      "on_call": "آماده‌باش",
+      "release_work": "کار انتشار نسخه‌ها",
+      "restore_drills": "تمرین بازیابی",
+      "paid_accounts": "حساب‌های پولی",
+      "software_seats": "مجوزهای نرم‌افزار",
+      "sms_email": "پیامک و ایمیل",
+      "operator_ai": "هوش مصنوعی به هزینهٔ Eduba",
+      "payment_gateway": "درگاه پرداخت",
+      "salaries": "حقوق",
+      "office": "دفتر کار",
+      "development": "توسعهٔ محصول",
+      "legal_accounting": "امور حقوقی و حسابداری",
+      "operator_tax": "مالیات‌هایی که Eduba می‌پردازد"
     }
   }
 }
