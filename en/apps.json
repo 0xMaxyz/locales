@@ -52,7 +52,8 @@
     "number": "Number",
     "nowWith": "Now with",
     "see": "See my request",
-    "back": "Back to apps"
+    "back": "Back to apps",
+    "fileGone": "A file is no longer there. Remove it and add it again."
   },
   "request": {
     "yours": "Your answers",
