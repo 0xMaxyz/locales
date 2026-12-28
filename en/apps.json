@@ -18,7 +18,8 @@
     "people": "People outside",
     "whenPublished": "Open it to people outside when this app is published",
     "change": "Change on the Share page",
-    "notOpened": "The app is saved, but it is not open to people outside. {{why}}"
+    "notOpened": "The app is saved, but it is not open to people outside. {{why}}",
+    "somebody": "Somebody outside"
   },
   "mine": {
     "title": "My requests",
@@ -205,7 +206,8 @@
       "approver": "Choose who approves.",
       "audience": "Choose at least one role or group.",
       "offers": "Choose at least one.",
-      "slug": "3 to 40 small Latin letters, digits and hyphens."
+      "slug": "3 to 40 small Latin letters, digits and hyphens.",
+      "manager": "People outside have no manager. Choose a role or a person."
     },
     "error": {
       "app_prefix_taken": "Another app's numbers already start with that. Choose another start.",
@@ -229,7 +231,8 @@
     "offer": {
       "hasForm": "A form people send",
       "hasFiles": "Files people fetch"
-    }
+    },
+    "decidesOutside": "Approves or rejects"
   },
   "table": {
     "title": "Requests",
@@ -373,7 +376,10 @@
       "intro": "Under the title",
       "thanks": "After sending",
       "closed": "While it is closed",
-      "privacy": "Privacy notice"
+      "privacy": "Privacy notice",
+      "approved": "When it is approved",
+      "rejected": "When it is rejected",
+      "done": "When it is done"
     },
     "more": "More",
     "searchable": "Search engines may list it",
@@ -408,6 +414,14 @@
       "public_dates": "The last day is before the day it opens.",
       "public_one_needs_sign_in": "One answer from each person needs people to sign in.",
       "failed": "It did not work. Try again."
+    },
+    "mails": "Mail to the sender",
+    "receipt": "Say that the request came in",
+    "result": "Say what the result is",
+    "usual": {
+      "approved": "Your request was approved.",
+      "rejected": "Your request was not approved.",
+      "done": "Your request is done."
     }
   },
   "visitors": {
