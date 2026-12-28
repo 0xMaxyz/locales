@@ -1749,6 +1749,7 @@
   },
   "costs": {
     "tabs": {
+      "plans": "Plans",
       "items": "Cost items"
     },
     "unknown": "Not known yet",
@@ -1842,12 +1843,18 @@
       "save": "Nothing was changed. Please try again.",
       "retired": "Somebody else has retired this cost.",
       "percentOfPercent": "A percentage cannot be taken of another percentage.",
-      "baseScope": "A percentage and the costs it is taken of must be for the same workspaces."
+      "baseScope": "A percentage and the costs it is taken of must be for the same workspaces.",
+      "scenarioChanged": "Somebody else changed this scenario in the meantime.",
+      "reason": "A price below its floor needs a reason.",
+      "fields": "Correct the marked fields to see the figures.",
+      "figures": "The figures could not be computed. Please try again."
     },
     "toast": {
       "added": "{{name}} added.",
       "saved": "{{name}} saved.",
-      "retired": "{{name}} retired."
+      "retired": "{{name}} retired.",
+      "scenarioSaved": "Draft saved.",
+      "scenarioCopied": "Scenario copied."
     },
     "retireConfirm": {
       "title": "Retire {{name}}?",
@@ -1874,6 +1881,86 @@
       "development": "Development",
       "legal_accounting": "Legal and accounting",
       "operator_tax": "Taxes that Eduba pays"
+    },
+    "servers_one": "{{count}} × {{amount}}",
+    "servers_other": "{{count}} × {{amount}}",
+    "close": "Close",
+    "openItems": "Open cost items",
+    "draft": "Draft",
+    "unsaved": "Not saved",
+    "saveDraft": "Save draft",
+    "copyScenario": "Copy scenario",
+    "copy": "Copy",
+    "copyName": "{{name}} (copy)",
+    "scenario": "Scenario",
+    "scenarioName": "{{month}}, {{basis}}",
+    "basisLabel": "Basis",
+    "basis": {
+      "forecast": "Forecast",
+      "current": "Current"
+    },
+    "currentNumbers": "Use current numbers",
+    "currentNumbersTip": "Fills in how many customers each plan has now, and the workspaces that do not pay",
+    "placesPerServer": "Places on one server",
+    "placesPerServerTip": "How many ordinary customers fit on it",
+    "unpaidPlaces": "Places for non-paying workspaces",
+    "unpaidPlacesTip": "Trial, free, read-only and suspended",
+    "strip": {
+      "paying": "Paying customers",
+      "taken": "Places taken",
+      "servers": "Servers needed",
+      "free": "Free places",
+      "bill": "Server bill a month"
+    },
+    "figure": "Figure",
+    "weight": "Weight",
+    "weightTip": "How much of a shared bill one customer carries, compared with the other plans",
+    "places": "Places per customer",
+    "placesTip": "Room one customer takes on a server: 1 for an ordinary customer, more for a larger one",
+    "oneCustomer": "Cost of one customer a month",
+    "beforeFee": "Cost before the sales fee",
+    "fee": "Fee on the selling price",
+    "floor": "Floor",
+    "floorTip": "The lowest price that covers the cost",
+    "priceBeforeVat": "Price before VAT",
+    "inCatalog": "In the catalog",
+    "asAgreed": "As agreed",
+    "targetMargin": "Target margin",
+    "percentSign": "%",
+    "priceAtMargin": "Price at that margin",
+    "yourPrice": "Your price",
+    "aboveFloor": "Above or below the floor",
+    "margin": "Margin",
+    "otherCurrency": "In {{currency}}",
+    "otherCurrencyTip": "The calculator works in US dollars, so this plan has no floor here.",
+    "belowFloor": "Your price for {{plan}} is {{amount}} below its floor.",
+    "reason": "Reason",
+    "reasonNeeded": "Write a reason to save this price.",
+    "noPriceFee": "No fee depends on the selling price",
+    "loadNew": "Load the new values",
+    "missing": {
+      "bills": "Enter the figures of these costs: {{names}}.",
+      "placesPerServer": "Enter the places on one server.",
+      "unpaidPlaces": "Enter the places for non-paying workspaces.",
+      "payingCount": "Enter the paying customers of {{names}}.",
+      "weight": "Enter the weight of {{names}}.",
+      "places": "Enter the places per customer of {{names}}.",
+      "priceFee": "Add the fee on the selling price to the costs, or confirm that there is none.",
+      "population": "{{names}} has no paying customer, so it has no floor.",
+      "feeTooHigh": "The fees on the selling price add up to 100% or more, so no price covers the cost.",
+      "marginTooHigh": "No price leaves that target margin after the fee on the selling price."
+    },
+    "breakdown": {
+      "title": "{{category}} for one {{plan}} customer",
+      "sharedBy": "Shared by",
+      "share": "Share",
+      "one": "One customer",
+      "of": "{{part}} of {{whole}}"
+    },
+    "leave": {
+      "title": "Leave without saving?",
+      "body": "What you typed in this scenario will be lost.",
+      "confirm": "Leave"
     }
   }
 }
