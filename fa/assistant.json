@@ -2,12 +2,15 @@
   "proposal": {
     "title": {
       "create_project": "آمادهٔ ساخت پروژه",
+      "report_problem": "آمادهٔ گزارش یک مشکل",
       "default": "آمادهٔ اعمال تغییر"
     },
     "action": {
       "create_project": "ساخت پروژه",
+      "report_problem": "ارسال گزارش",
       "default": "تأیید"
     },
+    "openForm": "باز کردن فرم",
     "fields": {
       "name": "نام",
       "customer": "مشتری",
