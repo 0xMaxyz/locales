@@ -1751,7 +1751,8 @@
     "tabs": {
       "plans": "Plans",
       "workspace": "Enterprise workspace",
-      "items": "Cost items"
+      "items": "Cost items",
+      "currency": "Display currency"
     },
     "unknown": "Not known yet",
     "period": "Month",
@@ -1990,6 +1991,37 @@
       "noTerms": "This workspace has no plan yet.",
       "otherCurrency": "This contract is in {{currency}}, so its price is not compared with the floor."
     },
-    "openPlans": "Open Plans"
+    "openPlans": "Open Plans",
+    "currency": {
+      "loadError": "The display currency could not be loaded. Please try again.",
+      "choice": "Country and currency",
+      "basisLabel": "Country of",
+      "basis": {
+        "registration": "Registration",
+        "residence": "Residence"
+      },
+      "country": "Country",
+      "chooseCountry": "Choose a country",
+      "shownIn": "Prices shown in",
+      "toman": "Toman",
+      "preview": "What the customer sees",
+      "beforeVat": ", before VAT",
+      "inToman": "{{amount}} Toman",
+      "inUsd": "Price in USD",
+      "priceIn": "Price in {{currency}}",
+      "market": "Market rate",
+      "nobitex": "Nobitex, {{time}}",
+      "state": {
+        "live": "Live",
+        "last_live": "Last live rate"
+      },
+      "added": "Added to the rate",
+      "addedTip": "Set on the Payments page",
+      "used": "Rate used for one dollar",
+      "noRate": "There is no approved exchange rate for {{currency}}.",
+      "oldRate": "There is no exchange rate that is recent enough.",
+      "ownTerms": "The contract of this workspace is in {{currency}}, so its price stays in that currency.",
+      "saved": "Display currency of {{name}} saved."
+    }
   }
 }
