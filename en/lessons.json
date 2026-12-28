@@ -136,7 +136,7 @@
     "fill-step": {
       "title": "Fill in your step",
       "what": "Most steps have a form: the questions that the next person needs answered. A red star marks an answer that must be there.",
-      "why": "Work gets interrupted. Eduba does not save your typing by itself, so you need to know how to put a half-filled form aside.",
+      "why": "Work gets interrupted. Eduba does not save your typing by itself, so you need to know how to put a half-filled form aside. Only a form with several pages is saved each time you go to another page.",
       "steps": [
         {
           "do": "Write what you need: “Steel sheet, 10 mm”. Set the quantity to 8 and choose a date.",
@@ -1177,12 +1177,16 @@
     },
     "ask-rira": {
       "title": "Ask Rira",
-      "what": "Rira answers questions about using Eduba, with links to the guide. Rira does not see your task list and does not do steps for you.",
+      "what": "Rira tells you what is most urgent for you, finds tasks and projects, and answers questions about using Eduba. Rira does not do your steps for you.",
       "why": "Asking takes five seconds, looking takes five minutes. Checking the answer is still your job.",
       "steps": [
         {
           "do": "Press {assistant:chat.open} at the top. Read where your text is sent.",
           "see": "The name of the service that answers."
+        },
+        {
+          "do": "Ask: “What is most urgent for me?”",
+          "see": "Your open work, the most pressing first, with links."
         },
         {
           "do": "Ask: “How do I take back a step?”",
