@@ -1240,6 +1240,7 @@
       "keyHint": "Encrypted at rest and never shown again. Used server-side only.",
       "ollamaBaseUrl": "Ollama base URL",
       "ollamaHint": "Your own Ollama endpoint — no key required; data stays in your network.",
+      "ollamaPublicHint": "The public https address of your own Ollama server. It takes no key, so limit who can reach it.",
       "ollamaRequired": "A base URL is required for an Ollama model.",
       "modelCustom": "Custom model…",
       "endpointFixed": "Endpoint: {{url}}",
@@ -2092,6 +2093,15 @@
     "decline": "No thanks",
     "adminsTitle": "What workspace admins can see",
     "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either.",
+    "riraMemory": {
+      "title": "What Rira remembers",
+      "body": "Only you can read this. Rira sends it to the AI provider with your messages.",
+      "label": "Rira's memory of you",
+      "save": "Save",
+      "reset": "Reset",
+      "saved": "Saved.",
+      "error": "That did not work. Try again."
+    },
     "myData": {
       "title": "My data",
       "label": "A copy of my data",
