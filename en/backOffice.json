@@ -1903,7 +1903,8 @@
       "retired": "{{name}} retired.",
       "scenarioSaved": "Draft saved.",
       "scenarioCopied": "Scenario copied.",
-      "estimateSaved": "Estimate saved."
+      "estimateSaved": "Estimate saved.",
+      "applied": "{{plan}} now costs {{price}}. The estimate is saved."
     },
     "retireConfirm": {
       "title": "Retire {{name}}?",
@@ -2110,6 +2111,28 @@
       "noPrice": "No price kept",
       "notSold": "No longer sold",
       "per": "{{amount}} {{per}}"
+    },
+    "apply": {
+      "button": "Apply to plan…",
+      "title": "Change the price in the catalog?",
+      "code": "Code",
+      "catalog": "{{visibility}}, {{status}}, {{per}}",
+      "now": "Price now",
+      "new": "New price",
+      "public": "The price on the public pricing page changes now.",
+      "keep_one": "The workspace on this plan keeps the price it has.",
+      "keep_other": "The {{count}} workspaces on this plan keep the price they have.",
+      "below": "The new price is {{amount}} below the floor.",
+      "moved": "Somebody changed the plan after this estimate. Its price is now {{price}}.",
+      "costsMoved": "The costs changed after this estimate, and the floor with them.",
+      "again": "Calculate again",
+      "confirm": "Change the price",
+      "same": "Same as the catalog",
+      "agreed": "Agreed with each customer",
+      "noPrice": "No new price entered",
+      "otherReason": "Another price is below its floor and needs a reason",
+      "notApplicable": "This plan cannot take a price from an estimate any more.",
+      "error": "The price in the catalog was not changed. Please try again."
     }
   }
 }
