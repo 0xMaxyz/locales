@@ -128,6 +128,8 @@
     "submit": "Create project",
     "error": "Could not create the project. Please try again.",
     "errorForbidden": "You don't have permission to create projects. Ask an administrator for access.",
+    "managerLabel": "Manager",
+    "managerClear": "Clear",
     "startFormInvalid": "Some answers are not valid. Check the form and try again.",
     "startFileGone": "A file is no longer there. Remove it and add it again."
   },
@@ -221,7 +223,16 @@
         "dueChanged": "changed the due date of",
         "paused": "paused",
         "resumed": "resumed",
-        "handedOver": "handed over"
+        "handedOver": "handed over",
+        "personAdded": "added to the project",
+        "personRemoved": "removed from the project",
+        "personPart": "changed the project part of"
+      },
+      "part": {
+        "manager": "Manager",
+        "deputy": "Deputy",
+        "member": "Member",
+        "viewer": "Viewer"
       },
       "roundLabel": "Round {{round}}",
       "byActor": "— {{actor}}",
@@ -401,6 +412,31 @@
       "empty": "Nobody has worked on this project yet"
     },
     "loadError": "Could not load this.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "people": {
+      "onProject": "On this project",
+      "others": "Also worked on it",
+      "part": "Part",
+      "now": "Now",
+      "late_one": "{{count}} late",
+      "late_other": "{{count}} late",
+      "inactive": "Inactive",
+      "addPeople": "Add people",
+      "add": "Add",
+      "search": "Search people",
+      "noMatch": "Nobody found",
+      "remove": "Remove",
+      "removeTitle": "Remove {{name}}?",
+      "handOverTo": "Hand over to",
+      "changeManager": "Change the manager",
+      "changeManagerSubmit": "Change manager",
+      "newManager": "New manager",
+      "staysAs": "{{name}} stays as",
+      "offProject": "Not on the project",
+      "moveSteps_one": "Move {{count}} open step too",
+      "moveSteps_other": "Move {{count}} open steps too",
+      "cancel": "Cancel",
+      "saveError": "Not saved. Try again."
+    }
   }
 }
