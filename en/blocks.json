@@ -271,5 +271,31 @@
       "description": "Enters a voucher with the accounts you choose here and the amounts from earlier steps. If the person who did the last step may post it, it goes into the books. If not, it waits as a draft for finance. One voucher per run.",
       "unlike": "It makes a new voucher. Post the document posts the one that is being approved."
     }
+  },
+  "integration": {
+    "emailDeliver": {
+      "name": "Send documents by email",
+      "description": "Emails the task's documents to one address. The address is written here, so no answer in the work can change it.",
+      "unlike": "It writes to somebody outside. Notification tells people in the workspace.",
+      "config": {
+        "to": {
+          "title": "To",
+          "hint": "One address. For several people, use a mailing list."
+        },
+        "subject": {
+          "title": "Subject"
+        },
+        "message": {
+          "title": "Message"
+        },
+        "selector": {
+          "title": "Documents to attach"
+        },
+        "requireApproval": {
+          "title": "Needs an approval first",
+          "hint": "A Decision step must come before this one on every path."
+        }
+      }
+    }
   }
 }
