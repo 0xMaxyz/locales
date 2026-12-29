@@ -1,0 +1,139 @@
+{
+  "otherLanguage": "فارسی",
+  "loading": "Loading",
+  "runsOn": "Runs on",
+  "gone": {
+    "title": "This page is not available",
+    "body": "Check the address, or ask whoever sent it to you."
+  },
+  "offline": {
+    "title": "The page could not be loaded",
+    "body": "Check your connection, then try again.",
+    "again": "Try again"
+  },
+  "closed": {
+    "not_yet": {
+      "title": "This page is not open yet",
+      "body": "Please come back later."
+    },
+    "over": {
+      "title": "This page is closed",
+      "body": "It takes no more answers. Thank you to everyone who answered."
+    },
+    "full": {
+      "title": "This page is closed",
+      "body": "It has all the answers it needs. Thank you to everyone who answered."
+    },
+    "month": {
+      "title": "This page takes no answers now",
+      "body": "Please come back next month, or contact the company another way."
+    }
+  },
+  "send": "Send",
+  "sending": "Sending",
+  "sent": {
+    "title": "Thank you",
+    "body": "We have received it.",
+    "number": "Your number",
+    "another": "Send another"
+  },
+  "already": {
+    "title": "You have sent this already",
+    "body": "This page takes one answer from each person."
+  },
+  "error": {
+    "invalid": "Some answers need a correction. See the fields marked in red.",
+    "often": "That was too often. Wait a few minutes, then try again.",
+    "failed": "It was not sent. Your answers are still here: check your connection, then try again.",
+    "signIn": "Please sign in again. Your answers are kept.",
+    "fileGone": "A file is no longer there. Remove it and add it again.",
+    "tooMany": "Five files at most can go with one form."
+  },
+  "signIn": {
+    "title": "Sign in with a code",
+    "email": "Email",
+    "mobile": "Mobile number",
+    "either": "Email or mobile number",
+    "ask": "Send me a code",
+    "badEmail": "Write an email address, for example name@company.com",
+    "badMobile": "Write an Iranian mobile number, for example 0912 345 6789",
+    "badEither": "Write an email address or an Iranian mobile number",
+    "off": "We cannot send codes right now. Please try again later.",
+    "often": "Too many codes were asked for. Wait a few minutes, then try again.",
+    "failed": "The code was not sent. Check your connection, then try again.",
+    "enter": "Enter the code",
+    "onItsWay": "If <0>{{address}}</0> may use this page, a six-digit code is on its way. It works for 10 minutes.",
+    "code": "Code",
+    "submit": "Sign in",
+    "wrong": "This code is not right.",
+    "wrongLeft_one": "This code is not right. You can try once more.",
+    "wrongLeft_other": "This code is not right. You can try {{count}} more times.",
+    "used": "This code does not work any more. Ask for a new one.",
+    "oftenTry": "Too many tries. Wait a few minutes, then try again.",
+    "failedTry": "We could not check the code. Check your connection, then try again.",
+    "wait": "New code in {{time}}",
+    "again": "Send a new code",
+    "otherEmail": "Use another email",
+    "otherMobile": "Use another number",
+    "out": "Sign out"
+  },
+  "privacy": "Privacy notice",
+  "close": "Close",
+  "report": {
+    "open": "Report this page",
+    "title": "Report this page",
+    "body": "The report goes to the people who run Eduba, not to this company.",
+    "what": "What is wrong?",
+    "secrets": "It asks for passwords or card numbers",
+    "pretends": "It pretends to be somebody else",
+    "offensive": "It is offensive",
+    "other": "Something else",
+    "note": "Tell us more, if you like",
+    "submit": "Send the report",
+    "done": "Thank you. We will look at this page.",
+    "failed": "The report was not sent. Try again in a few minutes."
+  },
+  "files": {
+    "title": "Files",
+    "form": "Send a request",
+    "none": "There are no files for you yet",
+    "download": "Download",
+    "new": "New",
+    "until": "until {{date}}",
+    "failed": "The file could not be fetched. Load the page again, then try once more.",
+    "often": "Too many downloads. Wait a few minutes, then try again.",
+    "pages": "Pages",
+    "refused": {
+      "kind": "This kind of file is not accepted. Send a picture, a PDF, a Word, Excel or PowerPoint file without macros, or a text file.",
+      "size": "This file is too large. 10 MB is the most for one file.",
+      "often": "That was too often. Wait a few minutes, then try again.",
+      "failed": "The file was not uploaded. Check your connection, then try again."
+    }
+  },
+  "mine": {
+    "title": "My requests",
+    "see": "See my requests",
+    "all": "All my requests",
+    "sent": "sent",
+    "answer": "Answer",
+    "withdraw": "Withdraw",
+    "sure": "Do you want to take this request back?",
+    "keep": "Keep it",
+    "yes": "Yes",
+    "no": "No",
+    "state": {
+      "received": "Received",
+      "progress": "In progress",
+      "approved": "Approved",
+      "rejected": "Not approved",
+      "done": "Done",
+      "withdrawn": "Withdrawn",
+      "cancelled": "Closed"
+    },
+    "error": {
+      "failed": "That did not work. Check your connection, then try again.",
+      "often": "That was too often. Wait a few minutes, then try again.",
+      "decided": "There is already an answer to this request, so it cannot be taken back."
+    }
+  }
+}
