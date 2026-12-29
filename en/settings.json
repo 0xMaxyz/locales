@@ -61,6 +61,7 @@
     "financeCategories": "Categories",
     "financeTerms": "Payment terms",
     "financeMoneyAccounts": "Bank accounts and cash",
+    "outgoingEmail": "Outgoing email",
     "financeExpenses": "Expenses of staff",
     "financeMail": "Documents by email",
     "financeReminders": "Reminders"
@@ -77,8 +78,10 @@
     "saveError": "We couldn’t save this setting. Try again.",
     "theta": {
       "who": "Who may add files to any task",
-      "everyone": "Everyone on the task"
-    }
+      "everyone": "Everyone on the task",
+      "projectManager": "Project manager and deputies"
+    },
+    "summaryProjectManager": "The project's manager and deputies may add files."
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -847,6 +850,7 @@
       "cancelRun": "Cancel tasks",
       "pauseRun": "Pause and resume work",
       "viewRunInspector": "View run inspector",
+      "managePublicApps": "Open apps to people outside",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
       "createProject": "Create projects",
@@ -1554,7 +1558,9 @@
       "seats": "Seats",
       "unlimited": "Unlimited",
       "gb": "{{count}} GB",
-      "usedOf": "{{used}} of {{cap}}"
+      "usedOf": "{{used}} of {{cap}}",
+      "publicApps": "Public apps open",
+      "publicRequestsPerMonth": "Requests from outside per month"
     },
     "interval": {
       "monthly": "Billed monthly",
@@ -1608,7 +1614,11 @@
         "monthly": "{{price}} a month",
         "annual": "{{price}} a year",
         "custom": "{{price}}, custom billing"
-      }
+      },
+      "publicAppCount_one": "{{n}} public app at a time",
+      "publicAppCount_other": "{{n}} public apps at a time",
+      "publicRequestCount_one": "{{n}} request from outside a month",
+      "publicRequestCount_other": "{{n}} requests from outside a month"
     }
   },
   "referralCredits": {
@@ -2588,6 +2598,47 @@
         "rejected": "Rejected",
         "withdrawn": "Withdrawn"
       }
+    }
+  },
+  "mailServer": {
+    "title": "Outgoing email",
+    "through": "Email goes out through",
+    "eduba": "Eduba's mail server",
+    "own": "Your own mail server",
+    "server": "Server",
+    "host": "Server address",
+    "port": "Port",
+    "security": "Security",
+    "securities": {
+      "tls": "TLS from the start",
+      "starttls": "STARTTLS",
+      "none": "None"
+    },
+    "user": "User name",
+    "userTip": "Leave it empty if the server asks for none.",
+    "password": "Password",
+    "passwordSaved": "Saved. Write a new one to replace it.",
+    "sender": "Sender",
+    "senderName": "Name",
+    "senderAddress": "Address",
+    "senderTip": "Your server must be allowed to send for this address.",
+    "openPassword": "With no security, the password would travel in the open. Choose TLS or STARTTLS.",
+    "testHint": "When you save, we first send a test email through this server. It goes to",
+    "save": "Test and save",
+    "saved": "Saved. The test email went to {{address}}.",
+    "back": "Use Eduba's server",
+    "backHint": "Your server and its password will be deleted here.",
+    "backDone": "Email goes out through Eduba again.",
+    "loadError": "This page could not be loaded. Load it again.",
+    "error": {
+      "mail_address_not_allowed": "This server is on a private network, which Eduba cannot reach. Ask Eduba to allow it.",
+      "mail_host_unknown": "There is no server with this address.",
+      "mail_sign_in_refused": "The server refused the user name or the password.",
+      "mail_not_protected": "The connection could not be secured. Check the port, the security and the server's certificate.",
+      "mail_not_reached": "The server did not answer. Check the address and the port.",
+      "mail_refused": "The server did not take the test email.",
+      "mail_password_needed": "The server or the user has changed, so write the password again.",
+      "failed": "That did not work. Try again."
     }
   }
 }
