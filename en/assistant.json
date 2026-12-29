@@ -57,5 +57,30 @@
     "deleteBody": "It cannot be restored.",
     "deleteError": "The chat was not deleted. Try again.",
     "cancel": "Cancel"
+  },
+  "consent": {
+    "title": "Before you use Rira",
+    "provider": "To answer you, Rira sends what it reads to {{provider}}.",
+    "privateModel": "To answer you, Rira sends what it reads to the AI model on your organization's own network.",
+    "reads": "Rira can read these, as far as your access allows:",
+    "kinds": {
+      "you": "Your name, email, what you write to Rira, what it remembers about you and your lesson",
+      "people": "People, teams and roles",
+      "tasks": "Tasks",
+      "projects": "Projects",
+      "customers": "Customers",
+      "documents": "Documents and files",
+      "workflows": "Workflows, forms, standards and packs",
+      "knowledge": "Knowledge articles",
+      "finance": "Finance data",
+      "workspace": "Workspace settings, plan and credit"
+    },
+    "leftOut": "Left out: comments and reasons written on tasks, the audit log, and finance records that show bank account numbers.",
+    "adminFirst": "Your workspace admin has to confirm this first.",
+    "confirmWorkspace": "Confirm for the workspace",
+    "confirm": "Confirm and use Rira",
+    "confirmedBy": "Confirmed by {{name}} on {{date}}",
+    "confirmedOn": "Confirmed on {{date}}",
+    "loadError": "Could not load what Rira reads."
   }
 }
