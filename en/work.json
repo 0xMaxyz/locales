@@ -546,6 +546,12 @@
       "error": "The due date could not be changed.",
       "changed": "changed the due date",
       "span": "{{from}} → {{to}}"
+    },
+    "phase": {
+      "label": "Phase",
+      "list": "Phases",
+      "of": "{{current}} of {{total}}",
+      "done": "Done"
     }
   },
   "createTask": {

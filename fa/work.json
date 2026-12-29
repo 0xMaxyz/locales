@@ -546,6 +546,12 @@
       "error": "سررسید تغییر نکرد.",
       "changed": "سررسید را تغییر داد",
       "span": "{{from}} ← {{to}}"
+    },
+    "phase": {
+      "label": "فاز",
+      "list": "فازها",
+      "of": "{{current}} از {{total}}",
+      "done": "انجام شد"
     }
   },
   "createTask": {
