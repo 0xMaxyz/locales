@@ -295,7 +295,9 @@
       "skipped": "صرف‌نظر شد",
       "retry": "تلاش دوباره",
       "abandon": "رها کردن",
-      "returned": "برگردانده شد"
+      "returned": "برگردانده شد",
+      "accept_the_delivery": "پذیرفتن کالا",
+      "refuse_the_delivery": "نپذیرفتن کالا"
     },
     "comment": "نظر برای مرحلهٔ بعد",
     "commentPlaceholder": "برای بازبین بعدی یادداشتی بنویسید…",
@@ -546,6 +548,12 @@
       "error": "سررسید تغییر نکرد.",
       "changed": "سررسید را تغییر داد",
       "span": "{{from}} ← {{to}}"
+    },
+    "phase": {
+      "label": "فاز",
+      "list": "فازها",
+      "of": "{{current}} از {{total}}",
+      "done": "انجام شد"
     }
   },
   "createTask": {

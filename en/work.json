@@ -295,7 +295,9 @@
       "skipped": "Skipped",
       "retry": "Retry",
       "abandon": "Abandon",
-      "returned": "Returned"
+      "returned": "Returned",
+      "accept_the_delivery": "Accept the delivery",
+      "refuse_the_delivery": "Refuse the delivery"
     },
     "comment": "Note for the next step",
     "commentPlaceholder": "Add a note for the next reviewer…",
@@ -546,6 +548,12 @@
       "error": "The due date could not be changed.",
       "changed": "changed the due date",
       "span": "{{from}} → {{to}}"
+    },
+    "phase": {
+      "label": "Phase",
+      "list": "Phases",
+      "of": "{{current}} of {{total}}",
+      "done": "Done"
     }
   },
   "createTask": {
