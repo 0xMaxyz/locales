@@ -93,7 +93,8 @@
       "updated": "Plan “{{name}}” updated.",
       "retired": "Plan “{{name}}” retired.",
       "error": "Something went wrong. Please try again.",
-      "codeExists": "A plan with that code already exists."
+      "codeExists": "A plan with that code already exists.",
+      "changed": "Somebody else changed this plan in the meantime."
     },
     "notFound": "This plan does not exist.",
     "agreed": "Agreed",
@@ -145,6 +146,7 @@
     "creditEligible": "Payable with account credit",
     "create": "Create plan",
     "save": "Save changes",
+    "loadNew": "Load the new values",
     "tierHint": "It cannot change later.",
     "per": "Per",
     "features": "What is in it",
