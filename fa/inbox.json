@@ -1,7 +1,7 @@
 {
   "title": "کارهای من",
   "subtitle": "وظیفه‌های واگذارشده به شما که هنوز باز هستند.",
-  "newTask": "وظیفهٔ جدید",
+  "newTask": "وظیفه‌ی جدید",
   "loading": "در حال بارگذاری کارتابل…",
   "error": "کارتابل بارگذاری نشد.",
   "empty": "کارتابل شما خالی است. هیچ‌کدام از وظیفه‌هایی که به شما سپرده شده‌اند باز نیستند.",
@@ -19,20 +19,20 @@
     "contextInProjectWaitingOnYou": "{{context}} در <b>{{project}}</b>، منتظر <you>شما</you>",
     "contextInProjectWaitingOnPerson": "{{context}} در <b>{{project}}</b>، منتظر <b>{{names}}</b>",
     "roleAssignedToYou": "نقش <b>{{role}}</b>، واگذارشده به <you>شما</you>",
-    "branchLabel": "شاخهٔ <b>{{branch}}</b>",
+    "branchLabel": "شاخه‌ی <b>{{branch}}</b>",
     "slotLabel": "به‌عنوان <b>{{slot}}</b>",
     "slots": {
       "responsible": "مسئول",
       "reviewer": "بازبین",
       "supervisor": "سرپرست",
       "checker": "کنترل‌کننده",
-      "approver": "تأییدکننده"
+      "approver": "تاییدکننده"
     }
   },
   "actions": {
     "menu": "عملیات",
     "assign": "واگذاری…",
-    "reassign": "واگذاری دوبارهٔ مرحله…",
+    "reassign": "واگذاری دوباره‌ی مرحله…",
     "claim": "پذیرش مسئولیت",
     "release": "انصراف از مسئولیت"
   },
@@ -43,14 +43,14 @@
     "sla": "SLA",
     "deadline": "مهلت",
     "due": "سررسید",
-    "step": "مرحلهٔ فعلی",
+    "step": "مرحله‌ی فعلی",
     "assignees": "مسئولان",
     "whatToDo": "اقدام لازم",
     "progress": "پیشرفت",
     "amount": "مبلغ"
   },
   "sla": {
-    "red": "دارای تأخیر",
+    "red": "دارای تاخیر",
     "yellow": "نزدیک به سررسید",
     "green": "طبق برنامه",
     "none": "بدون مهلت",
@@ -70,13 +70,13 @@
   },
   "filters": {
     "workflow": "گردش‌کار",
-    "workflowAll": "همهٔ گردش‌کارها",
+    "workflowAll": "همه‌ی گردش‌کارها",
     "sla": "وضعیت SLA",
-    "slaAll": "همهٔ وضعیت‌ها",
+    "slaAll": "همه‌ی وضعیت‌ها",
     "priority": "اولویت",
-    "priorityAll": "همهٔ اولویت‌ها",
+    "priorityAll": "همه‌ی اولویت‌ها",
     "context": "نوع ارتباط",
-    "contextAll": "همهٔ انواع",
+    "contextAll": "همه‌ی انواع",
     "groupBy": "گروه‌بندی بر اساس",
     "groupNone": "بدون گروه‌بندی",
     "sort": "مرتب‌سازی بر اساس",
@@ -95,7 +95,7 @@
   "groupBy": {
     "project": "پروژه",
     "workflow": "گردش‌کار",
-    "deadlineWeek": "هفتهٔ سررسید",
+    "deadlineWeek": "هفته‌ی سررسید",
     "app": "برنامک",
     "otherWork": "وظیفه‌ها"
   },
@@ -110,11 +110,11 @@
   },
   "involved": {
     "badge": "پیگیری",
-    "label": "شما این وظیفه را ساخته‌اید یا مسئول آن هستید. فعلاً نوبت شخص دیگری است و شما فقط می‌توانید روند کار را پیگیری کنید."
+    "label": "شما این وظیفه را ساخته‌اید یا مسئول آن هستید. فعلا نوبت شخص دیگری است و شما فقط می‌توانید روند کار را پیگیری کنید."
   },
   "standardsFlag": {
     "badge": "به‌روزرسانی استاندارد",
-    "label": "نسخهٔ تازه‌ای از یکی از استانداردهایی که این کار به آن ارجاع می‌دهد در دسترس است. کار را بازبینی کنید."
+    "label": "نسخه‌ی تازه‌ای از یکی از استانداردهایی که این کار به آن ارجاع می‌دهد در دسترس است. کار را بازبینی کنید."
   },
   "round": {
     "badge": "دور {{round}}",
@@ -122,10 +122,10 @@
   },
   "savedViews": {
     "title": "نماهای ذخیره‌شده",
-    "save": "ذخیرهٔ نمای فعلی",
-    "saveTitle": "ذخیرهٔ نما",
+    "save": "ذخیره‌ی نمای فعلی",
+    "saveTitle": "ذخیره‌ی نما",
     "nameLabel": "نام نما",
-    "namePlaceholder": "مثلاً: تأییدهای دارای تأخیر",
+    "namePlaceholder": "مثلا: تاییدهای دارای تاخیر",
     "create": "ذخیره",
     "cancel": "انصراف",
     "delete": "حذف نما",
@@ -138,7 +138,7 @@
   },
   "step": {
     "counter": "{{current, number}}/{{total, number}}",
-    "progressLabel": "مرحلهٔ {{current, number}} از {{total, number}}",
+    "progressLabel": "مرحله‌ی {{current, number}} از {{total, number}}",
     "actualLabel": "پیشرفت وظیفه: {{value}}"
   },
   "assignees": {
@@ -156,7 +156,7 @@
     "lastActivity": "آخرین فعالیت",
     "activityUnavailable": "فعالیت‌های این وظیفه در دسترس نیستند.",
     "noActivity": "هنوز فعالیتی ثبت نشده است.",
-    "openFull": "باز کردن صفحهٔ وظیفه"
+    "openFull": "باز کردن صفحه‌ی وظیفه"
   },
   "tabs": {
     "label": "فیلترهای سریع",
@@ -166,14 +166,14 @@
   },
   "theta": {
     "assignedToMe": "واگذارشده به من",
-    "withRequests": "همهٔ کارهایی که پیگیری می‌کنم",
+    "withRequests": "همه‌ی کارهایی که پیگیری می‌کنم",
     "scope": "وظیفه‌های چه کسی؟",
-    "late": "دارای تأخیر",
+    "late": "دارای تاخیر",
     "done": "انجام‌شده",
     "toTable": "نمایش جدولی",
     "toPane": "نمایش کنار پیش‌نمایش",
-    "lateBy": "با {{time}} تأخیر",
-    "openPage": "باز کردن صفحهٔ کامل",
+    "lateBy": "با {{time}} تاخیر",
+    "openPage": "باز کردن صفحه‌ی کامل",
     "openTask": "باز کردن وظیفه",
     "keysMove": "جابه‌جایی",
     "keysOpen": "باز کردن",
@@ -189,21 +189,21 @@
     "sentBack": "برگردانده شد",
     "submitted": "ثبت شد",
     "nowWith": "اکنون نزد {{names}}",
-    "nowAt": "مرحلهٔ بعد: {{step}}",
+    "nowAt": "مرحله‌ی بعد: {{step}}",
     "routeEnd": "مسیر به پایان رسید",
     "next": "کار بعدی من",
     "files": "فایل‌ها",
     "openFile": "باز کردن {{name}}",
-    "noDone": "هنوز وظیفهٔ انجام‌شده‌ای نیست.",
+    "noDone": "هنوز وظیفه‌ی انجام‌شده‌ای نیست.",
     "chooseTask": "اینجا هیچ وظیفه‌ای باز نیست.",
-    "approveSeveral": "تأیید چند مورد",
-    "approveAll_one": "می‌توان {{count, number}} مورد را اینجا تأیید کرد",
-    "approveAll_other": "همهٔ {{count, number}} موردی که می‌توان اینجا تأیید کرد",
-    "approveCount_one": "تأیید {{count, number}} مورد",
-    "approveCount_other": "تأیید {{count, number}} مورد",
+    "approveSeveral": "تایید چند مورد",
+    "approveAll_one": "می‌توان {{count, number}} مورد را اینجا تایید کرد",
+    "approveAll_other": "همه‌ی {{count, number}} موردی که می‌توان اینجا تایید کرد",
+    "approveCount_one": "تایید {{count, number}} مورد",
+    "approveCount_other": "تایید {{count, number}} مورد",
     "approveCancel": "انصراف",
     "approveClose": "بستن",
-    "decideThere": "برای تصمیم‌گیری، صفحهٔ خود وظیفه را باز کنید",
-    "approve": "تأیید"
+    "decideThere": "برای تصمیم‌گیری، صفحه‌ی خود وظیفه را باز کنید",
+    "approve": "تایید"
   }
 }
