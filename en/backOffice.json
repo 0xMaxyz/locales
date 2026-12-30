@@ -37,7 +37,8 @@
     "refunds": "Refunds",
     "refundsWaitingCount_one": "{{count}} request waiting",
     "refundsWaitingCount_other": "{{count}} requests waiting",
-    "aiEndpoints": "AI endpoints"
+    "aiEndpoints": "AI endpoints",
+    "costCalculator": "Cost calculator"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1782,6 +1783,135 @@
       "approved": "Approved",
       "rejected": "Rejected",
       "revoked": "Withdrawn"
+    }
+  },
+  "costs": {
+    "tabs": {
+      "items": "Cost items"
+    },
+    "unknown": "Not known yet",
+    "period": "Month",
+    "add": "Add a cost",
+    "addConfirm": "Add",
+    "newTitle": "New cost",
+    "edit": "Edit",
+    "editItem": "Edit {{name}}",
+    "save": "Save",
+    "cancel": "Cancel",
+    "retire": "Retire…",
+    "excluded": "Excluded",
+    "total": "Total",
+    "bill": "Bill",
+    "billRef": "Bill {{ref}}",
+    "estimate": "Estimate",
+    "month": "A month",
+    "year": "A year",
+    "months_one": "{{count}} month",
+    "months_other": "{{count}} months",
+    "perServer": "{{amount}} a server",
+    "percentOfItems_one": "{{percent}} of {{count}} item",
+    "percentOfItems_other": "{{percent}} of {{count}} items",
+    "percentOfPrice": "{{percent}} of the selling price",
+    "splitTip": "Shared infrastructure always follows the plan weights.",
+    "loadError": "The cost items could not be loaded. Please try again.",
+    "col": {
+      "item": "Item",
+      "scope": "For",
+      "amount": "Amount",
+      "covers": "Covers",
+      "split": "Split by",
+      "monthly": "USD a month"
+    },
+    "category": {
+      "infrastructure": "Infrastructure",
+      "support": "Support",
+      "accounts": "Accounts and services",
+      "overhead": "Overhead"
+    },
+    "scope": {
+      "all": "Every paying workspace",
+      "servers": "Workspaces on shared servers",
+      "workspace": "One workspace"
+    },
+    "split": {
+      "weight": "Plan weight",
+      "equal": "Equal shares",
+      "own": "Its own weights",
+      "none": "Not shared",
+      "price": "Selling price"
+    },
+    "kind": {
+      "fixed": "Amount",
+      "quantity": "Number × unit cost",
+      "percent": "Percentage"
+    },
+    "percentOfChoice": {
+      "items": "Chosen costs",
+      "price": "Selling price"
+    },
+    "field": {
+      "name": "Name",
+      "category": "Category",
+      "kind": "Kind",
+      "scope": "For",
+      "amount": "Amount in USD",
+      "unitCost": "Unit cost in USD",
+      "serverPrice": "One server a month in USD",
+      "quantity": "Number",
+      "covers": "The amount covers",
+      "percent": "Percentage",
+      "percentOf": "Percentage of",
+      "source": "Source",
+      "billNumber": "Bill number",
+      "billDate": "Bill date",
+      "split": "Split by",
+      "counted": "Count it in the calculation",
+      "excludedReason": "Why it is left out"
+    },
+    "invalid": {
+      "name": "Enter a name.",
+      "amount": "Enter an amount from 0, with 6 decimals at most.",
+      "quantity": "Enter a number from 0, with 6 decimals at most.",
+      "percent": "Enter a percentage from 0 to 100, with 4 decimals at most.",
+      "weights": "Enter weights above 0.",
+      "excludedReason": "Enter a reason."
+    },
+    "errors": {
+      "save": "Nothing was changed. Please try again.",
+      "retired": "Somebody else has retired this cost.",
+      "percentOfPercent": "A percentage cannot be taken of another percentage.",
+      "baseScope": "A percentage and the costs it is taken of must be for the same workspaces."
+    },
+    "toast": {
+      "added": "{{name}} added.",
+      "saved": "{{name}} saved.",
+      "retired": "{{name}} retired."
+    },
+    "retireConfirm": {
+      "title": "Retire {{name}}?",
+      "body": "It no longer counts from {{month}} on. Earlier months and saved calculations keep it.",
+      "confirm": "Retire"
+    },
+    "common": {
+      "shared_servers": "Shared servers",
+      "dedicated_server": "Dedicated server",
+      "backup_server": "Second backup server",
+      "storage_traffic": "Storage and traffic",
+      "domain_dns": "Domain and DNS",
+      "support_hours": "Support hours",
+      "on_call": "On call",
+      "release_work": "Release work",
+      "restore_drills": "Restore drills",
+      "paid_accounts": "Paid accounts",
+      "software_seats": "Software seats",
+      "sms_email": "SMS and email",
+      "operator_ai": "AI paid by Eduba",
+      "payment_gateway": "Payment gateway",
+      "salaries": "Salaries",
+      "office": "Office",
+      "development": "Development",
+      "legal_accounting": "Legal and accounting",
+      "operator_tax": "Taxes that Eduba pays"
     }
   }
 }
