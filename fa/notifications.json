@@ -41,7 +41,7 @@
     "project_managerInactive_detail_one": "{{projectName}}",
     "project_managerInactive_detail_other": "{{count}} پروژه",
     "feedback_answered": "Eduba به درخواست شما پاسخ داد",
-    "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
+    "finance_ledgerCheckFailed": "دفترها نیاز به بررسی دارند",
     "run_paused": "کار متوقف شد",
     "run_resumed": "کار ادامه پیدا کرد",
     "finance_voucherReturned": "یک سند مالی به شما برگشت",
