@@ -159,7 +159,8 @@
     "estimateSaved": "Saved",
     "marginAtPrice": "Margin at this price",
     "reason": "Reason",
-    "reasonMissing": "Write a reason to save this price."
+    "reasonMissing": "Write a reason to save this price.",
+    "openEstimate": "Open the estimate"
   },
   "tenants": {
     "title": "Workspaces",
@@ -1796,7 +1797,8 @@
       "plans": "Plans",
       "workspace": "Enterprise workspace",
       "items": "Cost items",
-      "currency": "Display currency"
+      "currency": "Display currency",
+      "saved": "Saved estimates"
     },
     "unknown": "Not known yet",
     "period": "Month",
@@ -1900,7 +1902,8 @@
       "saved": "{{name}} saved.",
       "retired": "{{name}} retired.",
       "scenarioSaved": "Draft saved.",
-      "scenarioCopied": "Scenario copied."
+      "scenarioCopied": "Scenario copied.",
+      "estimateSaved": "Estimate saved."
     },
     "retireConfirm": {
       "title": "Retire {{name}}?",
@@ -2066,6 +2069,47 @@
       "oldRate": "There is no exchange rate that is recent enough.",
       "ownTerms": "The contract of this workspace is in {{currency}}, so its price stays in that currency.",
       "saved": "Display currency of {{name}} saved."
+    },
+    "saveEstimate": "Save estimate…",
+    "costsMissing": "Some costs are missing",
+    "keep": {
+      "title": "Save this estimate?",
+      "body": "A saved estimate cannot be changed. The draft stays open.",
+      "floorOf": "Floor of {{plan}}",
+      "confirm": "Save estimate",
+      "error": "The estimate was not saved. Please try again."
+    },
+    "saved": {
+      "loadError": "The saved estimates could not be loaded.",
+      "retry": "Try again",
+      "empty": "No estimate is saved yet",
+      "all": "All",
+      "compare": "Compare",
+      "with": "with",
+      "compareOne": "Compare: {{name}}",
+      "compareTwo": "Compare the two",
+      "back": "Back to the list",
+      "estimate": "Estimate",
+      "basis": "Basis",
+      "author": "Saved by",
+      "date": "Date",
+      "actions": "Actions",
+      "again": "Calculate again…",
+      "againTitle": "Calculate this estimate again?",
+      "againBody": "A new draft opens with the bills as they are today. The saved estimate stays as it is.",
+      "againConfirm": "Open a new draft",
+      "bills": "Bills of the month",
+      "oneCustomer": "Cost of one customer",
+      "difference": "Difference"
+    },
+    "terms": {
+      "title": "What customers pay now",
+      "plan": "Plan",
+      "customers": "Customers",
+      "pays": "They pay",
+      "noPrice": "No price kept",
+      "notSold": "No longer sold",
+      "per": "{{amount}} {{per}}"
     }
   }
 }
