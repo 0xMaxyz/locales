@@ -33,9 +33,9 @@
   },
   "theta": {
     "do": "شروع کار",
-    "newTask": "وظیفهٔ جدید",
-    "newTaskNamed": "وظیفهٔ جدید: {{name}}",
-    "newProject": "پروژهٔ جدید",
+    "newTask": "وظیفه‌ی جدید",
+    "newTaskNamed": "وظیفه‌ی جدید: {{name}}",
+    "newProject": "پروژه‌ی جدید",
     "startWorkflow": "شروع {{name}}",
     "open": "جست‌وجو یا انجام کار",
     "openApp": "ارسال درخواست: {{name}}"
